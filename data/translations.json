@@ -384,8 +384,8 @@
     "zh": "開源的 Grok Bot 替代方案，內建供機器人使用的虛擬機。"
   },
   "mjmirza/app-store-compliance": {
-    "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-    "zh": "避免常見的 App Store 與 Google Play 審核退件。提供公開的操作手冊與送審前防護機制，內含 125 種已記錄的退件模式與修正方法、隱私權清單與資料安全（Data safety）檢查、117 項追蹤中的截止期限（歐盟 AI 法案、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
+    "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "zh": "避開常見的 App Store 與 Google Play 審核退件問題。提供開放式作業手冊與提交前檢查工具，內含 128 種已記錄的退件模式與修正方法、隱私權清單與資料安全檢查、117 項追蹤中的期限（歐盟 AI 法案、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
   },
   "modelflare-ai/AnyModelBot": {
     "source": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
@@ -412,8 +412,8 @@
     "zh": "一套真正有效的代理技能框架與軟體開發方法論。"
   },
   "oosexgang/hakios-xnu-kernel": {
-    "source": "Apple's open-source XNU kernel on Android phones: its own loader and drivers, Metal on the Adreno. Runs from RAM; a reboot gives the phone back to Android.",
-    "zh": "在 Android 手機上運行蘋果開源的 XNU 核心：自有載入器與驅動程式，Adreno 上的 Metal。從 RAM 執行；重新開機後手機即交還給 Android。"
+    "source": "Apple's open-source XNU kernel on Android phones: its own loader and drivers, Metal on the Adreno.",
+    "zh": "將 Apple 開源的 XNU 核心移植到 Android 手機上：具備自有載入器與驅動程式，並在 Adreno 上運行 Metal。"
   },
   "openvinotoolkit/openvino": {
     "source": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
@@ -588,8 +588,8 @@
     "zh": "將《Mario Kart World》（Nintendo Switch 2）靜態重新編譯為原生 PC 程式"
   },
   "atuizz/posewear": {
-    "source": "姿势、服装、人像参考图库，附中英文提示词，可在浏览器里 AI 试穿 · Pose, outfit & portrait reference library with bilingual prompts and in-browser AI try-on",
-    "zh": "姿勢、服裝、人像參考圖庫，附中英文提示詞，可在瀏覽器中以 AI 試穿"
+    "source": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
+    "zh": "12 個視覺參考圖庫與瀏覽器無限畫布 AI 創作台（5,700+ 素材、中英提示詞、多圖比較、ComfyUI 與 MCP）· 瀏覽器中的視覺參考圖庫與無限畫布 AI 創作台"
   },
   "haziqahmedqasmi/PeakCut": {
     "source": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
@@ -756,8 +756,8 @@
     "zh": "Super Game Agent——AI 代理的 Unity 與 Unreal，附 100 多款可改作的熱門遊戲。讓 20 多種程式設計代理（Claude Code、Codex、DeepSeek 等）化身全端 AI 遊戲工作室。可將 3D 與小遊戲開發並發布到微信、抖音、TikTok、Telegram、itch.io 等平台。"
   },
   "qianyiai/KuroCat": {
-    "source": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
-    "zh": "KuroCat——免費開源的 3D/2D 桌面打字貓與 AI 程式設計夥伴（Bongo Cat 替代方案 · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android）｜開源 3D 桌面打字小黑貓與 AI 夥伴"
+    "source": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
+    "zh": "KuroCat — 免費開源的 3D/2D 桌面打字小黑貓與 AI 陪伴程式（Bongo Cat 替代方案 · MCP · Win/Mac/Linux/Android）· 開源 3D 桌面打字小黑貓"
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "source": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
@@ -766,5 +766,41 @@
   "zephyr4123/snug": {
     "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library.",
     "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU遠程、CrossDesk 與向日葵（官方適配版）的顯示與觸控增強：手機、平板、電腦各有專屬螢幕，畫面鋪滿、字級隨螢幕調整，原生觸控手勢，App 資源庫。"
+  },
+  "Codelab781/windows-clipboard-sync-manager": {
+    "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+    "zh": "適用於 Windows 的免費開源剪貼簿管理工具，支援跨裝置同步、剪貼簿歷史紀錄，以及文字、圖片與檔案分享。"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "source": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "zh": "100x 是由前 Cursor 工程師開發的技能，可將提示詞轉換為經過形式驗證、可用於正式環境的程式碼。"
+  },
+  "Leaf82770/windows-mica-backdrop-customizer": {
+    "source": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+    "zh": "免費的 Windows 11 桌面應用程式，可自訂 Win32 應用程式的 Mica、Acrylic 與系統背景特效。"
+  },
+  "Quill400/windows-image-viewer": {
+    "source": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+    "zh": "快速免費的 Windows 圖片檢視器，支援照片瀏覽、編輯、資料夾管理，並可選擇性播放影片。"
+  },
+  "ZigZagBoi1/ScarlettPort": {
+    "source": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+    "zh": "Xbox Series X|S 遊戲的原生 PC 移植層：遊戲的 x64 程式碼在您的 CPU 上執行，其 RDNA2 GPU 程式碼則會重新編譯以適配您的顯示卡。需自備遊戲檔案。"
+  },
+  "hollow-445/windows-keyboard-manager": {
+    "source": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+    "zh": "適用於 Windows 的免費開源鍵盤重新對應軟體，支援自訂鍵位配置、可程式化按鍵、圖層，以及點按長按動作。"
+  },
+  "mist-8659/windows-mouse-keyboard-sharing-kvm": {
+    "source": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+    "zh": "免費開源的 KVM 軟體，可讓多台 Windows、macOS 與 Linux 電腦共用一組鍵盤與滑鼠。"
+  },
+  "quartzdev666/windows-pdf-editor": {
+    "source": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+    "zh": "免費開源的 Windows PDF 編輯器，可透過視覺化介面合併、分割、旋轉、裁切、重新排序及整理 PDF 頁面。"
+  },
+  "riveran0226/windows-explorer-blur-mica": {
+    "source": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "zh": "免費的 Windows 10 與 11 檔案總管自訂工具，支援 Acrylic、Mica、透明度與背景模糊特效。"
   }
 }
