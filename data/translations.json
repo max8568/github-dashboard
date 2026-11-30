@@ -496,8 +496,8 @@
     "zh": "Notion 和 Miro 之外，還有更多選擇。AFFiNE（發音 [ə‘fain]）是新一代知識庫，將規劃、整理與創作整合在一起。以隱私為優先、開源、可自訂，開箱即用。"
   },
   "toyxyz/toyxyz_RGBMocap": {
-    "source": "Native Windows video motion capture with ExMR, FlowHMR and GVHMR, contact correction, humanoid retargeting, and FBX/VMD export.",
-    "zh": "原生 Windows 影片動作擷取，支援 ExMR、FlowHMR 與 GVHMR，包含接觸修正、人形骨架重新定向，以及 FBX/VMD 匯出。"
+    "source": "Native Windows video motion capture, contact correction, humanoid retargeting, and FBX/VMD export.",
+    "zh": "原生 Windows 影片動作擷取，包含接觸修正、類人骨架重定向，以及 FBX/VMD 匯出。"
   },
   "tradermonty/claude-trading-skills": {
     "source": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
@@ -616,8 +616,8 @@
     "zh": "在 dsh 裡安裝這個外掛即可，無需登入、註冊或填寫 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在內的前沿模型——完全免費，不限量。"
   },
   "Goblinmine/homelab-diagram": {
-    "source": "Renders an r/homelab-style network diagram from a YAML inventory (Python → SVG/PNG). Written with Claude.",
-    "zh": "依據 YAML 清單繪製 r/homelab 風格的網路拓撲圖（Python → SVG/PNG）。使用 Claude 撰寫。"
+    "source": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+    "zh": "瀏覽器版 homelab 網路拓撲圖編輯器，能辨識交換器連接埠、VLAN、伺服器與虛擬機。可以描述你的實驗室環境，或交給 AI 生成，再以拖放方式微調。C#/Blazor。"
   },
   "Marvisak/VIctory": {
     "source": "An attempt at running GTA VI on PC",
@@ -732,8 +732,8 @@
     "zh": "Leonida 的延續版本，這是 GTA VI 的 Xbox 轉 PC 移植介面。"
   },
   "Reukix/Reloc": {
-    "source": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-    "zh": "透過本機 loopback 運作的 iOS 配件層級定位模擬器（iAP2 / MFi-v3 / NMEA）"
+    "source": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "zh": "iOS 配件層級的定位模擬器（iAP2 / MFi-v3 / NMEA）"
   },
   "VaneAi888/vane-gpt-image-skills": {
     "source": "GPT Image 2.6 好玩又能用的开源玩法合集，持续更新",
@@ -802,5 +802,25 @@
   "riveran0226/windows-explorer-blur-mica": {
     "source": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
     "zh": "免費的 Windows 10 與 11 檔案總管自訂工具，支援 Acrylic、Mica、透明度與背景模糊特效。"
+  },
+  "Koimsurai/Arke": {
+    "source": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+    "zh": "一款快速、美觀的 Windows 檔案總管，絕不讓你久等。以 Rust 與 GPUI 打造。"
+  },
+  "anomalyco/opencode-rune": {
+    "source": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+    "zh": "OpenCode（Rune）桌面用戶端與可嵌入的 Rune 工作階段 crates"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "source": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "zh": "f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，可代你向資料仲介商發送退出與刪除資料的請求。"
+  },
+  "gelenmedya/rustyfiles": {
+    "source": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+    "zh": "一款快速、不會卡頓的 Windows 與 macOS 檔案管理員：支援分頁、雙窗格、將壓縮檔視為資料夾，以及類似 Quick Look 的預覽功能。以 Rust 撰寫，可取代 File Explorer 與 Finder。"
+  },
+  "xikhar/papercraft": {
+    "source": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "zh": "Agent 技能，用於以手工立體彈出式紙雕風格製作遊戲、互動場景、網頁與動畫。"
   }
 }
