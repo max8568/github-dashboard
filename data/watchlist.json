@@ -1042,31 +1042,31 @@
   "gary23w/f-ck_data_brokers": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Koimsurai/Arke": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "xikhar/papercraft": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "gelenmedya/rustyfiles": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/opencode-rune": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "igawa6/peanuts-native": {
     "lastSeen": "2026-11-30",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
