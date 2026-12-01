@@ -1,7 +1,7 @@
 {
   "AgriciDaniel/claude-seo": {
-    "source": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-    "zh": "適用於 Claude Code 的通用 SEO 技能。包含 26 個子技能與 19 個子代理，涵蓋技術 SEO、E-E-A-T、結構化資料（schema）、GEO/AEO、代理就緒度（Lighthouse Agentic Browsing、WebMCP、llms.txt）、反向連結、在地 SEO、電子商務、國際 SEO、Google API，以及 PDF/Excel 報表。另有 9 個選用擴充功能，可取得即時 SEO 數據。"
+    "source": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
+    "zh": "適用於 Claude Code 的通用 SEO 技能。包含 29 個子技能與 20 個子代理，涵蓋技術 SEO、E-E-A-T、結構化資料（schema）、GEO/AEO、代理就緒度（Lighthouse Agentic Browsing、WebMCP、llms.txt）、反向連結、在地 SEO、電商、國際 SEO、Google API，以及 PDF/HTML/Excel 報告。另有 11 個選用擴充功能，可取得即時 SEO 資料。"
   },
   "Arjun-Ingole/hop": {
     "source": "Install Linux next to Windows without a USB stick",
@@ -296,8 +296,8 @@
     "zh": "以 Agent 為原生設計、基於 Rust 的高效能應用程式開發方式，可用於網頁、iOS、macOS、Android、Linux 及其他平台。"
   },
   "firecrawl/firecrawl": {
-    "source": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-    "zh": "讓你的代理更聰明的知識基礎架構。透過單一 API 搜尋、爬取並存取 550 多個資料提供者。"
+    "source": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "zh": "Firecrawl 是讓你的代理更聰明的知識基礎設施。它將你的代理連結到網路，以及我們的資料庫 Alexandria（收錄其他所有內容）。"
   },
   "google-labs-code/stitch-skills": {
     "source": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
@@ -752,20 +752,20 @@
     "zh": "黎曼猜想的 Lean 形式化（Alpöge，2026-11-20），目前由 Lean 社群成員進行整理。"
   },
   "nexu-io/opengame": {
-    "source": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "zh": "Super Game Agent——AI 代理的 Unity 與 Unreal，附 100 多款可改作的熱門遊戲。讓 20 多種程式設計代理（Claude Code、Codex、DeepSeek 等）化身全端 AI 遊戲工作室。可將 3D 與小遊戲開發並發布到微信、抖音、TikTok、Telegram、itch.io 等平台。"
+    "source": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "zh": "超級遊戲代理——用 AI 打造你的第一款 $100K 遊戲。為 20 多種編碼代理（Claude Code、Codex、DeepSeek）提供 Unity 與 Unreal 支援，並附 100 多款爆紅遊戲可供重混創作。可將 3D 與迷你遊戲發佈至 TapTap、微信、抖音、Telegram 與 itch.io，並可將可玩廣告投放至 9 個廣告網路（AppLovin、Meta、TikTok 等）。"
   },
   "qianyiai/KuroCat": {
-    "source": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-    "zh": "KuroCat — 免費開源的 3D/2D 桌面打字小黑貓與 AI 陪伴程式（Bongo Cat 替代方案 · MCP · Win/Mac/Linux/Android）· 開源 3D 桌面打字小黑貓"
+    "source": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+    "zh": "KuroCat（唯一官網 kurocat.org）——免費開源的 3D/2D 桌面打字貓與 AI 夥伴（Bongo Cat 替代方案 · MCP · Win/Mac/Linux/Android）"
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "source": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
     "zh": "針對 NVIDIA RTX 顯示卡調校的 VIctory（Xbox Series 相容層）：Series X 在 2560x1440 下搭配 DLSS，於 RTX 5070 上約 26–30 fps，DLSS 影格生成 2x–6x，F1 設定選單與 F3 統計面板，開放水域無黑色方塊。由多個儲存庫整合而成。不含遊戲檔案或 NVIDIA 檔案。"
   },
   "zephyr4123/snug": {
-    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk 与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library.",
-    "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU遠程、CrossDesk 與向日葵（官方適配版）的顯示與觸控增強：手機、平板、電腦各有專屬螢幕，畫面鋪滿、字級隨螢幕調整，原生觸控手勢，App 資源庫。"
+    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library.",
+    "zh": "讓遠端 Mac 在任何裝置上都有原生般的體驗。支援 UU遠程、CrossDesk、連連控與向日葵（官方適配版）的顯示與觸控增強：手機、平板、電腦各有專屬畫面，畫面全螢幕鋪滿、字級隨螢幕調整，並支援原生觸控手勢與 App 資源庫。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library."
   },
   "Codelab781/windows-clipboard-sync-manager": {
     "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
@@ -822,5 +822,57 @@
   "xikhar/papercraft": {
     "source": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
     "zh": "Agent 技能，用於以手工立體彈出式紙雕風格製作遊戲、互動場景、網頁與動畫。"
+  },
+  "Ash793318/windows-hardware-monitor": {
+    "source": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+    "zh": "免費開源的 Windows 硬體監控應用程式，可監測 CPU、GPU、RAM、SSD 溫度、風扇轉速與系統效能。"
+  },
+  "Basil0879/steam-game-idler": {
+    "source": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
+    "zh": "免費的 Steam 掛機工具，適用於 Windows，可用於集換式卡片掛卡、成就管理、遊戲時數提升與多帳號自動化。"
+  },
+  "Loris-593/notebook-fan-control-windows": {
+    "source": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+    "zh": "免費開源的 Windows 筆電風扇控制軟體，提供自訂散熱設定檔與筆電溫度管理。"
+  },
+  "Umbra9179/clipboard-history-manager-windows": {
+    "source": "Free open-source Windows clipboard manager with searchable history, image previews, tags, editing and backup.",
+    "zh": "免費開源的 Windows 剪貼簿管理工具，具備可搜尋的歷史紀錄、圖片預覽、標籤、編輯與備份功能。"
+  },
+  "clipy-recorder/clipy": {
+    "source": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "zh": "AI 原生的螢幕錄影工具。錄下螢幕並同時說明，你分享的對象與你的 AI 代理都能取得內容。"
+  },
+  "flint63-code/gitdesk-windows": {
+    "source": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+    "zh": "免費開源的 Windows Git 圖形化介面用戶端，提供視覺化提交歷史、分支管理、SSH、Git LFS 等功能。"
+  },
+  "leaf7684/windows-modern-media-player": {
+    "source": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+    "zh": "免費開源的 Windows 媒體播放器，採用 VLC 播放核心，支援影片串流、字幕與子母畫面。"
+  },
+  "nocta1554/windows-video-downloader-gui": {
+    "source": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+    "zh": "免費開源的 Windows 影片下載器圖形介面，支援 YouTube 及 1,000 多個網站，由 yt-dlp 驅動。"
+  },
+  "olive527/steam-library-manager-windows": {
+    "source": "Free Windows game library manager and backup tool for Steam, Origin and Ubisoft Connect with multi-library support.",
+    "zh": "免費的 Windows 遊戲庫管理與備份工具，支援 Steam、Origin 與 Ubisoft Connect，並可管理多個遊戲庫。"
+  },
+  "peak85-sketch/stardew-valley-mod-manager": {
+    "source": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
+    "zh": "免費開源的 Windows 星露谷物語模組管理工具，支援 SMAPI、模組更新與自訂設定檔。"
+  },
+  "readmet3xt-lab/foxhound": {
+    "source": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+    "zh": "針對 NVIDIA RTX 調校的 Xbox Series 相容層分支：支援 DLSS 超解析度與影格生成，在 Series X 設定檔下原生 1440p，減少卡頓。請自備遊戲副本。"
+  },
+  "solv4626/steam-achievement-manager-windows": {
+    "source": "Free open-source Steam Achievement Manager for Windows to manage game achievements and edit Steam game statistics.",
+    "zh": "免費開源的 Windows Steam 成就管理工具，可管理遊戲成就並編輯 Steam 遊戲統計數據。"
+  },
+  "umbradev315/ffmpeg-video-audio-converter": {
+    "source": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
+    "zh": "免費開源的 Windows FFmpeg 圖形介面，可轉換影片與音訊、批次處理媒體並分析品質。"
   }
 }
