@@ -1072,71 +1072,71 @@
   "QuixiAI/nvdriver": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "readmet3xt-lab/foxhound": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "flint63-code/gitdesk-windows": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "peak85-sketch/stardew-valley-mod-manager": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "Basil0879/steam-game-idler": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "umbradev315/ffmpeg-video-audio-converter": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "Umbra9179/clipboard-history-manager-windows": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "nocta1554/windows-video-downloader-gui": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Loris-593/notebook-fan-control-windows": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "clipy-recorder/clipy": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "solv4626/steam-achievement-manager-windows": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "leaf7684/windows-modern-media-player": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "olive527/steam-library-manager-windows": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "skipped"
   },
   "Ash793318/windows-hardware-monitor": {
     "lastSeen": "2026-12-01",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
