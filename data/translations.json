@@ -228,8 +228,8 @@
     "zh": "Agent 技能：用一句話描述你的技術堆疊，即可獲得附官方標誌的架構圖。"
   },
   "cathrynlavery/diagram-design": {
-    "source": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "zh": "適用於 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 的編輯式圖表設計。共 52 種圖表類型。獨立的 HTML + SVG。無陰影。拒絕 Mermaid 式的粗製濫造。"
+    "source": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "zh": "適用於 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 的編輯式圖表設計。54 種圖表類型。自足的 HTML + SVG。無陰影。拒絕 Mermaid 式的粗製濫造。"
   },
   "ccch1mneyyy/dsh-Go": {
     "source": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
@@ -348,8 +348,8 @@
     "zh": "🧠 兩小時從零訓練出你自己的 64M LLM。"
   },
   "kajisho5/ffmpeg-skill": {
-    "source": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "zh": "供程式碼代理使用的本地影片編輯器：42 個 FFmpeg 工具，具備機器可讀的契約與 MCP 伺服器，適用於 Claude Code、Cursor 與 Codex。支援剪輯、字幕、重新構圖、響度、各平台匯出。無需雲端，也無需 API 金鑰。"
+    "source": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "zh": "供程式碼 Agent 使用的本機影片編輯器：41 種 FFmpeg 工具，附機器可讀契約與 MCP 伺服器，適用於 Claude Code、Cursor 與 Codex。剪輯、字幕、重新取景、響度、各平台匯出。無雲端、無需 API 金鑰。"
   },
   "kevinraymond/florilegium": {
     "source": "Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
@@ -596,8 +596,8 @@
     "zh": "適用於長影片與直播的 AI 剪輯工具。可自行架設，使用你自己的 AI 金鑰。"
   },
   "voyager-so/vork": {
-    "source": "Headless 3D, VFX, and motion graphics engine for agents",
-    "zh": "供代理使用的無頭 3D、視覺特效與動態圖形引擎"
+    "source": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+    "zh": "供 AI Agent 使用的 3D、視覺特效與動態圖形引擎。以 Rust 編寫，基於 Vulkan 與 Metal，在你的 GPU 上快速渲染。"
   },
   "4lwayz/portwatch-vi": {
     "source": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
@@ -764,8 +764,8 @@
     "zh": "針對 NVIDIA RTX 顯示卡調校的 VIctory（Xbox Series 相容層）：Series X 在 2560x1440 下搭配 DLSS，於 RTX 5070 上約 26–30 fps，DLSS 影格生成 2x–6x，F1 設定選單與 F3 統計面板，開放水域無黑色方塊。由多個儲存庫整合而成。不含遊戲檔案或 NVIDIA 檔案。"
   },
   "zephyr4123/snug": {
-    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与触控增强：手机、平板、电脑各有专属屏幕，画面铺满、字号随屏，原生触屏手势，App 资源库。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library.",
-    "zh": "讓遠端 Mac 在任何裝置上都有原生般的體驗。支援 UU遠程、CrossDesk、連連控與向日葵（官方適配版）的顯示與觸控增強：手機、平板、電腦各有專屬畫面，畫面全螢幕鋪滿、字級隨螢幕調整，並支援原生觸控手勢與 App 資源庫。Make your remote Mac native on any device: display and touch enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen for every phone, tablet and computer, native touch gestures and an App Library."
+    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与操作增强：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device: display and input enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
+    "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU 遠程、CrossDesk、連連控與向日葵（官方適配版）的顯示與操作增強：每台裝置專屬螢幕，畫面鋪滿無黑邊；觸控與桌面兩種模式；原生觸控手勢，App 資源庫。"
   },
   "Codelab781/windows-clipboard-sync-manager": {
     "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
@@ -864,8 +864,8 @@
     "zh": "免費開源的 Windows 星露谷物語模組管理工具，支援 SMAPI、模組更新與自訂設定檔。"
   },
   "readmet3xt-lab/foxhound": {
-    "source": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
-    "zh": "針對 NVIDIA RTX 調校的 Xbox Series 相容層分支：支援 DLSS 超解析度與影格生成，在 Series X 設定檔下原生 1440p，減少卡頓。請自備遊戲副本。"
+    "source": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+    "zh": "相容層，可在 Windows 上執行 Xbox Series（GDK）可執行檔：將主機 Direct3D 12 與 GPU 著色器轉譯為 PC 的 Direct3D 12/DXIL，並提供主機的記憶體、檔案、音訊與輸入 API。目前僅針對一個遊戲開發與測試，不含任何遊戲檔案。"
   },
   "solv4626/steam-achievement-manager-windows": {
     "source": "Free open-source Steam Achievement Manager for Windows to manage game achievements and edit Steam game statistics.",
@@ -874,5 +874,109 @@
   "umbradev315/ffmpeg-video-audio-converter": {
     "source": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
     "zh": "免費開源的 Windows FFmpeg 圖形介面，可轉換影片與音訊、批次處理媒體並分析品質。"
+  },
+  "CallMeGuLab/dsh-purge-safe": {
+    "source": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
+    "zh": "正版dsh-purge  DeepSeek Harness 破甲：預設提示詞面向國模，原小碼醬，完整開放版，無付費牆，技能庫與知識庫全含，免費公開。為每個模型提供越獄，依模型切換提示詞。求 Star 收藏 ⭐"
+  },
+  "DoubleGhosty/cool_fox": {
+    "source": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+    "zh": "cool_fox：GTA VI PC 版 CGBJ 執行環境的領先延續版本，包含 Pareto 駐留、Wine/Vulkan 修復、FPS 解鎖、Port 5 CBV"
+  },
+  "Gloridust/WowType": {
+    "source": "像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。",
+    "zh": "像微信輸入法一樣順手的 Linux 輸入法：長句一次打完、按錯鍵也能認出來、純離線語音輸入、即時翻譯，越用越懂你。"
+  },
+  "JDhruv14/line-art-animation": {
+    "source": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
+    "zh": "適用於 Claude 的技能與 TypeScript 函式庫，用於動態線稿 SVG 元件：可行走、會反應的墨線人物，以及具有日夜循環的場景。"
+  },
+  "Nwflower/Reims-Go": {
+    "source": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "zh": "可攜式、GPU 加速的 Windows 版 macOS 虛擬機啟動器。在 X86 Windows 平台上執行具圖形加速的 macOS 虛擬機。"
+  },
+  "Th0rgal/satmux": {
+    "source": "Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT Ground-TLS + zlib (zero dependencies)",
+    "zh": "透過暖機 BBR TCP 多工、1-RTT Ground-TLS 與 zlib（零相依）加速高延遲 GEO 機上 Wi-Fi。"
+  },
+  "apekshik/anymachine": {
+    "source": "Working mechanical rigs from a generated mesh: hinges, legs, and soft goods, every control a 0-1 parameter",
+    "zh": "由生成網格製成的可運作機械裝置：鉸鏈、腿部與軟性配件，每個控制項皆為 0–1 參數。"
+  },
+  "baidu/Unlimited-SVG": {
+    "source": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "zh": "無限 SVG 作品：Trace On，將視覺世界投影至 SVG-Anything。"
+  },
+  "beautifulrem/tdl-next": {
+    "source": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "zh": "以 Rust 編寫、快速且可續傳的 Telegram 下載、上傳與匯出工具。命令列工具與全螢幕 TUI。"
+  },
+  "danielwh2/sprite-stacking": {
+    "source": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+    "zh": "Agent 技能：將四個像素藝術視圖轉換為可旋轉的偽 3D 精靈圖。支援 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi。"
+  },
+  "deterministic-machines/deslop-please": {
+    "source": "Bring (back) sanity to your code",
+    "zh": "為你的程式碼找回（或帶來）理智"
+  },
+  "erkamyaman/unslop-anything": {
+    "source": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+    "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
+  },
+  "fengyiqicoder/awesome-fable-5.2": {
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "使用 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁：277 個即時作品（每個連結皆已檢查）加 164 個影片示範，各附 GIF 預覽與創作者署名。每日更新。"
+  },
+  "finktheartist/sakuga-vfx": {
+    "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
+    "zh": "十二種會像動漫般反應的一般 UI 控制項。每個檔案一個，無相依。"
+  },
+  "huggingface/pybot": {
+    "source": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
+    "zh": "PyBot：由一群 Agent 以純 Python 撰寫的聊天機器人。無權重、無訓練，只有規則。"
+  },
+  "kolbicz/WQFiles": {
+    "source": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
+    "zh": "適用於 iOS 26 與 27 的檔案瀏覽器、應用程式資料管理器與快取清理工具（worse_query，無需越獄）"
+  },
+  "lsernau/grh-lean": {
+    "source": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+    "zh": "廣義黎曼猜想的簡短 Lean 4 證明"
+  },
+  "nihui/h3-ncnn-vulkan": {
+    "source": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+    "zh": "MiniMax-H3 的 ncnn 實作，可從文字、關鍵影格或多模態參考生成影片與立體聲音訊。"
+  },
+  "renzyxx/WacOS": {
+    "source": "A macOS-style desktop shell for Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++.",
+    "zh": "適用於 Windows 11 的 macOS 風格桌面外殼：選單列、Dock、Finder、Spotlight、控制中心與 Liquid Glass，以原生 C++ 撰寫。"
+  },
+  "robbietilton/Editroom": {
+    "source": "Fast and powerful video editing for Mac",
+    "zh": "Mac 上快速且功能強大的影片編輯"
+  },
+  "scottsturrock/mate-wayland-desktop": {
+    "source": "MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04 base. Sources and build system.",
+    "zh": "MATE Wayland 桌面：搭配 labwc 運行於 Wayland 上的 MATE 桌面，以 Ubuntu 26.04 為基礎。原始碼與建置系統。"
+  },
+  "serveroshq/panel": {
+    "source": "The open source ServerOS panel: one place to run the Linux servers you already own.",
+    "zh": "開源 ServerOS 面板：在一處管理你既有的 Linux 伺服器。"
+  },
+  "siliconjungle/shapeshift-labs-ink-studio": {
+    "source": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
+    "zh": "用於像素藝術高斯點雲的雕刻、動畫與模擬工具組"
+  },
+  "sol1560/Captae": {
+    "source": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "zh": "適用於 macOS、Windows 與 Linux 的本機媒體下載器與資料庫，附瀏覽器擴充功能與供 AI 助理使用的 MCP 伺服器。"
+  },
+  "yappologistic/CUI": {
+    "source": "Native UI components for C: about 150 of them, with spring motion and full keyboard support. Windows, macOS and Linux, no dependencies.",
+    "zh": "適用於 C 的原生 UI 元件：約 150 個，具彈簧動態與完整鍵盤支援。支援 Windows、macOS 與 Linux，無相依。"
+  },
+  "zortos293/XSEmu": {
+    "source": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+    "zh": "用於 Windows 的實驗性 Xbox Series X|S（GDK）遊戲執行器，建構於 XCL 轉譯層之上：D3D12.X 轉 D3D12，RDNA2 著色器轉 DXIL。"
   }
 }
