@@ -284,8 +284,8 @@
     "zh": "建立 Apple 風格的 UI 元件尺寸標註圖。"
   },
   "erkamyaman/rust-anything": {
-    "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
-    "zh": "以 Rust 逐步重寫你的應用程式，每一步都與原始版本比對驗證。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin 與 PowerShell。"
+    "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "zh": "逐步以 Rust 重寫你的應用程式，每一步都與原始版本比對。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
   },
   "ersinkoc/phonebox": {
     "source": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
@@ -400,8 +400,8 @@
     "zh": "免費的 Claude 技能：以 three.js + Remotion 製作爆紅的動畫故事短片（3D 世界中的 2D 角色）。"
   },
   "mvanhorn/last30days-skill": {
-    "source": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-    "zh": "AI 代理技能，可跨 Reddit、X、YouTube、HN、Polymarket 與網路研究任何主題，然後綜合成有依據的摘要。"
+    "source": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "zh": "排名第一的代理式社群搜尋引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15 個以上來源研究任何主題。"
   },
   "nginx/nginx": {
     "source": "The official NGINX Open Source repository.",
@@ -560,8 +560,8 @@
     "zh": "Leonida 是 Grand Theft Auto 6 Xbox 版的原生 PC 重新編譯版本。"
   },
   "XinaTian/MROffice": {
-    "source": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
-    "zh": "MR Office——最接近 Microsoft Office 的 AI 辦公套件開源編輯器：在瀏覽器中處理文件、試算表、簡報、PDF 與程式碼。每個編輯器內的 Copilot 都能與你一同編輯實際的 Word、Excel 與 PowerPoint 檔案；MCP 伺服器讓 Claude、ChatGPT、Cursor 與 Codex 建立及編輯這些檔案；只要一行程式碼即可嵌入你的應用程式。"
+    "source": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
+    "zh": "MR Office 現已併入 MRNote → github.com/mrnote-ai/MRNote。最接近 Microsoft Office 的開源編輯器（文件、試算表、簡報、PDF、程式碼）將在 MRNote AI 工作區中繼續提供：筆記本、畫布、資料庫、行事曆。Copilot 可編輯實際的 Word、Excel 和 PowerPoint 檔案；提供適用於 Claude、ChatGPT、Codex 的 MCP。"
   },
   "havenicec/google-qr-sms-helper": {
     "source": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
@@ -924,8 +924,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "使用 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁：277 個即時作品（每個連結皆已檢查）加 164 個影片示範，各附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 282 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "以 Claude Fable 5.2 建構、可實際開啟的遊戲、3D 世界與網頁——282 個可用作品（已檢查每個連結）+ 164 個影片示範，每個都附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -978,5 +978,45 @@
   "zortos293/XSEmu": {
     "source": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
     "zh": "用於 Windows 的實驗性 Xbox Series X|S（GDK）遊戲執行器，建構於 XCL 轉譯層之上：D3D12.X 轉 D3D12，RDNA2 著色器轉 DXIL。"
+  },
+  "Jakeschincariol/replica-skill": {
+    "source": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+    "zh": "十一項免費的 Claude 技能，可複製任何應用程式：逆向工程、重建、測試錯誤，然後修復使用者最討厭的問題。免費，MIT 授權。"
+  },
+  "Moh4696/cinematic-skill": {
+    "source": "Agent skill for narrated cinematic films built entirely from code.",
+    "zh": "Agent 技能，用於完全以程式碼製作、附旁白的電影式影片。"
+  },
+  "ferloom/Wireless-Device-Battery-Monitor": {
+    "source": "BatteryHub - Rewritten in Rust",
+    "zh": "BatteryHub - 以 Rust 重寫"
+  },
+  "jiwoochris/artex-global": {
+    "source": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+    "zh": "ARTEX 的全球版本——一個基於 LLM 的多代理自主滲透測試框架。預設為英文，可切換為韓文、中文、西班牙文、日文。僅供授權、防禦與偵測用途。（上游：Autumn-27/ARTEX，AGPL-3.0）"
+  },
+  "linjiejim/ohmwork": {
+    "source": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+    "zh": "互動式電子電路學堂：用可以動手撥弄的模擬器學電路"
+  },
+  "mxhm11cr/WSM": {
+    "source": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "zh": "在 Windows 桌面上執行 macOS 應用程式，具備背景執行環境與整合式應用程式視窗。"
+  },
+  "sostenesfreitas/ocarina-recomp": {
+    "source": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
+    "zh": "Ocarina of Time 原生運行於 Windows，無需模擬器。基於你自己的遊戲副本在電腦上建置，不含遊戲檔案。"
+  },
+  "sous-labs/songe": {
+    "source": "A training engine for your local model, using your idle compute",
+    "zh": "一個利用你閒置運算資源、用於本地模型的訓練引擎。"
+  },
+  "wrong-nebula/forma": {
+    "source": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "zh": "一個 1.2 MB、以純 Rust 重寫的無頭 Blender，專為 AI 代理打造——包含 3D B-rep 建模引擎、CLI 與 MCP 伺服器。"
+  },
+  "xmz28/CarWithin": {
+    "source": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+    "zh": "在 iPhone 上直接執行和操作 CarPlay，支援瀏覽器投影、無線 CarLife 和相容儀表。"
   }
 }
