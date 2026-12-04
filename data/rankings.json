@@ -1943,6 +1943,25 @@
         ]
       },
       {
+        "fullName": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "description": "一個 1.2 MB、以純 Rust 重寫的無頭 Blender，專為 AI 代理打造——包含 3D B-rep 建模引擎、CLI 與 MCP 伺服器。",
+        "language": "Rust",
+        "stars": 4394,
+        "gain": 4394,
+        "days": 7,
+        "series": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          2071,
+          4394
+        ]
+      },
+      {
         "fullName": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
         "description": "開源 AI 影片編輯器：編輯你自己的素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式建立及重製任何影片。撰寫 HTML，輸出為 MP4。由 HeyGen 開發。",
@@ -2092,25 +2111,6 @@
           null,
           47328,
           48026
-        ]
-      },
-      {
-        "fullName": "DeadInternetStudios/100x-engineer-skill",
-        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-        "description": "100x 是由前 Cursor 工程師開發的技能，可將提示詞轉換為經過形式驗證、可用於正式環境的程式碼。",
-        "language": "JavaScript",
-        "stars": 3963,
-        "gain": 3852,
-        "days": 7,
-        "series": [
-          111,
-          1167,
-          1777,
-          2323,
-          3034,
-          null,
-          3520,
-          3963
         ]
       }
     ],
