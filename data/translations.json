@@ -12,8 +12,8 @@
     "zh": "免費、開源的書籍搜尋、閱讀器與圖書館系統。"
   },
   "BryceYuuu/RUN": {
-    "source": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 110 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
-    "zh": "RUN · 润：中國護照持有人的海外移居手冊。歐洲 36 國 110 條移民路線 + 13 個主要移民地區：數位游牧簽證、歐盟藍卡、技術移民、留學轉工作、創業自雇、投資居留，每條附官方來源，持續更新。"
+    "source": "RUN · 润：中国护照持有人的海外移居手册。欧洲 36 国 111 条移民路线 + 13 个主要移民地区：数字游民签证、欧盟蓝卡、技术移民、留学转工作、创业自雇、投资居留，每条附官方来源，持续更新。",
+    "zh": "RUN · 潤：中國護照持有人的海外移居手冊。歐洲 36 國 111 條移民路線 + 13 個主要移民地區：數位游牧簽證、歐盟藍卡、技術移民、留學轉工作、創業自僱、投資居留，每條附官方來源，持續更新。"
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "source": "Chrome DevTools for coding agents",
@@ -364,8 +364,8 @@
     "zh": "git 中的世界法律：任何條文、任何國家、任何日期，以及寫下每個字的法律。"
   },
   "libracoder/kiri": {
-    "source": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
-    "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器執行環境，是免費的 Ngrok 替代方案。"
+    "source": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
+    "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器，並提供免費公開連結，方便分享你正在執行的內容。"
   },
   "man15h/tellyscope": {
     "source": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.",
@@ -744,8 +744,8 @@
     "zh": "Antigravity 2.0 原生介面增強外掛：介面漢化、類 Codex 緊湊排版與階段匯報、上下文與快取監控、工作階段分支及本機用量面板"
   },
   "alesha-pro/llm.asm": {
-    "source": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-    "zh": "以 100% 純 x86-64 NASM 組合語言實作的 Qwen3-0.6B 推論程式（12 KB）、裸機可開機作業系統（22 KB），以及附即時點字 TUI 的從零開始 Mini-GPT 訓練器（32 KB）。零 C、零 libc、零相依套件。"
+    "source": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "zh": "超越 Linux、CUDA 與作業系統：裸機 UEFI Ring-0 自我演化 AI 作業系統，以純 x86-64 NASM 與 SM86 SASS 在單張 RTX 3090 上執行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中提供 64K 上下文，Tiny C + 熱重載）。"
   },
   "leanprover-community/riemann-hypothesis": {
     "source": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
@@ -764,8 +764,8 @@
     "zh": "針對 NVIDIA RTX 顯示卡調校的 VIctory（Xbox Series 相容層）：Series X 在 2560x1440 下搭配 DLSS，於 RTX 5070 上約 26–30 fps，DLSS 影格生成 2x–6x，F1 設定選單與 F3 統計面板，開放水域無黑色方塊。由多個儲存庫整合而成。不含遊戲檔案或 NVIDIA 檔案。"
   },
   "zephyr4123/snug": {
-    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控与向日葵（官方适配版）的显示与操作增强：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device: display and input enhancements for UU Remote, CrossDesk, AskLink and Sunlogin (official port), with a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
-    "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU 遠程、CrossDesk、連連控與向日葵（官方適配版）的顯示與操作增強：每台裝置專屬螢幕，畫面鋪滿無黑邊；觸控與桌面兩種模式；原生觸控手勢，App 資源庫。"
+    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
+    "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU远程、CrossDesk、连连控、RustDesk（自建伺服器）與向日葵（官方適配版）：每台裝置專屬螢幕，畫面鋪滿無黑邊；觸控、桌面兩種模式；原生觸控手勢，App 資源庫。"
   },
   "Codelab781/windows-clipboard-sync-manager": {
     "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
@@ -924,8 +924,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 282 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "以 Claude Fable 5.2 建構、可實際開啟的遊戲、3D 世界與網頁——282 個可用作品（已檢查每個連結）+ 164 個影片示範，每個都附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "以 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁——286 件可運行作品（每個連結均已檢查）＋ 165 支影片展示，各附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -1018,5 +1018,109 @@
   "xmz28/CarWithin": {
     "source": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
     "zh": "在 iPhone 上直接執行和操作 CarPlay，支援瀏覽器投影、無線 CarLife 和相容儀表。"
+  },
+  "21stware/bowel": {
+    "source": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+    "zh": "適用於 macOS、Windows、Linux 與 Android 的原生 mihomo（Clash Meta）客戶端：以 GPU 渲染的 Go 介面，不使用 Electron 或 WebView。支援規則、TUN、閘道模式、CLI/TUI，並內建 MCP 伺服器。"
+  },
+  "BitterSecurity/Decepticon": {
+    "source": "Autonomous Hacking Agent for Red Team",
+    "zh": "供紅隊使用的自主式駭客 Agent"
+  },
+  "Forward-Future/scarlet": {
+    "source": "Scarlet is an AI video editor for macOS and Windows.",
+    "zh": "Scarlet 是適用於 macOS 與 Windows 的 AI 影片剪輯軟體。"
+  },
+  "Infisical/infisical": {
+    "source": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "zh": "Infisical 是開源平台，用於保護機密、憑證、存取權限與 AI Agent。"
+  },
+  "LadybirdBrowser/ladybird": {
+    "source": "Truly independent web browser",
+    "zh": "真正獨立的網頁瀏覽器"
+  },
+  "NVIDIA/auto-ontology": {
+    "source": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+    "zh": "Auto Ontology 是一個 Python 框架，用於在資料之上建立語意化、基於圖的推理層。它能實現確定性的查詢生成、更精準的上下文檢索，並為 LLM 與 Agent 工作流程提供更具可解釋性的 AI。"
+  },
+  "TauricResearch/TradingAgents": {
+    "source": "TradingAgents: Towards Agentic Finance Research",
+    "zh": "TradingAgents：邁向代理式金融研究"
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "source": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+    "zh": "🎓 一條通往計算機科學自學教育的道路！"
+  },
+  "VoltAgent/awesome-design-md": {
+    "source": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "zh": "收錄熱門品牌設計系統分析的 DESIGN.md 檔案集合。將其放入專案中，讓程式撰寫 Agent 生成相符的使用者介面。"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+    "source": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+    "zh": "LLM 驅動的多市場股票智慧分析系統：多來源行情、即時新聞、決策看板與自動推送，支援零成本定時執行。"
+  },
+  "alexeyw/lot-map": {
+    "source": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+    "zh": "Claude Code 的 Lot Map：在對話旁顯示即時地圖，呈現 Agent 正在執行的動作。工具呼叫、模型步驟、Hook、技能與子 Agent 會在發生時即時亮起。僅限本機運作，支援 8 種語言。"
+  },
+  "bitcoin/bitcoin": {
+    "source": "Bitcoin Core integration/staging tree",
+    "zh": "Bitcoin Core 整合／暫存樹"
+  },
+  "google/elephant-goldfish-model": {
+    "source": "Open-source plugin for designing and reviewing software with agents",
+    "zh": "用於以 Agent 設計與審查軟體的開源外掛程式"
+  },
+  "isaac-btw/AmericasLauncher": {
+    "source": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+    "zh": "現代化的 Windows 啟動器，可在 Windows 上自動設定、更新、建置並啟動 Xbox Series X|S（GDK）相容層，並內建即時移植進度追蹤。"
+  },
+  "laravel/go": {
+    "source": "Laravel Go is a full-stack web framework for ambitious applications.",
+    "zh": "Laravel Go 是一套為雄心勃勃的應用程式打造的全端網頁框架。"
+  },
+  "luka0x12/Lyra": {
+    "source": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "zh": "使用單張 RTX 3060 Ti 從零開始、以 64 億 tokens 訓練的 3.26 億參數僅解碼器 Transformer。包含完整的預訓練、SFT 與推論流程。"
+  },
+  "mankidev/antialgorithm": {
+    "source": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+    "zh": "Agent 技能，引導模型在創意工作中避開最先想到、最平庸的選項：命名、點子、標誌、海報、使用者介面。"
+  },
+  "margbug01/MyDouyin": {
+    "source": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+    "zh": "開源原生抖音桌面客戶端 & 紅果短劇電腦版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模擬器，支援引力場、原生硬解不寫盤、串流解密與彈幕評論"
+  },
+  "mattpocock/skills": {
+    "source": "Skills for Real Engineers. Straight from my .agents directory.",
+    "zh": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。"
+  },
+  "microsoft/FreeHand": {
+    "source": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+    "zh": "Freehand 是一套 Agent 執行框架（harness），將決策權交給模型：約 200 字的提示詞、一個 bash 工具、一個由模型自行編輯的上下文，以及上下文、成本與時間的計量器。搭配前沿模型時，其表現優於 Codex、Claude Code、Gemini CLI、OpenCode、Pi 與 DeepSeek Harness，在我們測試的每種設定中都以最低成本獲得最高分。"
+  },
+  "p-e-w/heretic": {
+    "source": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "zh": "免訓練的語言模型修改：移除審查、抑制低品質內容（slop）、減少諂媚傾向等功能。"
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "source": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+    "zh": "適用於 Android 與 Linux 的輕量級、類 LXC 容器執行環境。以零效能損耗原生執行完整的 Linux 發行版。"
+  },
+  "stablyai/orca": {
+    "source": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "zh": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。"
+  },
+  "thesysdev/openui": {
+    "source": "The Open Standard for Generative UI",
+    "zh": "生成式 UI 的開放標準"
+  },
+  "tyr0nsur/Darner": {
+    "source": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
+    "zh": "Darner：在 Windows 電腦上模擬 Xbox Series X|S 遊戲的模擬器。鏡像每分鐘同步一次。如有問題請回報，並將 PR 提交至官方儲存庫。"
+  },
+  "yc-software/qm": {
+    "source": "Multiplayer agent harness for teams",
+    "zh": "供團隊使用的多人 Agent 執行框架"
   }
 }
