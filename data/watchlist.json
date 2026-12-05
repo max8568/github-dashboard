@@ -1332,146 +1332,146 @@
   "p-e-w/heretic": {
     "lastSeen": "2026-12-05",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NVIDIA/auto-ontology": {
     "lastSeen": "2026-12-05",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "google/elephant-goldfish-model": {
     "lastSeen": "2026-12-05",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ZhuLinsen/daily_stock_analysis": {
     "lastSeen": "2026-12-05",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "LadybirdBrowser/ladybird": {
     "lastSeen": "2026-12-05",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anthropics/formal-math": {
     "lastSeen": "2026-12-05",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "VoltAgent/awesome-design-md": {
     "lastSeen": "2026-12-05",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "stablyai/orca": {
     "lastSeen": "2026-12-05",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "yc-software/qm": {
     "lastSeen": "2026-12-05",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mattpocock/skills": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "bitcoin/bitcoin": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "thesysdev/openui": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "andrewyng/openworker": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Universidade-Livre/ciencia-da-computacao": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ravindu644/Droidspaces-OSS": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "BitterSecurity/Decepticon": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Infisical/infisical": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "TauricResearch/TradingAgents": {
     "lastSeen": "2026-12-05",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "nvdriver/nvdriver": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "microsoft/FreeHand": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "isaac-btw/AmericasLauncher": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "laravel/go": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "margbug01/MyDouyin": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "luka0x12/Lyra": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Forward-Future/scarlet": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "tyr0nsur/Darner": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "alexeyw/lot-map": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "21stware/bowel": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mankidev/antialgorithm": {
     "lastSeen": "2026-12-05",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
