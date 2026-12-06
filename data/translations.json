@@ -340,8 +340,8 @@
     "zh": "代理技能"
   },
   "jhaizhou-ops/S2Arm": {
-    "source": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphics direct to Metal, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。",
-    "zh": "在 iPhone、iPad 與 Mac 上原生執行你自己的 Switch 遊戲：遊戲程式碼重寫為 ARM64、圖形直接輸出至 Metal，一個應用程式涵蓋整個遊戲庫。自備遊戲與金鑰。"
+    "source": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+    "zh": "在 iPhone、iPad、Mac 與 Android 上原生運行你自己的 Switch 遊戲（Beta）：遊戲程式碼改寫為 ARM64，圖形直接透過 Metal（Apple）與 Vulkan（Android）輸出，一個應用程式涵蓋整個遊戲庫。請自備遊戲與金鑰。把你自己的 Switch 遊戲原生帶到 iPhone / iPad / Mac / 安卓（Beta）。"
   },
   "jingyaogong/minimind": {
     "source": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -592,8 +592,8 @@
     "zh": "12 個視覺參考圖庫與瀏覽器無限畫布 AI 創作台（5,700+ 素材、中英提示詞、多圖比較、ComfyUI 與 MCP）· 瀏覽器中的視覺參考圖庫與無限畫布 AI 創作台"
   },
   "haziqahmedqasmi/PeakCut": {
-    "source": "AI clipping for long videos and live streams. Self-hosted, bring your own AI key.",
-    "zh": "適用於長影片與直播的 AI 剪輯工具。可自行架設，使用你自己的 AI 金鑰。"
+    "source": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
+    "zh": "適用於長影片與直播的 AI 剪輯：產出可用於 Shorts、Reels 與 TikTok 的 9:16 帶字幕短片。可自行架設並使用你自己的 AI 金鑰，或前往 peakcut.live 使用完整版。"
   },
   "voyager-so/vork": {
     "source": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
@@ -716,8 +716,8 @@
     "zh": "在一般 CPU 上快速進行本地 LLM 推論。無需 GPU，僅需 8 GB 記憶體。提供與 OpenAI 相容的伺服器。"
   },
   "Avaneesh-Inamdar/Stream-Tube-Desktop": {
-    "source": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
-    "zh": "以 Rust 開發的 Windows 原生 YouTube 客戶端，內建 SponsorBlock、DeArrow 與 Return YouTube Dislike"
+    "source": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+    "zh": "適用於 Windows、Linux 與 Android 的原生 YouTube 用戶端，內建 SponsorBlock、DeArrow 與 Return YouTube Dislike。無廣告、無追蹤。"
   },
   "DEEIX-AI/Winc": {
     "source": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
@@ -1122,5 +1122,61 @@
   "yc-software/qm": {
     "source": "Multiplayer agent harness for teams",
     "zh": "供團隊使用的多人 Agent 執行框架"
+  },
+  "Alishahryar1/free-claude-code": {
+    "source": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "zh": "透過終端機、應用程式、IDE 或手機免費使用 Claude Code、Codex、Antigravity、VSCode、Pi 與 OpenCode（以及另外 6 種 harness）（13 億以上免費 token），現在也能像 OpenClaw 一樣透過瀏覽器使用原生瀏覽器工作階段（多 harness + 多模型）（支援語音，且符合服務條款）"
+  },
+  "ArnasDon/wacrm": {
+    "source": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "zh": "適用於 WhatsApp 的可自架 CRM 範本，包含共用收件匣、聯絡人、銷售管線、群發訊息，以及無程式碼自動化。Fork 它、套用你的品牌、自行架設。"
+  },
+  "DEEIX-AI/cpui": {
+    "source": "Native desktop apps in Rust, rendered on the CPU.",
+    "zh": "以 Rust 撰寫、透過 CPU 渲染的原生桌面應用程式。"
+  },
+  "Dodaios/ste80-humanizer": {
+    "source": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+    "zh": "STE80 Humanizer：Agent 技能，可移除 AI 痕跡，並將文字改寫至 ASD-STE100（Simplified Technical English，簡化技術英文）約 80% 的水準。此為 Andrej Karpathy 分享的方法。"
+  },
+  "Niko1221/Strata": {
+    "source": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "zh": "在任何消費級硬體上運行大型 AI 模型：支援 Windows / Linux / Mac 的一鍵安裝。Strata 推論引擎支援所有 Intel、AMD、Nvidia 與 Apple 硬體。"
+  },
+  "Wow-CaiCai/Coda": {
+    "source": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
+    "zh": "好的音樂，沒有「圍牆」。面向 Mac、iPhone 與 iPad 的原生 SwiftUI 音樂用戶端，在同一介面搜尋、收藏、播放網易雲音樂、QQ 音樂、酷狗音樂與汽水音樂。"
+  },
+  "figma/mcp-server-guide": {
+    "source": "A guide on how to use the Figma MCP server",
+    "zh": "介紹如何使用 Figma MCP 伺服器的指南"
+  },
+  "gamingwithhomie/larp": {
+    "source": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "zh": "larp（CNF Build）— GPL-3.0-or-later 授權的 Xbox Series 轉 Windows D3D12 相容層原始碼（commit 1c2a608）。不含任何遊戲檔案、程式碼或素材。"
+  },
+  "ggml-org/llama.cpp": {
+    "source": "LLM inference in C/C++",
+    "zh": "以 C/C++ 實作的 LLM 推論"
+  },
+  "jundot/omlx": {
+    "source": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "zh": "適用於 Apple Silicon 的 LLM 推論伺服器，具備連續批次處理與 SSD 快取，並可透過 macOS 選單列管理"
+  },
+  "openai/mcpfs": {
+    "source": "MCP Filesystem Tools",
+    "zh": "MCP 檔案系統工具"
+  },
+  "unslothai/unsloth": {
+    "source": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "zh": "用於執行與訓練 LLM 及擴散模型的本機 UI。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+  },
+  "wesmar/wsa-next": {
+    "source": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.",
+    "zh": "WSA-Next：在 Windows 11、Windows 10 與 ARM64 上為 WSA 提供的 Android 15，以 AOSP 建置，搭配 Google Play 與 Linux 6.18。包含 C++23 安裝程式、藍牙、Windows Hello 指紋辨識、SIM/SMS/MMS、透過 Windows Hello 或可選的 Magisk 取得 root 權限、Vulkan 1.2、按鍵對應工具、ARM64 ndk_translation。免費、MIT 授權，並經 Certum 簽署。"
+  },
+  "zheznanohana/nekodrop": {
+    "source": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+    "zh": "用筆電內建無線網卡在 Windows 上原生收發 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上網，無需 USB 網卡、虛擬機或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac"
   }
 }
