@@ -236,8 +236,8 @@
     "zh": "dsh-go — 把 DeepSeek Harness 裝進口袋：在手機本機執行，也能遙控你的電腦。"
   },
   "chadyi/StudyOnTV": {
-    "source": "StudyOnTV (Tiledaoti TV) — open-source Android TV app where kids unlock screen time by answering questions. Runs fully on the TV: no server, no account. Parents scan a QR code and manage questions from the LAN. Learn first. Watch later.",
-    "zh": "StudyOnTV（Tiledaoti TV）— 開源 Android TV 應用程式，孩子需回答問題才能解鎖螢幕時間。完全在電視上執行：無需伺服器、無需帳號。家長掃描 QR Code，即可透過區域網路管理題目。先學習，再觀看。"
+    "source": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
+    "zh": "StudyOnTV（題了個題）— 開源的 Android TV、平板與手機學習關卡，孩童需回答問題才能解鎖螢幕使用時間。完全在本機執行：無需伺服器、無需帳號。家長掃描 QR Code 即可透過區域網路管理。先學習，再觀看。"
   },
   "cloudflare/security-audit-skill": {
     "source": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
@@ -840,8 +840,8 @@
     "zh": "免費開源的 Windows 剪貼簿管理工具，具備可搜尋的歷史紀錄、圖片預覽、標籤、編輯與備份功能。"
   },
   "clipy-recorder/clipy": {
-    "source": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-    "zh": "AI 原生的螢幕錄影工具。錄下螢幕並同時說明，你分享的對象與你的 AI 代理都能取得內容。"
+    "source": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "zh": "開源、AI 原生的螢幕錄影工具。錄下螢幕並說話，Claude Code、Codex 與 Cursor 等 AI Agent 即可取得逐字稿、關鍵時刻與截圖。"
   },
   "flint63-code/gitdesk-windows": {
     "source": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
@@ -1178,5 +1178,53 @@
   "zheznanohana/nekodrop": {
     "source": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
     "zh": "用筆電內建無線網卡在 Windows 上原生收發 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上網，無需 USB 網卡、虛擬機或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac"
+  },
+  "AgenticOrgLab/ExecOrchestra": {
+    "source": "Heterogeneous Resource Routing and Orchestration",
+    "zh": "異質資源路由與編排"
+  },
+  "RinDig/icm-architect": {
+    "source": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "zh": "Agent 技能：將任何流程、想法或問題設計為 ICM 工作區（以資料夾結構作為 Agent 架構），或將現有資料夾重組為此種工作區"
+  },
+  "ThreatDefence/agentic-attack-detections": {
+    "source": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+    "zh": "針對 AI Agent 攻擊框架的偵測規則與 IOC：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。適用於 Microsoft Sentinel 與 Defender XDR 的 KQL 威脅狩獵查詢、Sigma、Suricata、Zeek、YARA、Splunk、Elastic、STIX 2.1。"
+  },
+  "gokayfem/glsl-studies": {
+    "source": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "zh": "454 個以 GLSL ES 3.00 撰寫、適用於 WebGL2 的程序化圖形研究，主題涵蓋編織布料、動物毛皮、冰川地形與大氣光學。每個研究都包含著色器原始碼與渲染預覽。"
+  },
+  "ibelick/skills": {
+    "source": "Making things with agents.",
+    "zh": "以 Agent 打造各種作品。"
+  },
+  "jesdga95/basalt": {
+    "source": "Local inference engine optimized for NVIDIA Blackwell",
+    "zh": "針對 NVIDIA Blackwell 最佳化的本機推論引擎"
+  },
+  "kunkundi/crossdesk": {
+    "source": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+    "zh": "一款輕量級跨平台遠端桌面軟體，支援 Web 用戶端存取。"
+  },
+  "larpcity/larp": {
+    "source": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "zh": "larp（CNF Build）- GPL-3.0-or-later 的 Xbox Series 至 Windows D3D12 相容層原始碼（commit 1c2a608）。不含遊戲檔案、程式碼或素材。"
+  },
+  "okimesem1983/blender-ai-mcp-addon": {
+    "source": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "zh": "適用於 Blender 的 AI 助手與 MCP 伺服器：視覺化聊天、場景工具、多 Agent 工作流程。支援 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode。Blender AI 外掛、3D 副駕駛、bpy Python 腳本、MCP 整合。"
+  },
+  "paipiange/uncensored-nsfw-ai-zh": {
+    "source": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "zh": "無審查 NSFW AI 圖像與影片工具導航（簡體中文漢化版，含 54 款工具與 8 款精選模型教學，18+）"
+  },
+  "rokartur/vsrustium": {
+    "source": "Visual Studio Code, rebuilt in Rust",
+    "zh": "以 Rust 重新打造的 Visual Studio Code"
+  },
+  "sybil-solutions/skill-distill": {
+    "source": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+    "zh": "將優質的 Claude Code／Codex 工作階段提煉為技能，讓開源權重模型可依循並重現該任務。"
   }
 }
