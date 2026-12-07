@@ -1547,61 +1547,61 @@
   "kunkundi/crossdesk": {
     "lastSeen": "2026-12-07",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "jesdga95/basalt": {
     "lastSeen": "2026-12-07",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "RinDig/icm-architect": {
     "lastSeen": "2026-12-07",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "larpcity/larp": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ibelick/skills": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "okimesem1983/blender-ai-mcp-addon": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "rokartur/vsrustium": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "AgenticOrgLab/ExecOrchestra": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sybil-solutions/skill-distill": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "gokayfem/glsl-studies": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ThreatDefence/agentic-attack-detections": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "paipiange/uncensored-nsfw-ai-zh": {
     "lastSeen": "2026-12-07",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }

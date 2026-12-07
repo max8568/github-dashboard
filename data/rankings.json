@@ -1886,6 +1886,25 @@
         ]
       },
       {
+        "fullName": "larpcity/larp",
+        "url": "https://github.com/larpcity/larp",
+        "description": "larp（CNF Build）- GPL-3.0-or-later 的 Xbox Series 至 Windows D3D12 相容層原始碼（commit 1c2a608）。不含遊戲檔案、程式碼或素材。",
+        "language": "HLSL",
+        "stars": 5931,
+        "gain": 5931,
+        "days": 7,
+        "series": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          3172,
+          5931
+        ]
+      },
+      {
         "fullName": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
         "description": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。",
@@ -1940,6 +1959,25 @@
           16059,
           16697,
           17270
+        ]
+      },
+      {
+        "fullName": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "description": "Agent 技能：將任何流程、想法或問題設計為 ICM 工作區（以資料夾結構作為 Agent 架構），或將現有資料夾重組為此種工作區",
+        "language": "Python",
+        "stars": 7342,
+        "gain": 4946,
+        "days": 7,
+        "series": [
+          2396,
+          2403,
+          2404,
+          2411,
+          2412,
+          3134,
+          6382,
+          7342
         ]
       },
       {
@@ -2073,44 +2111,6 @@
           12024,
           12469,
           13134
-        ]
-      },
-      {
-        "fullName": "pbakaus/impeccable",
-        "url": "https://github.com/pbakaus/impeccable",
-        "description": "程式碼代理的設計詞彙。以 polish 與 bolder 引導，以 critique 與 audit 審查，在 AI 粗製濫造的內容出貨前將其攔下。",
-        "language": "Rust",
-        "stars": 123045,
-        "gain": 4044,
-        "days": 7,
-        "series": [
-          119001,
-          119858,
-          null,
-          120766,
-          121467,
-          122077,
-          122540,
-          123045
-        ]
-      },
-      {
-        "fullName": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers",
-        "description": "一套真正有效的代理技能框架與軟體開發方法論。",
-        "language": "Shell",
-        "stars": 333925,
-        "gain": 4008,
-        "days": 7,
-        "series": [
-          329917,
-          331145,
-          null,
-          331149,
-          332168,
-          332862,
-          333343,
-          333925
         ]
       }
     ],
