@@ -552,8 +552,8 @@
     "zh": "muse.ai 註冊與邀請碼兌換協定研究（純 HTTP Python 實作）"
   },
   "imxieyi/Kernarium": {
-    "source": "Run real Linux kernel natively on iOS",
-    "zh": "在 iOS 上原生執行真正的 Linux 核心"
+    "source": "Run Android with real Linux kernel natively on iOS.",
+    "zh": "在 iOS 上原生運行搭載真正 Linux 核心的 Android。"
   },
   "ItsNotRexed/Leonida": {
     "source": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
@@ -924,8 +924,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "以 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁——286 件可運行作品（每個連結均已檢查）＋ 165 支影片展示，各附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 301 live works (every link checked) + 173 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "以 Claude Fable 5.2 打造、可以實際開啟的遊戲、3D 世界與網頁——301 件可運行作品（每個連結都已檢查）加上 173 個影片示範，每項皆附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -1096,8 +1096,8 @@
     "zh": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。"
   },
   "microsoft/FreeHand": {
-    "source": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
-    "zh": "Freehand 是一套 Agent 執行框架（harness），將決策權交給模型：約 200 字的提示詞、一個 bash 工具、一個由模型自行編輯的上下文，以及上下文、成本與時間的計量器。搭配前沿模型時，其表現優於 Codex、Claude Code、Gemini CLI、OpenCode、Pi 與 DeepSeek Harness，在我們測試的每種設定中都以最低成本獲得最高分。"
+    "source": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+    "zh": "一個將決策交給模型的代理框架：僅有一個 bash 工具、約 200 字的提示詞、由模型自行管理的上下文，以及對上下文、成本與時間的計量器。預設工作流程能協助較弱的模型，但會拖累前沿模型；搭配前沿模型時，Freehand 比主流框架更好、更便宜、也更快。"
   },
   "p-e-w/heretic": {
     "source": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -1144,8 +1144,8 @@
     "zh": "在任何消費級硬體上運行大型 AI 模型：支援 Windows / Linux / Mac 的一鍵安裝。Strata 推論引擎支援所有 Intel、AMD、Nvidia 與 Apple 硬體。"
   },
   "Wow-CaiCai/Coda": {
-    "source": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐与汽水音乐。",
-    "zh": "好的音樂，沒有「圍牆」。面向 Mac、iPhone 與 iPad 的原生 SwiftUI 音樂用戶端，在同一介面搜尋、收藏、播放網易雲音樂、QQ 音樂、酷狗音樂與汽水音樂。"
+    "source": "好的音乐，没有“围墙”。面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端。",
+    "zh": "好的音樂，沒有「圍牆」。面向 Mac、iPhone 與 iPad 的原生 SwiftUI 音樂客戶端。"
   },
   "figma/mcp-server-guide": {
     "source": "A guide on how to use the Figma MCP server",
@@ -1192,8 +1192,8 @@
     "zh": "針對 AI Agent 攻擊框架的偵測規則與 IOC：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。適用於 Microsoft Sentinel 與 Defender XDR 的 KQL 威脅狩獵查詢、Sigma、Suricata、Zeek、YARA、Splunk、Elastic、STIX 2.1。"
   },
   "gokayfem/glsl-studies": {
-    "source": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-    "zh": "454 個以 GLSL ES 3.00 撰寫、適用於 WebGL2 的程序化圖形研究，主題涵蓋編織布料、動物毛皮、冰川地形與大氣光學。每個研究都包含著色器原始碼與渲染預覽。"
+    "source": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "zh": "547 個以 GLSL ES 3.00 撰寫、適用於 WebGL2 的程序化圖形研究，主題涵蓋編織布料、動物毛皮、冰河地形與大氣光學。每項研究皆附著色器原始碼與渲染預覽。"
   },
   "ibelick/skills": {
     "source": "Making things with agents.",
@@ -1226,5 +1226,53 @@
   "sybil-solutions/skill-distill": {
     "source": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
     "zh": "將優質的 Claude Code／Codex 工作階段提煉為技能，讓開源權重模型可依循並重現該任務。"
+  },
+  "Futureppo/fuck_baidunetdisk": {
+    "source": "去你妈的限速，百度网盘不限速下载！",
+    "zh": "去你媽的限速，百度网盘不限速下載！"
+  },
+  "HKUDS/Game-Anything": {
+    "source": "Game-Anything: Play Games. Learn Anything",
+    "zh": "Game-Anything：玩遊戲，學任何東西"
+  },
+  "avelino/awesome-go": {
+    "source": "A curated list of awesome Go frameworks, libraries and software",
+    "zh": "精選的優秀 Go 框架、函式庫與軟體清單。"
+  },
+  "flectar/mail": {
+    "source": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+    "zh": "從底層為速度而打造。Flectar Mail 提供原生效能、瞬間啟動，閒置時私有記憶體約 20 MB。"
+  },
+  "jackwener/OpenCLI": {
+    "source": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+    "zh": "將任何網站變成 CLI，讓 AI 代理程式使用你已登入的瀏覽器。"
+  },
+  "lukasz-madon/awesome-remote-job": {
+    "source": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+    "zh": "精選的遠端工作機會與資源清單，靈感來自 https://github.com/vinta/awesome-python"
+  },
+  "magnitudedev/magnitude": {
+    "source": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "zh": "開源推論引擎，將模型分散到你的 GPU、記憶體與 SSD 上，讓它們能在一般的 Mac 與 PC 上運行。支援 Apple Silicon、NVIDIA、AMD、Intel，或僅使用 CPU。"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "source": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "zh": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。"
+  },
+  "tarpetos/mimvox": {
+    "source": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+    "zh": "在自己的電腦上複製你自己的聲音：以你的聲音用 60 多種語言朗讀任何文字，並將影片配音成另一種語言。完全在本機執行。早期版本。"
+  },
+  "tt-a1i/archify": {
+    "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "zh": "將任何想法、計畫或程式碼庫轉化為互動式圖表或單頁解答：10 種圖表類型、架構診斷、故事影片與 PR 導覽。為 Claude Code、Codex、Cursor 等工具打造的 Agent Skill。"
+  },
+  "wrong-nebula/sculta": {
+    "source": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "zh": "為 AI 代理程式打造、以純 Rust 重寫的無頭 Blender，體積僅 1.2 MB——包含 3D B-rep 建模引擎、CLI 與 MCP 伺服器。"
+  },
+  "xikhar/pixelcore": {
+    "source": "An Agent Skill for making pixel art games and animations",
+    "zh": "用於製作像素風遊戲與動畫的 Agent Skill。"
   }
 }
