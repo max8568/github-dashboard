@@ -56,8 +56,8 @@
     "zh": "「CLI-Anything：讓所有軟體都原生支援代理」-- CLI-Hub: https://clianything.cc/"
   },
   "HKUDS/DeepTutor": {
-    "source": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "zh": "DeepTutor：終身個人化家教。https://deeptutor.info/."
+    "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+    "zh": "DeepTutor：終身個人化家教。開源文件：https://deeptutor.info；大眾產品：https://deeptutor.studio/。"
   },
   "HRuiCcc/RuiC-PoseAtlas": {
     "source": "RuiC-PoseAtlas｜姿态 + 衣装双图鉴：288 组人体姿态 × 5 视角 × 1,439 张人台线稿，加 1,407 套无人物衣装 × 8 分类 × 86 个三语标签。中/英/日切换、搜索筛选、键盘浏览、原图下载，纯静态零依赖。",
@@ -924,8 +924,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 301 live works (every link checked) + 173 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "以 Claude Fable 5.2 打造、可以實際開啟的遊戲、3D 世界與網頁——301 件可運行作品（每個連結都已檢查）加上 173 個影片示範，每項皆附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "使用 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁——共 304 件可運作作品（每個連結皆已檢查）＋175 個影片示範，每件皆附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -1012,8 +1012,8 @@
     "zh": "一個利用你閒置運算資源、用於本地模型的訓練引擎。"
   },
   "wrong-nebula/forma": {
-    "source": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "zh": "一個 1.2 MB、以純 Rust 重寫的無頭 Blender，專為 AI 代理打造——包含 3D B-rep 建模引擎、CLI 與 MCP 伺服器。"
+    "source": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "zh": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。"
   },
   "xmz28/CarWithin": {
     "source": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
@@ -1116,8 +1116,8 @@
     "zh": "生成式 UI 的開放標準"
   },
   "tyr0nsur/Darner": {
-    "source": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
-    "zh": "Darner：在 Windows 電腦上模擬 Xbox Series X|S 遊戲的模擬器。鏡像每分鐘同步一次。如有問題請回報，並將 PR 提交至官方儲存庫。"
+    "source": "Darner is an emulator for Xbox Series X|S games on Windows. Mirror checked every 10 minutes.",
+    "zh": "Darner 是一款可在 Windows 上執行 Xbox Series X|S 遊戲的模擬器。鏡像每 10 分鐘檢查一次。"
   },
   "yc-software/qm": {
     "source": "Multiplayer agent harness for teams",
@@ -1244,8 +1244,8 @@
     "zh": "從底層為速度而打造。Flectar Mail 提供原生效能、瞬間啟動，閒置時私有記憶體約 20 MB。"
   },
   "jackwener/OpenCLI": {
-    "source": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
-    "zh": "將任何網站變成 CLI，讓 AI 代理程式使用你已登入的瀏覽器。"
+    "source": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "zh": "將任何網站變成你的 CLI，並為 AI 代理（Claude Code、Cursor、MCP）自動化你已登入的 Chrome。內建 170 多種網站介面卡，並提供通用瀏覽器基元。"
   },
   "lukasz-madon/awesome-remote-job": {
     "source": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
@@ -1268,11 +1268,91 @@
     "zh": "將任何想法、計畫或程式碼庫轉化為互動式圖表或單頁解答：10 種圖表類型、架構診斷、故事影片與 PR 導覽。為 Claude Code、Codex、Cursor 等工具打造的 Agent Skill。"
   },
   "wrong-nebula/sculta": {
-    "source": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "zh": "為 AI 代理程式打造、以純 Rust 重寫的無頭 Blender，體積僅 1.2 MB——包含 3D B-rep 建模引擎、CLI 與 MCP 伺服器。"
+    "source": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "zh": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。"
   },
   "xikhar/pixelcore": {
     "source": "An Agent Skill for making pixel art games and animations",
     "zh": "用於製作像素風遊戲與動畫的 Agent Skill。"
+  },
+  "Aaryan1524/Visualize": {
+    "source": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+    "zh": "一款 Agent Skill，可將一行請求轉換為逐步導覽的視覺化解說：一張經運行模型核對的圖表、一段解說語音，以及會預測並練習的讀者。"
+  },
+  "atomsprout/vphone-windows": {
+    "source": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "zh": "在 x86-64 Windows 上以視窗應用程式執行完整 iOS：基於 QEMU 的模擬虛擬 iPhone，透過 Vulkan 進行 GPU 繪製。"
+  },
+  "elastic/elasticsearch": {
+    "source": "Free and Open Source, Distributed, RESTful Search Engine",
+    "zh": "免費且開源、分散式、RESTful 搜尋引擎"
+  },
+  "fluxcd/flux2": {
+    "source": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+    "zh": "開放且可擴充的 Kubernetes 持續交付方案，由 GitOps Toolkit 驅動。"
+  },
+  "goharbor/harbor": {
+    "source": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+    "zh": "Harbor 是 CNCF 已畢業的開源容器映像檔儲存庫，可透過政策、角色型存取控制、漏洞掃描與簽章，安全地管理容器映像檔及其他 OCI artifacts。"
+  },
+  "google-deepmind/formal-papers": {
+    "source": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "zh": "以 Lean 4 撰寫、經機器驗證的數學與電腦科學形式化內容開放合集"
+  },
+  "grafana/loki": {
+    "source": "Like Prometheus, but for logs.",
+    "zh": "類似 Prometheus，但用於日誌。"
+  },
+  "helm/helm": {
+    "source": "The Kubernetes Package Manager",
+    "zh": "Kubernetes 套件管理器"
+  },
+  "nodejs/node": {
+    "source": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "zh": "Node.js JavaScript 執行環境 ✨🐢🚀✨"
+  },
+  "openartifactsai/open-artifacts": {
+    "source": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+    "zh": "開放、與代理及模型無關的產物，全部以純檔案形式儲存在本機——可編輯、留言並匯出投影片、UI 設計、設計系統、白板、試算表、儀表板、文件與動態效果。"
+  },
+  "prettier/prettier": {
+    "source": "Prettier is an opinionated code formatter.",
+    "zh": "Prettier 是一款有主見的程式碼格式化工具。"
+  },
+  "prometheus/prometheus": {
+    "source": "The Prometheus monitoring system and time series database.",
+    "zh": "Prometheus 監控系統與時間序列資料庫。"
+  },
+  "rancher/rancher": {
+    "source": "Complete container management platform",
+    "zh": "完整的容器管理平台"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "source": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+    "zh": "學習 AI 工程！學會它、動手做、為他人推出。"
+  },
+  "ruvnet/ruflo": {
+    "source": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+    "zh": "🌊 原始的代理框架。部署智慧型多人群集、協調自主工作流程，並建構對話式 AI 系統。具備自適應記憶、自我學習智慧、聯邦機制、向量 RAG 整合，並原生支援 Claude Code / Codex / Hermes 等更多已整合的工具。"
+  },
+  "sai2fast/zword": {
+    "source": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "zh": "專為 AI 代理打造的逆向工程引擎。數秒內反編譯整個二進位檔；每個答案都以原始位元組為依據。"
+  },
+  "seeARMS/keystone": {
+    "source": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+    "zh": "免費、開源的虛擬 AI Key 與 AI Port，適用於 UniFi Protect：以自然語言搜尋、產生事件描述，並透過本地模型處理第三方攝影機偵測。作者：Colin Armstrong。"
+  },
+  "sfumato-ai/tela": {
+    "source": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+    "zh": "專為 MiniMax-H3 打造的裸機 C++20/CUDA 推論引擎——比 ComfyUI 快 +81%、3 GB VRAM 串流、原生 4–16 MP 靜態影像，以及 FL2VA 與免解碼器的 pi-H3 1.5。"
+  },
+  "zeux/meshoptimizer": {
+    "source": "Mesh optimization library that makes meshes smaller and faster to render",
+    "zh": "網格最佳化函式庫，使網格更小、渲染更快。"
+  },
+  "zhojyu/nedo": {
+    "source": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "zh": "神經可變形最佳化器（NeDO）的實作，一種通用神經求解器。"
   }
 }
