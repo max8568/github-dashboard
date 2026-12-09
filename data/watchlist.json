@@ -1682,101 +1682,101 @@
   "helm/helm": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ruvnet/ruflo": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "prettier/prettier": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "fluxcd/flux2": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "rohitg00/ai-engineering-from-scratch": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "elastic/elasticsearch": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "nodejs/node": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "rancher/rancher": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "goharbor/harbor": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "zeux/meshoptimizer": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "prometheus/prometheus": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "grafana/loki": {
     "lastSeen": "2026-12-09",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "zhojyu/nedo": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Aaryan1524/Visualize": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "google-deepmind/formal-papers": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sai2fast/zword": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "openartifactsai/open-artifacts": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sfumato-ai/tela": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "seeARMS/keystone": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "atomsprout/vphone-windows": {
     "lastSeen": "2026-12-09",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
