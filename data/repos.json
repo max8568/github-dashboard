@@ -971,12 +971,6 @@
     "language": "Rust",
     "stars": 3392
   },
-  "ubiquitarianism/leonida": {
-    "url": "https://github.com/ProjectLeonida/mandy",
-    "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-    "language": "Python",
-    "stars": 4964
-  },
   "R0Y00/Xbox2Windows": {
     "url": "https://github.com/R0Y00/Xbox2Windows",
     "description": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
@@ -1283,12 +1277,6 @@
     "language": "C",
     "stars": 2786
   },
-  "QuixiAI/nvdriver": {
-    "url": "https://github.com/nvdriver/nvdriver",
-    "description": "",
-    "language": "Rust",
-    "stars": 7752
-  },
   "readmet3xt-lab/foxhound": {
     "url": "https://github.com/readmet3xt-lab/foxhound",
     "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
@@ -1547,12 +1535,6 @@
     "language": "Go",
     "stars": 6154
   },
-  "wrong-nebula/forma": {
-    "url": "https://github.com/wrong-nebula/sculta",
-    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "language": "Rust",
-    "stars": 14192
-  },
   "mxhm11cr/WSM": {
     "url": "https://github.com/mxhm11cr/WSM",
     "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
@@ -1810,12 +1792,6 @@
     "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "language": "TypeScript",
     "stars": 3943
-  },
-  "gamingwithhomie/larp": {
-    "url": "https://github.com/larpcity/larp",
-    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "language": "HLSL",
-    "stars": 12400
   },
   "openai/mcpfs": {
     "url": "https://github.com/openai/mcpfs",

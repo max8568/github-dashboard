@@ -1753,7 +1753,7 @@
         ]
       },
       {
-        "fullName": "wrong-nebula/forma",
+        "fullName": "wrong-nebula/sculta",
         "url": "https://github.com/wrong-nebula/sculta",
         "description": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。",
         "language": "Rust",
@@ -1772,44 +1772,6 @@
         ]
       },
       {
-        "fullName": "wrong-nebula/sculta",
-        "url": "https://github.com/wrong-nebula/sculta",
-        "description": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。",
-        "language": "Rust",
-        "stars": 14192,
-        "gain": 14192,
-        "days": 7,
-        "series": [
-          null,
-          2063,
-          6064,
-          8190,
-          10320,
-          11751,
-          13098,
-          14192
-        ]
-      },
-      {
-        "fullName": "gamingwithhomie/larp",
-        "url": "https://github.com/larpcity/larp",
-        "description": "larp（CNF Build）— GPL-3.0-or-later 授權的 Xbox Series 轉 Windows D3D12 相容層原始碼（commit 1c2a608）。不含任何遊戲檔案、程式碼或素材。",
-        "language": "HLSL",
-        "stars": 12400,
-        "gain": 12400,
-        "days": 7,
-        "series": [
-          null,
-          null,
-          null,
-          null,
-          2117,
-          5931,
-          9912,
-          12400
-        ]
-      },
-      {
         "fullName": "larpcity/larp",
         "url": "https://github.com/larpcity/larp",
         "description": "larp（CNF Build）- GPL-3.0-or-later 的 Xbox Series 至 Windows D3D12 相容層原始碼（commit 1c2a608）。不含遊戲檔案、程式碼或素材。",
@@ -1822,7 +1784,7 @@
           null,
           null,
           null,
-          3172,
+          2117,
           5931,
           9912,
           12400
@@ -2019,25 +1981,6 @@
         ]
       },
       {
-        "fullName": "QuixiAI/nvdriver",
-        "url": "https://github.com/nvdriver/nvdriver",
-        "description": "",
-        "language": "Rust",
-        "stars": 7752,
-        "gain": 5300,
-        "days": 8,
-        "series": [
-          null,
-          5228,
-          6235,
-          6676,
-          7057,
-          7345,
-          7624,
-          7752
-        ]
-      },
-      {
         "fullName": "janestreet/agent_skills",
         "url": "https://github.com/janestreet/agent_skills",
         "description": "代理技能",
@@ -2111,6 +2054,63 @@
           217603,
           218083,
           218442
+        ]
+      },
+      {
+        "fullName": "Ebony-Vinyl/dsh-our-free-model",
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "description": "在 dsh 裡安裝這個外掛即可，無需登入、註冊或填寫 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在內的前沿模型——完全免費，不限量。",
+        "language": "JavaScript",
+        "stars": 96149,
+        "gain": 4365,
+        "days": 8,
+        "series": [
+          null,
+          92800,
+          93602,
+          94238,
+          94807,
+          95272,
+          95780,
+          96149
+        ]
+      },
+      {
+        "fullName": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "程式碼代理的設計詞彙。以 polish 與 bolder 引導，以 critique 與 audit 審查，在 AI 粗製濫造的內容出貨前將其攔下。",
+        "language": "Rust",
+        "stars": 124195,
+        "gain": 4337,
+        "days": 8,
+        "series": [
+          null,
+          120766,
+          121467,
+          122077,
+          122540,
+          123045,
+          123704,
+          124195
+        ]
+      },
+      {
+        "fullName": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "description": "適用於 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 的編輯式圖表設計。54 種圖表類型。自足的 HTML + SVG。無陰影。拒絕 Mermaid 式的粗製濫造。",
+        "language": "HTML",
+        "stars": 80863,
+        "gain": 4260,
+        "days": 8,
+        "series": [
+          null,
+          77659,
+          78493,
+          79202,
+          79567,
+          79919,
+          80498,
+          80863
         ]
       }
     ],

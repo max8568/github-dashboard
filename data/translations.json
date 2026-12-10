@@ -659,10 +659,6 @@
     "source": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
     "zh": "編譯為 WebAssembly 的真正 Linux 核心，不到一秒即可開機進入 shell。"
   },
-  "ubiquitarianism/leonida": {
-    "source": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-    "zh": "Leonida 的延續，為 GTA VI 的 Xbox 到 PC 移植介面。"
-  },
   "woniuniuniu/dsh-media-desk": {
     "source": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
     "zh": "DeepSeek Harness 自媒體工作台外掛：一句話記靈感，一鍵生成腳本、封面、配圖與分鏡"
@@ -1011,10 +1007,6 @@
     "source": "A training engine for your local model, using your idle compute",
     "zh": "一個利用你閒置運算資源、用於本地模型的訓練引擎。"
   },
-  "wrong-nebula/forma": {
-    "source": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "zh": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。"
-  },
   "xmz28/CarWithin": {
     "source": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
     "zh": "在 iPhone 上直接執行和操作 CarPlay，支援瀏覽器投影、無線 CarLife 和相容儀表。"
@@ -1150,10 +1142,6 @@
   "figma/mcp-server-guide": {
     "source": "A guide on how to use the Figma MCP server",
     "zh": "介紹如何使用 Figma MCP 伺服器的指南"
-  },
-  "gamingwithhomie/larp": {
-    "source": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "zh": "larp（CNF Build）— GPL-3.0-or-later 授權的 Xbox Series 轉 Windows D3D12 相容層原始碼（commit 1c2a608）。不含任何遊戲檔案、程式碼或素材。"
   },
   "ggml-org/llama.cpp": {
     "source": "LLM inference in C/C++",
