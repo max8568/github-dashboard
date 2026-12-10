@@ -576,8 +576,8 @@
     "zh": "用於在任何硬體與量化格式上逐步優化本地 LLM 服務速度（解碼、推測解碼、預填充、KV、啟動、TTFT）的 Agent 技能"
   },
   "EL4CTEO/fast-anything": {
-    "source": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-    "zh": "不要整個改寫成 Rust，只改寫那 5% 的慢速部分：先分析應用程式的效能，借助程式設計代理把熱點函式移植過去，並驗證行為一致。支援 Python、JS/TS、Ruby、Java、Kotlin、Go、PHP、C/C++、C#、R。"
+    "source": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+    "zh": "不要用 Rust 重寫。重寫那慢的 5%：分析你的應用程式效能，用你的編碼代理把熱點函式移植過去，並證明行為一致。"
   },
   "Renly1994/xiaotang-daozai": {
     "source": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
@@ -652,8 +652,8 @@
     "zh": "利用觸覺馬達讓你的 MacBook 觸控板「說話」。"
   },
   "pierridotite/mobile-agent-testers": {
-    "source": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-    "zh": "在 GitHub 免費 runners 上同時以 20 支不同手機運行 20 名 AI 測試員：Claude Code 代理程式在 iOS 模擬器與 Android 模擬器上，找出流程中斷、翻譯、版面配置與無障礙功能的錯誤。"
+    "source": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+    "zh": "AI 測試員，像真正使用者一樣操作你的行動應用程式。在 GitHub Actions 上，平行運行 20 支 Claude Code 代理於 20 部 iOS 與 Android 手機上。它們會回報損壞的流程、翻譯、版面配置與無障礙問題。"
   },
   "pithings/unkernel": {
     "source": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
@@ -760,8 +760,8 @@
     "zh": "針對 NVIDIA RTX 顯示卡調校的 VIctory（Xbox Series 相容層）：Series X 在 2560x1440 下搭配 DLSS，於 RTX 5070 上約 26–30 fps，DLSS 影格生成 2x–6x，F1 設定選單與 F3 統計面板，開放水域無黑色方塊。由多個儲存庫整合而成。不含遊戲檔案或 NVIDIA 檔案。"
   },
   "zephyr4123/snug": {
-    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted) and Sunlogin (official port): a dedicated screen per device, touch and desktop modes, native touch gestures and an App Library.",
-    "zh": "讓遠端 Mac 在任意裝置上獲得原生級體驗。支援 UU远程、CrossDesk、连连控、RustDesk（自建伺服器）與向日葵（官方適配版）：每台裝置專屬螢幕，畫面鋪滿無黑邊；觸控、桌面兩種模式；原生觸控手勢，App 資源庫。"
+    "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library.",
+    "zh": "讓遠端 Mac 在任何裝置上都有原生般的體驗。支援 UU遠程、CrossDesk、連連控、RustDesk（自架伺服器）、ToDesk 與向日葵（官方適配版）：每台裝置專屬螢幕，畫面填滿無黑邊；觸控與桌面兩種模式；原生觸控手勢，App 資源庫。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library."
   },
   "Codelab781/windows-clipboard-sync-manager": {
     "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
@@ -920,8 +920,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "使用 Claude Fable 5.2 打造、可實際開啟的遊戲、3D 世界與網頁——共 304 件可運作作品（每個連結皆已檢查）＋175 個影片示範，每件皆附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "使用 Claude Fable 5.2 打造、真正可以打開的遊戲、3D 世界與網頁——共 306 個可運行作品（每個連結都已檢查）與 175 個影片示範，每項都附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -1088,8 +1088,8 @@
     "zh": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。"
   },
   "microsoft/FreeHand": {
-    "source": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-    "zh": "一個將決策交給模型的代理框架：僅有一個 bash 工具、約 200 字的提示詞、由模型自行管理的上下文，以及對上下文、成本與時間的計量器。預設工作流程能協助較弱的模型，但會拖累前沿模型；搭配前沿模型時，Freehand 比主流框架更好、更便宜、也更快。"
+    "source": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+    "zh": "將「苦澀的教訓」應用於代理框架（harness）：預設工作流程有助於較弱的模型，卻會限制前沿模型。Freehand 只保留一個 bash 工具、約 200 字的提示詞、由模型自行管理的上下文，以及上下文、成本與時間的計量器，其餘交由模型處理。"
   },
   "p-e-w/heretic": {
     "source": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
@@ -1176,8 +1176,8 @@
     "zh": "Agent 技能：將任何流程、想法或問題設計為 ICM 工作區（以資料夾結構作為 Agent 架構），或將現有資料夾重組為此種工作區"
   },
   "ThreatDefence/agentic-attack-detections": {
-    "source": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-    "zh": "針對 AI Agent 攻擊框架的偵測規則與 IOC：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。適用於 Microsoft Sentinel 與 Defender XDR 的 KQL 威脅狩獵查詢、Sigma、Suricata、Zeek、YARA、Splunk、Elastic、STIX 2.1。"
+    "source": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+    "zh": "AI 代理攻擊框架的偵測規則、IOC 與隨機化雲端誘餌：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。包含適用於 Sentinel 與 Defender XDR 的 KQL、Sigma、Suricata、Zeek、YARA、Splunk、Elastic、STIX 2.1。誘餌涵蓋 Entra ID、M365、Azure 與 AWS。"
   },
   "gokayfem/glsl-studies": {
     "source": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
@@ -1342,5 +1342,73 @@
   "zhojyu/nedo": {
     "source": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
     "zh": "神經可變形最佳化器（NeDO）的實作，一種通用神經求解器。"
+  },
+  "Asymptote-Labs/agent-beacon": {
+    "source": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+    "zh": "跨框架、能自我改進的 AI 代理記憶層。加入我們的社群：https://discord.com/invite/zdNChS2fBu"
+  },
+  "Dgkncn/g1-acq-plus": {
+    "source": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
+    "zh": "🚨【今日更新：目前看起來只有土區 Ultra 5x 還能開，20x 等入口都已封堵，仍在挖掘中，等待新方案出來】Google One 隱藏優惠模組 — @zixunclub"
+  },
+  "NebuSec/ArtexPot": {
+    "source": "Honeypots that hack the hacking agent back",
+    "zh": "反過來駭進駭客代理的蜜罐"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "source": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "zh": "桌面端的一站式本機 AI 工作室：聊天、圖片與影片生成，以及編碼代理，全都在一個免費開源的應用程式中。支援 Windows 與 Linux。無需 Docker、無需終端機，也不需要雲端。"
+  },
+  "QwinkleTee/fastsh": {
+    "source": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "zh": "快速的原生 Windows 10/11 命令執行器、智慧網頁萃取工具，以及獨立 Rust .exe 中的 MCP 伺服器"
+  },
+  "RitOnchain/awesome-claude-trading": {
+    "source": "Curated list of awesome Claude trading resources.",
+    "zh": "精選的 Claude 交易相關資源清單。"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "source": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+    "zh": "AI 副業賺錢大集合，教你如何利用 AI 做一些副業專案，賺取更多額外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+  },
+  "datawhalechina/how-agentic": {
+    "source": "📚 《从零开始设计智能体》",
+    "zh": "📚 《從零開始設計 AI 代理》"
+  },
+  "ethanplusai/sellbird": {
+    "source": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+    "zh": "Sellbird（前身為 Harvey）：開源的外展平台，可在你的 Claude 或 ChatGPT 方案上運行。尋找公司與決策者、驗證電子郵件、撰寫個人化陌生開發信、寄出並處理回覆。"
+  },
+  "google/anneal": {
+    "source": "Formal verification for Rust programs in Lean 4",
+    "zh": "以 Lean 4 對 Rust 程式進行形式化驗證"
+  },
+  "higurashi-ai/Haru": {
+    "source": "Haru: a low-latency, multilingual, full-duplex spoken dialogue model",
+    "zh": "Haru：低延遲、多語言、全雙工的語音對話模型"
+  },
+  "hindsightai/hindsight": {
+    "source": "Hindsight: Agent Memory That Learns",
+    "zh": "Hindsight：會學習的代理記憶"
+  },
+  "langbot-app/LangBot": {
+    "source": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "zh": "生產級代理式 IM 機器人開發平台 - 生產級多平台智慧機器人開發平台 / 工作流程、代理、知識庫編排、外掛系統 / 適用於 Discord / Slack / LINE / Telegram / 微信（企業微信、企微智慧機器人、公眾號）/ 飛書 / 釘釘 / QQ / Matrix，例如整合 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+  },
+  "liebridunin1973/meshmuse": {
+    "source": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "zh": "Blender 的 AI 助理與 MCP 橋接器：與本地或雲端模型聊天，讓它在你的場景中建立物件、材質與燈光，也能讓外部 AI 客戶端連線。"
+  },
+  "mksglu/context-mode": {
+    "source": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "zh": "免費的本機外掛，讓工具輸出不進入編碼代理的上下文視窗。提供沙盒與 SQLite FTS5 搜尋，上下文中的位元組減少 99%。支援 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 種代理。零遙測。"
+  },
+  "nightly-labs/openbot": {
+    "source": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
+    "zh": "以本機優先的桌面工作空間，供持久的 AI 隊友使用。可執行 Codex、Claude 與 Grok，具備專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理對代理協作。"
+  },
+  "tiann/iDroid": {
+    "source": "Open an app. You're in iOS.",
+    "zh": "打開一個 App，你已身處 iOS 中。"
   }
 }
