@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { addCandidates, pruneWatchlist, mergeBackfill } from "../src/store.js";
+import { addCandidates, applyRenames, pruneWatchlist, mergeBackfill } from "../src/store.js";
 
 test("addCandidates adds new names as pending", () => {
   assert.deepEqual(addCandidates({}, ["a/b"], 2, "2026-11-20"), {
@@ -32,6 +32,29 @@ test("recordCounts writes today's count per repo", async () => {
     "a/b": { "2026-11-19": 9, "2026-11-20": 10 },
     "c/d": { "2026-11-20": 3 },
   });
+});
+
+test("applyRenames moves entry and history to the new name", () => {
+  const wl = { "old/x": { lastSeen: "2026-12-07", priority: 3, backfill: "done" } };
+  const hist = { "old/x": { "2026-12-07": 10 } };
+  const out = applyRenames(wl, hist, { "old/x": "new/x" });
+  assert.deepEqual(out.watchlist, { "new/x": { lastSeen: "2026-12-07", priority: 3, backfill: "done" } });
+  assert.deepEqual(out.history, { "new/x": { "2026-12-07": 10 } });
+  assert.deepEqual(Object.keys(wl), ["old/x"]);
+});
+
+test("applyRenames merges into an existing new name, old dates win", () => {
+  const wl = {
+    "old/x": { lastSeen: "2026-12-07", priority: 1, backfill: "done" },
+    "new/x": { lastSeen: "2026-12-09", priority: 3, backfill: "pending" },
+  };
+  const hist = {
+    "old/x": { "2026-12-06": 100, "2026-12-07": 110 },
+    "new/x": { "2026-12-07": 105, "2026-12-08": 120 },
+  };
+  const out = applyRenames(wl, hist, { "old/x": "new/x" });
+  assert.deepEqual(out.watchlist, { "new/x": { lastSeen: "2026-12-09", priority: 1, backfill: "done" } });
+  assert.deepEqual(out.history, { "new/x": { "2026-12-06": 100, "2026-12-07": 110, "2026-12-08": 120 } });
 });
 
 test("mergeBackfill never overwrites an existing date", () => {

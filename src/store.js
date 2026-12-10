@@ -40,6 +40,28 @@ export function recordCounts(history, counts, today) {
   return out;
 }
 
+// Moves a renamed repo's watchlist entry and history to its new name.
+// The old name's dates win: it was tracked longer, so its counts are real daily snapshots.
+export function applyRenames(watchlist, history, renames) {
+  const nextWatchlist = { ...watchlist };
+  const nextHistory = { ...history };
+  for (const [from, to] of Object.entries(renames)) {
+    const a = nextWatchlist[from];
+    const b = nextWatchlist[to];
+    nextWatchlist[to] = b
+      ? {
+          lastSeen: a.lastSeen > b.lastSeen ? a.lastSeen : b.lastSeen,
+          priority: Math.min(a.priority, b.priority),
+          backfill: a.backfill === "done" || b.backfill === "done" ? "done" : b.backfill,
+        }
+      : a;
+    delete nextWatchlist[from];
+    if (nextHistory[from] || nextHistory[to]) nextHistory[to] = { ...nextHistory[to], ...nextHistory[from] };
+    delete nextHistory[from];
+  }
+  return { watchlist: nextWatchlist, history: nextHistory };
+}
+
 export function mergeBackfill(history, fullName, daily) {
   return { ...history, [fullName]: { ...daily, ...history[fullName] } };
 }

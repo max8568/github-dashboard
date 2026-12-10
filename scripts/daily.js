@@ -1,4 +1,4 @@
-import { addCandidates, pruneWatchlist, recordCounts, readJson, snapshotDate, writeJson } from "../src/store.js";
+import { addCandidates, applyRenames, pruneWatchlist, recordCounts, readJson, snapshotDate, writeJson } from "../src/store.js";
 import { computeRankings } from "../src/rank.js";
 import { fetchTrending, searchNewRepos } from "../src/sources.js";
 import { fetchRepoInfo } from "../src/github.js";
@@ -44,7 +44,8 @@ for (const [label, priority, fetchNames] of sources) {
   }
 }
 
-const info = await fetchRepoInfo(token, Object.keys(watchlist));
+const { repos: info, renames } = await fetchRepoInfo(token, Object.keys(watchlist));
+({ watchlist, history } = applyRenames(watchlist, history, renames));
 const counts = Object.fromEntries(Object.entries(info).map(([name, r]) => [name, r.stars]));
 history = recordCounts(history, counts, today);
 repos = { ...repos, ...info };
@@ -59,4 +60,4 @@ writeJson("data/history.json", history);
 writeJson("data/repos.json", repos);
 writeJson("data/rankings.json", computeRankings(history, withTranslations(repos, translations), today));
 
-console.log(`watched ${Object.keys(watchlist).length}, recorded ${Object.keys(counts).length}, warnings ${warnings}`);
+console.log(`watched ${Object.keys(watchlist).length}, recorded ${Object.keys(counts).length}, renamed ${Object.keys(renames).length}, warnings ${warnings}`);

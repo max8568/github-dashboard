@@ -8,19 +8,22 @@ export function buildRepoQuery(names) {
   return `query { ${fields.join(" ")} }`;
 }
 
+// Keyed by the repo's current name: GitHub resolves a renamed repo's old name too.
 export function parseRepoResponse(names, json) {
-  const out = {};
+  const repos = {};
+  const renames = {};
   names.forEach((full, i) => {
     const r = json.data?.[`r${i}`];
     if (!r) return;
-    out[full] = {
+    repos[r.nameWithOwner] = {
       url: r.url,
       description: r.description || "",
       language: r.primaryLanguage?.name || "",
       stars: r.stargazerCount,
     };
+    if (r.nameWithOwner !== full) renames[full] = r.nameWithOwner;
   });
-  return out;
+  return { repos, renames };
 }
 
 async function fetchBatch(token, batch) {
@@ -52,10 +55,13 @@ async function fetchBatch(token, batch) {
 }
 
 export async function fetchRepoInfo(token, names) {
-  const out = {};
+  const repos = {};
+  const renames = {};
   for (let i = 0; i < names.length; i += BATCH_SIZE) {
     const batch = names.slice(i, i + BATCH_SIZE);
-    Object.assign(out, parseRepoResponse(batch, await fetchBatch(token, batch)));
+    const out = parseRepoResponse(batch, await fetchBatch(token, batch));
+    Object.assign(repos, out.repos);
+    Object.assign(renames, out.renames);
   }
-  return out;
+  return { repos, renames };
 }
