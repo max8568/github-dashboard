@@ -1762,91 +1762,91 @@
   "nightly-labs/openbot": {
     "lastSeen": "2026-12-10",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Asymptote-Labs/agent-beacon": {
     "lastSeen": "2026-12-10",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "hindsightai/hindsight": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mksglu/context-mode": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "PurpleDoubleD/locally-uncensored": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "langbot-app/LangBot": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ethanplusai/sellbird": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "XiaomingX/ai-money-maker-handbook": {
     "lastSeen": "2026-12-10",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "RitOnchain/awesome-claude-trading": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "google/anneal": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "tiann/iDroid": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Covex-Code/covex-neuron": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "QwinkleTee/fastsh": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "datawhalechina/how-agentic": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "liebridunin1973/meshmuse": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Dgkncn/g1-acq-plus": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NebuSec/ArtexPot": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "higurashi-ai/Haru": {
     "lastSeen": "2026-12-10",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }

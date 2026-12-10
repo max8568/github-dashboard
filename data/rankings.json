@@ -2038,6 +2038,25 @@
         ]
       },
       {
+        "fullName": "hindsightai/hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "description": "Hindsight：會學習的代理記憶",
+        "language": "Python",
+        "stars": 68849,
+        "gain": 4500,
+        "days": 7,
+        "series": [
+          64349,
+          64503,
+          64848,
+          64995,
+          65135,
+          65286,
+          66780,
+          68849
+        ]
+      },
+      {
         "fullName": "elementalsouls/Claude-BugHunter",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "用於漏洞獵捕與外部紅隊作業的 Claude Code 技能套件，包含 85 項技能、16 個斜線指令，以及從 24 個核心漏洞類別中整理的 681 則已公開揭露報告模式，另附企業身分與基礎設施攻擊矩陣。",
@@ -2092,25 +2111,6 @@
           4842,
           6044,
           7340
-        ]
-      },
-      {
-        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。",
-        "language": "Python",
-        "stars": 161904,
-        "gain": 4201,
-        "days": 7,
-        "series": [
-          157703,
-          158329,
-          158808,
-          159520,
-          160052,
-          160769,
-          161274,
-          161904
         ]
       }
     ],
