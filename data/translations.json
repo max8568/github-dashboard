@@ -716,8 +716,8 @@
     "zh": "適用於 Windows、Linux 與 Android 的原生 YouTube 用戶端，內建 SponsorBlock、DeArrow 與 Return YouTube Dislike。無廣告、無追蹤。"
   },
   "DEEIX-AI/Winc": {
-    "source": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
-    "zh": "Winc 是以 Rust 和自研渲染引擎打造的桌面編輯器。啟動約需十分之一秒，開啟大型檔案時仍保持輕量，每次按鍵與捲動都能即時回應。"
+    "source": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+    "zh": "winc 是以 Rust 與我們自有的 UI 工具組 CPUI 打造的桌面編輯器。啟動約需十分之一秒，開啟大型檔案時仍保持輕量，並能即時回應每一次按鍵與捲動。"
   },
   "Pixel679-cmyk/windows-titlebar-blur-customizer": {
     "source": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.",
@@ -752,8 +752,8 @@
     "zh": "超級遊戲代理——用 AI 打造你的第一款 $100K 遊戲。為 20 多種編碼代理（Claude Code、Codex、DeepSeek）提供 Unity 與 Unreal 支援，並附 100 多款爆紅遊戲可供重混創作。可將 3D 與迷你遊戲發佈至 TapTap、微信、抖音、Telegram 與 itch.io，並可將可玩廣告投放至 9 個廣告網路（AppLovin、Meta、TikTok 等）。"
   },
   "qianyiai/KuroCat": {
-    "source": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
-    "zh": "KuroCat（唯一官網 kurocat.org）——免費開源的 3D/2D 桌面打字貓與 AI 夥伴（Bongo Cat 替代方案 · MCP · Win/Mac/Linux/Android）"
+    "source": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+    "zh": "KuroCat — 免費開源的 3D/2D 桌面打字貓寵物與 AI 夥伴（Bongo Cat 替代方案，Rust/Tauri，支援 Win/Mac/Linux/Android）"
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "source": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
@@ -920,12 +920,12 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "使用 Claude Fable 5.2 打造、真正可以打開的遊戲、3D 世界與網頁——共 306 個可運行作品（每個連結都已檢查）與 175 個影片示範，每項都附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 307 live works (every link checked) + 177 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "以 Claude Fable 5.2 打造、真正可以開啟的遊戲、3D 世界與網頁——307 件線上作品（每個連結皆經檢查）＋ 177 支影片示範，每項皆附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
-    "source": "Twelve ordinary UI controls that react like anime. One file each, no dependencies.",
-    "zh": "十二種會像動漫般反應的一般 UI 控制項。每個檔案一個，無相依。"
+    "source": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
+    "zh": "三十一種一般的 UI 控制項，反應宛如動畫風格。每個控制項各為一個檔案，無相依套件。"
   },
   "huggingface/pybot": {
     "source": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
@@ -996,8 +996,8 @@
     "zh": "互動式電子電路學堂：用可以動手撥弄的模擬器學電路"
   },
   "mxhm11cr/WSM": {
-    "source": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "zh": "在 Windows 桌面上執行 macOS 應用程式，具備背景執行環境與整合式應用程式視窗。"
+    "source": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "zh": "在 Windows 上以各自獨立的視窗執行 macOS 應用程式。WSM 負責管理執行環境，並提供 Xcode、iOS 模擬器、USB 裝置轉發與桌面整合功能。macOS 27 支援為實驗性質。"
   },
   "sostenesfreitas/ocarina-recomp": {
     "source": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
@@ -1196,8 +1196,8 @@
     "zh": "一款輕量級跨平台遠端桌面軟體，支援 Web 用戶端存取。"
   },
   "larpcity/larp": {
-    "source": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-    "zh": "larp（CNF Build）- GPL-3.0-or-later 的 Xbox Series 至 Windows D3D12 相容層原始碼（commit 1c2a608）。不含遊戲檔案、程式碼或素材。"
+    "source": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+    "zh": "LarpCity 主要儲存庫。唯讀鏡像：git.larpcity.xyz/larpcity/larp"
   },
   "okimesem1983/blender-ai-mcp-addon": {
     "source": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
@@ -1392,8 +1392,8 @@
     "zh": "Hindsight：會學習的代理記憶"
   },
   "langbot-app/LangBot": {
-    "source": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "zh": "生產級代理式 IM 機器人開發平台 - 生產級多平台智慧機器人開發平台 / 工作流程、代理、知識庫編排、外掛系統 / 適用於 Discord / Slack / LINE / Telegram / 微信（企業微信、企微智慧機器人、公眾號）/ 飛書 / 釘釘 / QQ / Matrix，例如整合 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "zh": "AI 代理可在你的對話中工作——讓 AI 在對話中直接做事 / 工作流程、代理、知識庫編排、外掛系統 / 機器人，支援 Discord、Slack、LINE、Telegram、微信（企業微信、企微智能機器人、公眾號）、飛書、釘釘、QQ、Matrix 等 / 例如整合 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
   },
   "liebridunin1973/meshmuse": {
     "source": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -1410,5 +1410,69 @@
   "tiann/iDroid": {
     "source": "Open an app. You're in iOS.",
     "zh": "打開一個 App，你已身處 iOS 中。"
+  },
+  "51bodila/all-uncensored-ai": {
+    "source": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "zh": "在你的電腦或手機上擁有自己的無審查 AI。只需一行指令，即可檢查你的裝置、挑選排名最高的模型，並在 Ollama 中完成安裝與調校。免費、離線、注重隱私。"
+  },
+  "51bodila/quant-trading-math": {
+    "source": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "zh": "量化交易機器人背後的數學：10 個層級、50 條公式、148 個經過測試的 Python 函式，適用於任何交易系統。內含面試題。"
+  },
+  "BaaRai/ARTEX": {
+    "source": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "zh": "ARTEX：AI 自主滲透測試系統。自架、與模型無關、具證據支撐的發現結果。為 Autumn-27/ARTEX 的社群延續版本，採用 AGPL-3.0 授權。"
+  },
+  "Covex-Code/covex-neuron": {
+    "source": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "zh": "以效能工程打造的正式環境 LLM 推論引擎，以及適用於 AWS Trainium 的 NKI 核心堆疊，建構於 vLLM 之上。"
+  },
+  "MiniMax-AI/minimax-code": {
+    "source": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "zh": "MiniMax Code：在成本與注意力的限制下交付智慧"
+  },
+  "Misakago/langcore-live2d-studio": {
+    "source": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "zh": "適用於 LangCore 的零 SDK WebGL2 Live2D 工作室（47 部件 Nano Banana 3 骨架、Physics3、本機 ARKit 52 隱私臉部追蹤、五語桌面與行動版介面 + Agent Skill）"
+  },
+  "NousResearch/hermes-agent": {
+    "source": "The agent that grows with you",
+    "zh": "會與你一同成長的智慧代理"
+  },
+  "arjun988/blender-skills": {
+    "source": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "zh": "94 項專業 Blender 技能，適用於 Cursor、Claude Code、Kiro 與 Codex -> 由 MCP 驅動的正式製作流程，涵蓋從粗模階段到引擎匯出。"
+  },
+  "forcedotcom/sf-skills": {
+    "source": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "zh": "Salesforce 精選的代理技能集合，用於建構應用程式。針對 Agentforce Vibes 優化，相容於所有 AI 工具。"
+  },
+  "koala73/worldmonitor": {
+    "source": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "zh": "開源的即時全球情報儀表板、REST API 與 MCP 伺服器——即時涵蓋地緣政治動態、衝突、航運咽喉點、市場與國家風險。"
+  },
+  "krezio/roomy": {
+    "source": "Your C: drive is full. Let's fix that. See what's eating your space in plain English and clean the safe stuff in one click.",
+    "zh": "你的 C: 磁碟已滿。來解決吧。以淺顯易懂的方式看出什麼佔用了你的空間，並一鍵清理可安全刪除的項目。"
+  },
+  "laravel/rust": {
+    "source": "Laravel Rust is a full-stack web framework for ambitious applications.",
+    "zh": "Laravel Rust 是一個全端網頁框架，適用於具雄心的應用程式。"
+  },
+  "laravel/rust-framework": {
+    "source": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+    "zh": "Laravel 是一個用於建構具雄心應用程式的網頁應用框架。這是以 Rust 實作的框架版本。"
+  },
+  "lemomo-ai/lemo-opuscar": {
+    "source": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+    "zh": "以程式碼製作影片的電影風格工具箱，供 Claude Code 使用：99 種即用風格，也可製作你自己的風格。每種風格皆由一段風格提示詞，加上完全由 Claude Opus 5.5 以程式碼製作、未使用任何影片模型的示範影片組成。作者：Lemomo。 · 一套以程式碼製作影片的風格工具箱：99 種現成風格，也能做出你自己的風格"
+  },
+  "skuza-oss/vodka": {
+    "source": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "zh": "VODKA — 由 skuza 開發的高效能 Windows D3D12 Xbox Series 相容層與桌面啟動器。社群：https://fluxer.gg/KWtkSeP9"
+  },
+  "zed-industries/gpui": {
+    "source": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "zh": "一款以 GPU 加速、開源的 Rust UI 框架，結合即時模式與保留模式。🚀"
   }
 }
