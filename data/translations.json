@@ -364,8 +364,8 @@
     "zh": "git 中的世界法律：任何條文、任何國家、任何日期，以及寫下每個字的法律。"
   },
   "libracoder/kiri": {
-    "source": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.",
-    "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器，並提供免費公開連結，方便分享你正在執行的內容。"
+    "source": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
+    "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器，並提供免費公開連結，方便分享你的容器"
   },
   "man15h/tellyscope": {
     "source": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.",
@@ -920,8 +920,8 @@
     "zh": "你的應用程式看起來像 AI 生成的。Vincent Van Gogh 注意到了。一項 Agent 技能，可找出並修正行動應用程式、網頁應用程式與網站中看起來像 AI 生成的 UI 與 UX。"
   },
   "fengyiqicoder/awesome-fable-5.2": {
-    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 307 live works (every link checked) + 177 video demos, each with a GIF preview and creator credit. Updated daily.",
-    "zh": "以 Claude Fable 5.2 打造、真正可以開啟的遊戲、3D 世界與網頁——307 件線上作品（每個連結皆經檢查）＋ 177 支影片示範，每項皆附 GIF 預覽與創作者署名。每日更新。"
+    "source": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.",
+    "zh": "使用 Claude Fable 5.2 打造的遊戲、3D 世界與網頁，而且真的能打開：309 個可線上瀏覽的作品（每個連結都已檢查）＋ 179 個影片示範，每個都附 GIF 預覽與創作者署名。每日更新。"
   },
   "finktheartist/sakuga-vfx": {
     "source": "Thirty-one ordinary UI controls that react like anime. One file each, no dependencies.",
@@ -1160,8 +1160,8 @@
     "zh": "用於執行與訓練 LLM 及擴散模型的本機 UI。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
   },
   "wesmar/wsa-next": {
-    "source": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.",
-    "zh": "WSA-Next：在 Windows 11、Windows 10 與 ARM64 上為 WSA 提供的 Android 15，以 AOSP 建置，搭配 Google Play 與 Linux 6.18。包含 C++23 安裝程式、藍牙、Windows Hello 指紋辨識、SIM/SMS/MMS、透過 Windows Hello 或可選的 Magisk 取得 root 權限、Vulkan 1.2、按鍵對應工具、ARM64 ndk_translation。免費、MIT 授權，並經 Certum 簽署。"
+    "source": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
+    "zh": "WSA-Next：適用於 Windows 11、Windows 10 與 ARM64 的 WSA 版 Android 15，基於 AOSP 建置，包含 Google Play 與 Linux 6.18。C++23 安裝程式、藍牙、NFC、USB 裝置、Windows Hello 指紋辨識、SIM/SMS/MMS、透過 Windows Hello、Magisk 或 KernelSU-Next 取得 root 權限、Vulkan、OpenGL ES 3.1、按鍵對應工具、雙向檔案傳輸、ARM 轉譯。免費、MIT 授權、已使用 Certum 簽章。"
   },
   "zheznanohana/nekodrop": {
     "source": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
@@ -1206,10 +1206,6 @@
   "paipiange/uncensored-nsfw-ai-zh": {
     "source": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
     "zh": "無審查 NSFW AI 圖像與影片工具導航（簡體中文漢化版，含 54 款工具與 8 款精選模型教學，18+）"
-  },
-  "rokartur/vsrustium": {
-    "source": "Visual Studio Code, rebuilt in Rust",
-    "zh": "以 Rust 重新打造的 Visual Studio Code"
   },
   "sybil-solutions/skill-distill": {
     "source": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
@@ -1392,8 +1388,8 @@
     "zh": "Hindsight：會學習的代理記憶"
   },
   "langbot-app/LangBot": {
-    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "zh": "AI 代理可在你的對話中工作——讓 AI 在對話中直接做事 / 工作流程、代理、知識庫編排、外掛系統 / 機器人，支援 Discord、Slack、LINE、Telegram、微信（企業微信、企微智能機器人、公眾號）、飛書、釘釘、QQ、Matrix 等 / 例如整合 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "zh": "在聊天中替你工作的 AI 代理 - 讓 AI 在對話裡幹活 / 工作流程、代理、知識庫編排、外掛系統 / 適用於 Discord / Slack / LINE / Telegram / 微信 / 企業微信、企微智慧機器人、公眾號 / 飛書 / 釘釘 / QQ / WhatsApp / Matrix 的機器人。整合 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
   },
   "liebridunin1973/meshmuse": {
     "source": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -1474,5 +1470,65 @@
   "zed-industries/gpui": {
     "source": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
     "zh": "一款以 GPU 加速、開源的 Rust UI 框架，結合即時模式與保留模式。🚀"
+  },
+  "Aditya1404Sal/wasmdroid": {
+    "source": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+    "zh": "📱 Android 17（LineageOS 24）完全在瀏覽器分頁中運行，底層是編譯為 WebAssembly 的真實 Linux 核心。無需安裝，也不需要雲端手機：開啟頁面、拖入 APK 即可執行。"
+  },
+  "DietrichGebert/ponytail": {
+    "source": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "zh": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。"
+  },
+  "KKKKhazix/khazix-skills": {
+    "source": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "zh": "數位生命卡茲克開源的 AI Skills 合集 | agent-cast（多模型協作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+  },
+  "MervinPraison/PraisonAI": {
+    "source": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+    "zh": "為高度受監管的團隊，以及想在自己電腦上使用 AI 的人打造的私有 AI 代理。完全離線運作的開源 Python 代理框架。"
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+    "source": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "zh": "精選所有免費 AI API 的彙整工廠：89 個已驗證的供應商、458 個免費模型，每月最多 200,000 次免費請求。"
+  },
+  "anomalyco/tear": {
+    "source": "Deterministic simulation and model-based testing. Verify your code.",
+    "zh": "確定性模擬與基於模型的測試。驗證你的程式碼。"
+  },
+  "anshpay/simbox": {
+    "source": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "zh": "在 Linux 上以接近原生的速度運行 Apple 生態系：無需虛擬機的 iOS/iPadOS/watchOS/tvOS 27.2 模擬器、無需 Mac 的 SwiftUI/XCTest 開發，以及 316 毫秒即時喚醒的 macOS KVM。"
+  },
+  "dmtrKovalenko/fframes": {
+    "source": "programmatic video rendering framework that is actually fast",
+    "zh": "真正快速的程式化影片渲染框架"
+  },
+  "facebookresearch/universal-brain": {
+    "source": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "zh": "通用大腦模型：適用於 EEG、MEG、iEEG、fMRI 與 fNIRS 的單一基礎模型"
+  },
+  "freedns-my/freedns": {
+    "source": "Free second-level domain registry - plain PHP 8.2 + MySQL",
+    "zh": "免費的二級網域註冊服務 - 純 PHP 8.2 + MySQL"
+  },
+  "mrnote-ai/MRNote": {
+    "source": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "zh": "不只有 Notion、Miro 與 Microsoft Office。MRNote 是新一代 AI 工作區，將寫作、繪圖、規劃，以及真正的 Word、Excel、PowerPoint 和 PDF 編輯整合在一起。建基於開源編輯器，支援協作，開箱即用。MRNote 源自 MR Office（GitHub 上超過 5k 顆星）。"
+  },
+  "rokartur/rscode": {
+    "source": "Visual Studio Code, rebuilt in Rust",
+    "zh": "以 Rust 重寫的 Visual Studio Code"
+  },
+  "shengshu-ai/Vidu-S3": {
+    "source": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "zh": "Vidu S3 的開源儲存庫：即時互動、編輯與程式碼驅動的遊戲。"
+  },
+  "weave-os/router": {
+    "source": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+    "zh": "適用於代理式系統的模型路由器。在 50 毫秒內將每個提示路由至合適的模型。只需更換端點，即可降低 40–70% 的成本。"
+  },
+  "xtool-org/xtool": {
+    "source": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+    "zh": "跨平台的 Xcode 替代方案。使用 SwiftPM 在 Linux、Windows、macOS 上建置並部署 iOS 應用程式。"
   }
 }
