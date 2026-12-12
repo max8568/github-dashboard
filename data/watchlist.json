@@ -1852,81 +1852,81 @@
   "BaaRai/ARTEX": {
     "lastSeen": "2026-12-11",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "lemomo-ai/lemo-opuscar": {
     "lastSeen": "2026-12-11",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "arjun988/blender-skills": {
     "lastSeen": "2026-12-11",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "laravel/rust": {
     "lastSeen": "2026-12-11",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "laravel/rust-framework": {
     "lastSeen": "2026-12-11",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "forcedotcom/sf-skills": {
     "lastSeen": "2026-12-11",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NousResearch/hermes-agent": {
     "lastSeen": "2026-12-11",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "zed-industries/gpui": {
     "lastSeen": "2026-12-11",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "koala73/worldmonitor": {
     "lastSeen": "2026-12-11",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "MiniMax-AI/minimax-code": {
     "lastSeen": "2026-12-11",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "51bodila/quant-trading-math": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "51bodila/all-uncensored-ai": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Misakago/langcore-live2d-studio": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "QwenLM/Qwen-SVG": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "skuza-oss/vodka": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "krezio/roomy": {
     "lastSeen": "2026-12-11",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
