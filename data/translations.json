@@ -56,8 +56,8 @@
     "zh": "「CLI-Anything：讓所有軟體都原生支援代理」-- CLI-Hub: https://clianything.cc/"
   },
   "HKUDS/DeepTutor": {
-    "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-    "zh": "DeepTutor：終身個人化家教。開源文件：https://deeptutor.info；大眾產品：https://deeptutor.studio/。"
+    "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+    "zh": "DeepTutor：終身個人化家教。開源文件：https://deeptutor.info"
   },
   "HRuiCcc/RuiC-PoseAtlas": {
     "source": "RuiC-PoseAtlas｜姿态 + 衣装双图鉴：288 组人体姿态 × 5 视角 × 1,439 张人台线稿，加 1,407 套无人物衣装 × 8 分类 × 86 个三语标签。中/英/日切换、搜索筛选、键盘浏览、原图下载，纯静态零依赖。",
@@ -576,8 +576,8 @@
     "zh": "用於在任何硬體與量化格式上逐步優化本地 LLM 服務速度（解碼、推測解碼、預填充、KV、啟動、TTFT）的 Agent 技能"
   },
   "EL4CTEO/fast-anything": {
-    "source": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
-    "zh": "不要用 Rust 重寫。重寫那慢的 5%：分析你的應用程式效能，用你的編碼代理把熱點函式移植過去，並證明行為一致。"
+    "source": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "zh": "修復那慢的 5%。給它一個感覺很慢的指令：它會分析執行過程、在私有副本中嘗試變更，並證明節省的時間，附上差異與記憶體成本。為程式設計代理提供的 CLI、MCP 伺服器與外掛程式。"
   },
   "Renly1994/xiaotang-daozai": {
     "source": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
@@ -932,8 +932,8 @@
     "zh": "PyBot：由一群 Agent 以純 Python 撰寫的聊天機器人。無權重、無訓練，只有規則。"
   },
   "kolbicz/WQFiles": {
-    "source": "File browser, app data manager and cache cleaner for iOS 26 and 27 (worse_query, no jailbreak)",
-    "zh": "適用於 iOS 26 與 27 的檔案瀏覽器、應用程式資料管理器與快取清理工具（worse_query，無需越獄）"
+    "source": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+    "zh": "適用於 iOS 15 至 27 的檔案瀏覽器、應用程式資料管理工具與快取清理器（使用 worse_query 與 hotd0g 沙盒逃逸，無需越獄）"
   },
   "lsernau/grh-lean": {
     "source": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
@@ -1196,8 +1196,8 @@
     "zh": "一款輕量級跨平台遠端桌面軟體，支援 Web 用戶端存取。"
   },
   "larpcity/larp": {
-    "source": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-    "zh": "LarpCity 主要儲存庫。唯讀鏡像：git.larpcity.xyz/larpcity/larp"
+    "source": "LarpCity main repository.",
+    "zh": "LarpCity 主要儲存庫。"
   },
   "okimesem1983/blender-ai-mcp-addon": {
     "source": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
@@ -1472,8 +1472,8 @@
     "zh": "一款以 GPU 加速、開源的 Rust UI 框架，結合即時模式與保留模式。🚀"
   },
   "Aditya1404Sal/wasmdroid": {
-    "source": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-    "zh": "📱 Android 17（LineageOS 24）完全在瀏覽器分頁中運行，底層是編譯為 WebAssembly 的真實 Linux 核心。無需安裝，也不需要雲端手機：開啟頁面、拖入 APK 即可執行。"
+    "source": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+    "zh": "📱 Android 15、16 與 17（LineageOS 22.2、23.2 與 24），完全在瀏覽器分頁中執行，運行於編譯為 WebAssembly 的真實 Linux 核心上。無需安裝，也無需雲端手機：選擇您的 Android 版本，放入 APK，即可執行。"
   },
   "DietrichGebert/ponytail": {
     "source": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -1530,5 +1530,29 @@
   "xtool-org/xtool": {
     "source": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
     "zh": "跨平台的 Xcode 替代方案。使用 SwiftPM 在 Linux、Windows、macOS 上建置並部署 iOS 應用程式。"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+    "source": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "zh": "ACE Music V1 Flash：在您自己的電腦上從文字生成完整歌曲，串流速度快於播放速度。為 MLX、PyTorch/vLLM 與 C++ 提供的循環式 2B 語言模型、DiT 與音訊解碼器。"
+  },
+  "BilibiliSponsorBlock/plugin": {
+    "source": "我将如闪电般空降！",
+    "zh": "我將如閃電般空降！"
+  },
+  "CopilotKit/OpenBot": {
+    "source": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "zh": "開放、可自行託管的封閉式 AI 機器人替代方案。可用於正式環境、完全可客製化，並可接入各種技術堆疊：任何代理、任何模型、任何工具。"
+  },
+  "MeshInfiltratorGuide/Lossless-Scaling-2026": {
+    "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "zh": "Lossless Scaling 是一款多功能應用程式，可在不損失畫質的情況下調整圖片與影片大小，支援多種格式與演算法，並在各平台上確保任何解析度下的清晰度"
+  },
+  "sunbird-tools/sunbird": {
+    "source": "Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)",
+    "zh": "適用於 Discord 原生用戶端的外掛程式，支援 Android、iOS、Windows、macOS 與 Linux（前身為 phoenix-unlocker）"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "source": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "zh": "跨平台成人內容聚合用戶端：圖集、影片、ASMR、小說與遊戲資源，支援聚合搜尋、排行榜、閱讀播放、訂閱追更、離線下載與隱私保護 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
   }
 }
