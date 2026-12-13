@@ -1905,6 +1905,25 @@
         ]
       },
       {
+        "fullName": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人內容聚合用戶端：圖集、影片、ASMR、小說與遊戲資源，支援聚合搜尋、排行榜、閱讀播放、訂閱追更、離線下載與隱私保護 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "stars": 10307,
+        "gain": 7744,
+        "days": 7,
+        "series": [
+          2563,
+          3182,
+          4825,
+          5623,
+          5863,
+          6498,
+          8662,
+          10307
+        ]
+      },
+      {
         "fullName": "Koimsurai/Arke",
         "url": "https://github.com/Koimsurai/Arke",
         "description": "一款快速、美觀的 Windows 檔案總管，絕不讓你久等。以 Rust 與 GPUI 打造。",
@@ -2092,25 +2111,6 @@
           107685,
           108287,
           109179
-        ]
-      },
-      {
-        "fullName": "thesysdev/openui",
-        "url": "https://github.com/thesysdev/openui",
-        "description": "生成式 UI 的開放標準",
-        "language": "TypeScript",
-        "stars": 23230,
-        "gain": 4999,
-        "days": 7,
-        "series": [
-          18231,
-          19344,
-          20914,
-          21686,
-          22246,
-          22598,
-          22913,
-          23230
         ]
       }
     ],

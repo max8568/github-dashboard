@@ -2007,31 +2007,31 @@
   "CopilotKit/OpenBot": {
     "lastSeen": "2026-12-13",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "twobirdsfly/Hentai-Park": {
     "lastSeen": "2026-12-13",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ACE-Music/ACE-Music-V1-Flash": {
     "lastSeen": "2026-12-13",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "BilibiliSponsorBlock/plugin": {
     "lastSeen": "2026-12-13",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "MeshInfiltratorGuide/Lossless-Scaling-2026": {
     "lastSeen": "2026-12-13",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sunbird-tools/sunbird": {
     "lastSeen": "2026-12-13",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
