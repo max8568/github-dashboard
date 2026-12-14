@@ -2037,41 +2037,41 @@
   "KeygraphHQ/shannon": {
     "lastSeen": "2026-12-14",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "AlexsJones/llmfit": {
     "lastSeen": "2026-12-14",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "shiyu-coder/Kronos": {
     "lastSeen": "2026-12-14",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "antoniaci/blackbird": {
     "lastSeen": "2026-12-14",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "abhinavxd/libredesk": {
     "lastSeen": "2026-12-14",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "LewisOrton/tailremote": {
     "lastSeen": "2026-12-14",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/blood": {
     "lastSeen": "2026-12-14",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "nvdriver/nvdriver-windows": {
     "lastSeen": "2026-12-14",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
