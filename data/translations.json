@@ -192,8 +192,8 @@
     "zh": "misterdownloadmanager：終極開源、從零以純 Rust 撰寫的乾淨室（clean-room）下載管理器，支援 Windows、Mac 與 Linux。"
   },
   "anhao/ai-pose-gallery-zh": {
-    "source": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
-    "zh": "中文版 AI 姿勢參考圖庫 · 1439 組 / 2878 張圖片 · 完整漢化 · 零依賴靜態畫廊"
+    "source": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
+    "zh": "開源 AI 角色參考工作台（React/TS/Cloudflare Workers）與 ComfyUI 自訂節點外掛，三合一的姿勢、服裝與肖像工作室，支援 OpenAI GPT Image、Gemini、PixAI 與 ComfyUI（中文 / EN / ไทย）"
   },
   "anomalyco/rune": {
     "source": "Rune: Native UI framework",
@@ -1180,8 +1180,8 @@
     "zh": "AI 代理攻擊框架的偵測規則、IOC 與隨機化雲端誘餌：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。包含適用於 Sentinel 與 Defender XDR 的 KQL、Sigma、Suricata、Zeek、YARA、Splunk、Elastic、STIX 2.1。誘餌涵蓋 Entra ID、M365、Azure 與 AWS。"
   },
   "gokayfem/glsl-studies": {
-    "source": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-    "zh": "547 個以 GLSL ES 3.00 撰寫、適用於 WebGL2 的程序化圖形研究，主題涵蓋編織布料、動物毛皮、冰河地形與大氣光學。每項研究皆附著色器原始碼與渲染預覽。"
+    "source": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "zh": "1000 項以 GLSL ES 3.00 撰寫、適用於 WebGL2 的程序化圖形研究，涵蓋編織布料、動物毛皮、冰河地形到大氣光學。每項研究都包含著色器原始碼與渲染預覽。"
   },
   "ibelick/skills": {
     "source": "Making things with agents.",
@@ -1388,8 +1388,8 @@
     "zh": "Hindsight：會學習的代理記憶"
   },
   "langbot-app/LangBot": {
-    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "zh": "在聊天中替你工作的 AI 代理 - 讓 AI 在對話裡幹活 / 工作流程、代理、知識庫編排、外掛系統 / 適用於 Discord / Slack / LINE / Telegram / 微信 / 企業微信、企微智慧機器人、公眾號 / 飛書 / 釘釘 / QQ / WhatsApp / Matrix 的機器人。整合 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "zh": "在你的聊天中運作的 AI 代理 - 讓 AI 在對話裡做事 / Workflow、Agent、Knowledge、Plugins / 適用於 Discord / Slack / LINE / Telegram / WeChat（企業微信、企微智慧機器人、公眾號）/ 飛書 / 釘釘 / QQ / WhatsApp / Matrix 的機器人，例如整合 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
   },
   "liebridunin1973/meshmuse": {
     "source": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -1400,8 +1400,8 @@
     "zh": "免費的本機外掛，讓工具輸出不進入編碼代理的上下文視窗。提供沙盒與 SQLite FTS5 搜尋，上下文中的位元組減少 99%。支援 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 種代理。零遙測。"
   },
   "nightly-labs/openbot": {
-    "source": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
-    "zh": "以本機優先的桌面工作空間，供持久的 AI 隊友使用。可執行 Codex、Claude 與 Grok，具備專屬工作區、任務佇列、檔案共享、瀏覽器控制，以及代理對代理協作。"
+    "source": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+    "zh": "OpenBot：在你的電腦上執行一支 AI 代理團隊。將 Codex、Claude Code、Gemini 與 Grok 匯集於一個本機優先的桌面工作區。"
   },
   "tiann/iDroid": {
     "source": "Open an app. You're in iOS.",
@@ -1554,5 +1554,37 @@
   "twobirdsfly/Hentai-Park": {
     "source": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
     "zh": "跨平台成人內容聚合用戶端：圖集、影片、ASMR、小說與遊戲資源，支援聚合搜尋、排行榜、閱讀播放、訂閱追更、離線下載與隱私保護 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+  },
+  "AlexsJones/llmfit": {
+    "source": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "zh": "數百種模型與供應商。一個指令即可找出能在你的硬體上執行的模型。"
+  },
+  "KeygraphHQ/shannon": {
+    "source": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "zh": "Shannon 是針對網頁應用程式與 API 的 AI 滲透測試工具。它會分析你的原始碼、找出攻擊向量，並實際執行攻擊程式來證明漏洞存在，確保問題在進入正式環境前被發現。"
+  },
+  "LewisOrton/tailremote": {
+    "source": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+    "zh": "0.5 MB 原生遠端桌面（支援 mac、win、linux/omarchy），超低延遲、操作極為順暢，基於 Tailscale 打造。"
+  },
+  "abhinavxd/libredesk": {
+    "source": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+    "zh": "開源、可自架的單一執行檔客服系統，是 Intercom、Zendesk、Chatwoot 的輕量替代方案。"
+  },
+  "anomalyco/blood": {
+    "source": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "zh": "一種安全的系統程式語言，零 unsafe、具型別化效應、值語意，並採自託管的編譯器。"
+  },
+  "antoniaci/blackbird": {
+    "source": "An OSINT tool to search for accounts by username and email in social networks.",
+    "zh": "一款 OSINT 工具，可依使用者名稱與電子郵件，在社群網路中搜尋帳號。"
+  },
+  "nvdriver/nvdriver-windows": {
+    "source": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+    "zh": "官方非官方的 NVIDIA Windows 驅動程式，100% Rust 撰寫，為 CUDA、桌面與遊戲打造的乾淨室（clean-room）開源驅動程式，基於 nvdriver 建構。"
+  },
+  "shiyu-coder/Kronos": {
+    "source": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "zh": "Kronos：金融市場語言的基礎模型"
   }
 }
