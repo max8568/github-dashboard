@@ -1,7 +1,7 @@
 {
   "AgriciDaniel/claude-seo": {
-    "source": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-    "zh": "適用於 Claude Code 的通用 SEO 技能。包含 29 個子技能與 20 個子代理，涵蓋技術 SEO、E-E-A-T、結構化資料（schema）、GEO/AEO、代理就緒度（Lighthouse Agentic Browsing、WebMCP、llms.txt）、反向連結、在地 SEO、電商、國際 SEO、Google API，以及 PDF/HTML/Excel 報告。另有 11 個選用擴充功能，可取得即時 SEO 資料。"
+    "source": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
+    "zh": "適用於 Claude Code 的通用 SEO 技能。包含 30 個子技能與 20 個子代理程式，涵蓋技術 SEO、E-E-A-T、結構化資料（schema）、GEO/AEO、代理就緒度（Lighthouse Agentic Browsing、WebMCP、llms.txt）、外部連結、在地 SEO、電子商務、國際 SEO、Google API，以及 PDF/HTML/Excel 報告。另有 8 個選用擴充功能，可取得即時 SEO 數據。"
   },
   "Arjun-Ingole/hop": {
     "source": "Install Linux next to Windows without a USB stick",
@@ -951,10 +951,6 @@
     "source": "Fast and powerful video editing for Mac",
     "zh": "Mac 上快速且功能強大的影片編輯"
   },
-  "scottsturrock/mate-wayland-desktop": {
-    "source": "MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04 base. Sources and build system.",
-    "zh": "MATE Wayland 桌面：搭配 labwc 運行於 Wayland 上的 MATE 桌面，以 Ubuntu 26.04 為基礎。原始碼與建置系統。"
-  },
   "serveroshq/panel": {
     "source": "The open source ServerOS panel: one place to run the Linux servers you already own.",
     "zh": "開源 ServerOS 面板：在一處管理你既有的 Linux 伺服器。"
@@ -996,8 +992,8 @@
     "zh": "互動式電子電路學堂：用可以動手撥弄的模擬器學電路"
   },
   "mxhm11cr/WSM": {
-    "source": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
-    "zh": "在 Windows 上以各自獨立的視窗執行 macOS 應用程式。WSM 負責管理執行環境，並提供 Xcode、iOS 模擬器、USB 裝置轉發與桌面整合功能。macOS 27 支援為實驗性質。"
+    "source": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "zh": "在 Windows 上以獨立視窗執行 Mac 應用程式，支援 Xcode、iOS 模擬器與桌面整合。macOS 27 支援為實驗性功能。請僅從官方儲存庫下載：https://github.com/mxhm11cr/WSM/releases"
   },
   "sostenesfreitas/ocarina-recomp": {
     "source": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
@@ -1156,8 +1152,8 @@
     "zh": "MCP 檔案系統工具"
   },
   "unslothai/unsloth": {
-    "source": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "zh": "用於執行與訓練 LLM 及擴散模型的本機 UI。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    "source": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "zh": "本機使用者介面，可快速運行與訓練 LLM 及擴散模型。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
   },
   "wesmar/wsa-next": {
     "source": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
@@ -1244,8 +1240,8 @@
     "zh": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。"
   },
   "tarpetos/mimvox": {
-    "source": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
-    "zh": "在自己的電腦上複製你自己的聲音：以你的聲音用 60 多種語言朗讀任何文字，並將影片配音成另一種語言。完全在本機執行。早期版本。"
+    "source": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local. Early version.",
+    "zh": "在自己的電腦上複製你的聲音：以你的聲音用 70 種語言朗讀任何文字，並將影片配音成另一種語言。完全在本機運作。早期版本。"
   },
   "tt-a1i/archify": {
     "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -1399,10 +1395,6 @@
     "source": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "zh": "免費的本機外掛，讓工具輸出不進入編碼代理的上下文視窗。提供沙盒與 SQLite FTS5 搜尋，上下文中的位元組減少 99%。支援 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 種代理。零遙測。"
   },
-  "nightly-labs/openbot": {
-    "source": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-    "zh": "OpenBot：在你的電腦上執行一支 AI 代理團隊。將 Codex、Claude Code、Gemini 與 Grok 匯集於一個本機優先的桌面工作區。"
-  },
   "tiann/iDroid": {
     "source": "Open an app. You're in iOS.",
     "zh": "打開一個 App，你已身處 iOS 中。"
@@ -1428,8 +1420,8 @@
     "zh": "MiniMax Code：在成本與注意力的限制下交付智慧"
   },
   "Misakago/langcore-live2d-studio": {
-    "source": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-    "zh": "適用於 LangCore 的零 SDK WebGL2 Live2D 工作室（47 部件 Nano Banana 3 骨架、Physics3、本機 ARKit 52 隱私臉部追蹤、五語桌面與行動版介面 + Agent Skill）"
+    "source": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+    "zh": "LangCore Live2D Studio · 语核酱公益站 · 開源 WebGL2 動畫與本機臉部捕捉工作台"
   },
   "NousResearch/hermes-agent": {
     "source": "The agent that grows with you",
@@ -1484,8 +1476,8 @@
     "zh": "數位生命卡茲克開源的 AI Skills 合集 | agent-cast（多模型協作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
   },
   "MervinPraison/PraisonAI": {
-    "source": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "zh": "為高度受監管的團隊，以及想在自己電腦上使用 AI 的人打造的私有 AI 代理。完全離線運作的開源 Python 代理框架。"
+    "source": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
+    "zh": "開源的 Python 框架，用於建置 AI 代理團隊。可在 Telegram、Discord、Slack 或 WhatsApp 上執行，可設定排程並限制花費上限，也可完全離線在你自己的電腦上運作。"
   },
   "RitOnchain/awesome-free-ai-apis": {
     "source": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
@@ -1496,8 +1488,8 @@
     "zh": "確定性模擬與基於模型的測試。驗證你的程式碼。"
   },
   "anshpay/simbox": {
-    "source": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-    "zh": "在 Linux 上以接近原生的速度運行 Apple 生態系：無需虛擬機的 iOS/iPadOS/watchOS/tvOS 27.2 模擬器、無需 Mac 的 SwiftUI/XCTest 開發，以及 316 毫秒即時喚醒的 macOS KVM。"
+    "source": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+    "zh": "開源的執行架構，適用於行動裝置與 Apple 開發：Linux x86sim/KVM/Android、外連 Mac/裝置網狀網路、策略路由、.simtrace/.simstate，以及視覺化參數掃描。"
   },
   "dmtrKovalenko/fframes": {
     "source": "programmatic video rendering framework that is actually fast",
@@ -1564,8 +1556,8 @@
     "zh": "Shannon 是針對網頁應用程式與 API 的 AI 滲透測試工具。它會分析你的原始碼、找出攻擊向量，並實際執行攻擊程式來證明漏洞存在，確保問題在進入正式環境前被發現。"
   },
   "LewisOrton/tailremote": {
-    "source": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
-    "zh": "0.5 MB 原生遠端桌面（支援 mac、win、linux/omarchy），超低延遲、操作極為順暢，基於 Tailscale 打造。"
+    "source": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "zh": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Omarchy），超低延遲、極度順暢，支援透過 Tailscale 與區域網路連線。"
   },
   "abhinavxd/libredesk": {
     "source": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
@@ -1586,5 +1578,69 @@
   "shiyu-coder/Kronos": {
     "source": "Kronos: A Foundation Model for the Language of Financial Markets",
     "zh": "Kronos：金融市場語言的基礎模型"
+  },
+  "EL4CTEO/blender-skills": {
+    "source": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
+    "zh": "專業的 Blender 5.3 工作流程，以代理技能（Agent Skills）形式提供給 Claude Code、Codex、Gemini CLI、Copilot 與 Cursor 使用：建模、UV、PBR、烘焙、綁定、動畫、匯出與品質檢查。"
+  },
+  "EL4CTEO/rust-blender-mcp": {
+    "source": "Blender MCP, in Rust. 20x faster tool calls.",
+    "zh": "以 Rust 撰寫的 Blender MCP，工具呼叫速度快 20 倍。"
+  },
+  "GS-ZeroHook/ZeroHook": {
+    "source": "Keep your games hook-free: blocks overlay DLLs, telemetry, and vendor bloat for steadier 1% lows, with a live DLL hook detector. Free, open-source, nothing deleted, 100% reversible. • Get control over your PC again, it just works™",
+    "zh": "讓你的遊戲不受 Hook 干擾：封鎖覆蓋式 DLL、遙測與廠商附加程式，讓 1% 低點幀率更穩定，並內建即時 DLL Hook 偵測器。免費、開源、不刪除任何檔案，且 100% 可復原。• 重新掌控你的電腦，開箱即用™"
+  },
+  "danieldaeschle/rusty-teams": {
+    "source": "A fast, native Microsoft Teams chat client.",
+    "zh": "快速的原生 Microsoft Teams 聊天用戶端。"
+  },
+  "doorlessai/explainer-video": {
+    "source": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "zh": "以純 Three.js 與 Canvas 程式碼重現 100 多個爆紅的 YouTube 3D 與動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺風格，AI 影片成本為 $0。適用於 Claude Code、Codex、Antigravity 與 Cursor 的技能。"
+  },
+  "erkamyaman/sleepytoken": {
+    "source": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "zh": "趁你睡覺時花用剩餘的 AI token，將筆記中的點子轉化為專案。"
+  },
+  "horizon-rust/horizon": {
+    "source": "Minecraft 26.3 rewritten in Rust.",
+    "zh": "以 Rust 重寫的 Minecraft 26.3。"
+  },
+  "infinitary-labs/infinitary-apps": {
+    "source": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+    "zh": "由一組 AI 代理程式組成團隊的專屬 AI 工作室。開源桌面應用程式，並提供 iPhone 與 iPad 配套應用程式。"
+  },
+  "mate-wayland/mate-wayland-desktop": {
+    "source": "MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04 base. Sources and build system.",
+    "zh": "MATE Wayland 桌面：以 labwc 在 Wayland 上運行的 MATE 桌面，基於 Ubuntu 26.04。原始碼與建置系統。"
+  },
+  "nvdriver/nvdriver": {
+    "source": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+    "zh": "以乾淨室（clean-room）方式用 Rust 撰寫的 Linux 核心驅動程式，適用於 NVIDIA GPU（Maxwell 至 Blackwell），並相容原廠 580/620 CUDA、NVML、Vulkan 與 DRM/KMS。"
+  },
+  "openai/plugins": {
+    "source": "OpenAI Plugins",
+    "zh": "OpenAI Plugins"
+  },
+  "openbot-hub/openbot": {
+    "source": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+    "zh": "OpenBot — 在你的電腦上運行一組 AI 代理程式團隊。將 Codex、Claude Code、Gemini 與 Grok 匯集於同一個本機優先的桌面工作區。"
+  },
+  "petergpt/cpp-3d-styles": {
+    "source": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "zh": "探索 630 種動畫風格與 15 部較長的電影。找到你想要的風格、研究鏡頭，並將 C++ 調整以套用到新場景。"
+  },
+  "scrolltide/ai-studio-skill": {
+    "source": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+    "zh": "免費的 Claude 技能，可為網站打造隨捲動而動的效果：捲動式影片、多層視差、自行繪製的路徑。根據 Scrolltide 建置版本的實際原始碼開發，並在桌機與手機上於捲動檢查點進行驗證。"
+  },
+  "walidboulanouar/freefall": {
+    "source": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "zh": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。"
+  },
+  "warpdotdev/open-factory-spec": {
+    "source": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "zh": "Open Factory Spec 是一套開放的宣告式規格，用於建構軟體工廠。"
   }
 }
