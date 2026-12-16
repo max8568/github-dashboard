@@ -268,8 +268,8 @@
     "zh": "使用 Univer Office SDK 打造你自己的 AI 辦公室。將編輯、計算、協作與檔案處理整合進你的產品，供人員與 AI Agent 使用。基於可擴充的開源核心建構。"
   },
   "elementalsouls/Claude-BugHunter": {
-    "source": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "zh": "用於漏洞獵捕與外部紅隊作業的 Claude Code 技能套件，包含 85 項技能、16 個斜線指令，以及從 24 個核心漏洞類別中整理的 681 則已公開揭露報告模式，另附企業身分與基礎設施攻擊矩陣。"
+    "source": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "zh": "用於漏洞獵捕與外部紅隊作業的 Claude Code 技能套件，包含 87 項技能、17 個斜線指令，以及從 24 大核心漏洞類別中整理出的 681 種已揭露報告模式，另有企業身分與基礎設施攻擊矩陣。"
   },
   "elripalda/RecompLauncher": {
     "source": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
@@ -1384,8 +1384,8 @@
     "zh": "Hindsight：會學習的代理記憶"
   },
   "langbot-app/LangBot": {
-    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "zh": "在你的聊天中運作的 AI 代理 - 讓 AI 在對話裡做事 / Workflow、Agent、Knowledge、Plugins / 適用於 Discord / Slack / LINE / Telegram / WeChat（企業微信、企微智慧機器人、公眾號）/ 飛書 / 釘釘 / QQ / WhatsApp / Matrix 的機器人，例如整合 ChatGPT（GPT）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
+    "source": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "zh": "在你的聊天中工作的 AI 代理 - 讓 AI 在對話中工作 / 工作流程、代理、知識庫、外掛 / 適用於 Discord / Slack / LINE / Telegram / 微信（企業微信、企微智能機器人、公眾號）/ 飛書 / 釘釘 / QQ / WhatsApp / Matrix 的機器人，例如已整合 ChatGPT（GPT Astra）、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multica"
   },
   "liebridunin1973/meshmuse": {
     "source": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
@@ -1642,5 +1642,21 @@
   "warpdotdev/open-factory-spec": {
     "source": "Open Factory Spec is an open, declarative specification for building software factories.",
     "zh": "Open Factory Spec 是一套開放的宣告式規格，用於建構軟體工廠。"
+  },
+  "1276486/ZERO-X-Bypass-Jailbreak": {
+    "source": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555",
+    "zh": "ZERO-X 破甲 — 適用於 Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao 的 AI 用戶端越獄與提示詞注入工具。一鍵指令注入 · AI 越獄 · 提示詞注入 · LLM 安全 · EDR 繞過 · shellcode · webshell · 逆向工程 · 滲透測試 · 紅隊 · Windows。| 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555"
+  },
+  "PopostAI/popost": {
+    "source": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+    "zh": "使用 AI 代理重製熱門影片與圖文貼文。將 TikTok、Instagram、YouTube 等 10 多個平台的連結轉為可編輯的專案。提供 200 多個範本，並支援包括 Codex 與 Claude Code 在內的 20 多種代理。可免費於本機執行。"
+  },
+  "Taku-OS/taku-os": {
+    "source": "Taku OS: An Android system built for agents.",
+    "zh": "Taku OS：專為代理打造的 Android 系統。"
+  },
+  "saadkamal/opensky": {
+    "source": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "zh": "macOS、Windows 與 Linux 上最佳的開源 OpenAI Skydive 替代方案。可透過語音或文字，搭配 ChatGPT 或 Gemini Live 控制你的桌面，或使用 Ollama 與 Whisper 離線執行。"
   }
 }

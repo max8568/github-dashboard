@@ -2148,5 +2148,30 @@
     "lastSeen": "2026-12-10",
     "priority": 0,
     "backfill": "done"
+  },
+  "PopostAI/popost": {
+    "lastSeen": "2026-12-16",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "lostfnm/hotd0g": {
+    "lastSeen": "2026-12-16",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "saadkamal/opensky": {
+    "lastSeen": "2026-12-16",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "Taku-OS/taku-os": {
+    "lastSeen": "2026-12-16",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "1276486/ZERO-X-Bypass-Jailbreak": {
+    "lastSeen": "2026-12-16",
+    "priority": 3,
+    "backfill": "pending"
   }
 }
