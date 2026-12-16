@@ -2067,77 +2067,77 @@
   "EL4CTEO/blender-skills": {
     "lastSeen": "2026-12-16",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "horizon-rust/horizon": {
     "lastSeen": "2026-12-16",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "danieldaeschle/rusty-teams": {
     "lastSeen": "2026-12-16",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "openai/plugins": {
     "lastSeen": "2026-12-16",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "walidboulanouar/freefall": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "petergpt/cpp-3d-styles": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "erkamyaman/sleepytoken": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "EL4CTEO/rust-blender-mcp": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "doorlessai/explainer-video": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "EchoStretch/kstuff-ng": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "GS-ZeroHook/ZeroHook": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "wespreadjam/openaeo": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "scrolltide/ai-studio-skill": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "warpdotdev/open-factory-spec": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "infinitary-labs/infinitary-apps": {
     "lastSeen": "2026-12-16",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mate-wayland/mate-wayland-desktop": {
     "lastSeen": "2026-12-06",
