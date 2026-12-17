@@ -368,8 +368,8 @@
     "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器，並提供免費公開連結，方便分享你的容器"
   },
   "man15h/tellyscope": {
-    "source": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. no root, no PC.",
-    "zh": "精簡你的 Android TV、安裝應用程式、瀏覽與傳輸其中的檔案，全部可從手機操作。無需 root，也不需電腦。"
+    "source": "The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.",
+    "zh": "終極的 Google TV、Android TV 與 Fire TV 伴侶應用程式。移除預載軟體、投放、側載應用程式、傳輸檔案、更換啟動器、開啟 shell。小於 5MB，無需 root，也不需電腦。"
   },
   "mdiri-ai/SoduWork": {
     "source": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
@@ -452,8 +452,8 @@
     "zh": "關掉國產安卓手機系統裡的廣告、熱搜、資訊推薦和行銷推播。不 root、可還原，支援 AI 智慧代理一鍵執行。"
   },
   "s1dashu/quiet-md": {
-    "source": "Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.",
-    "zh": "為 macOS、Windows 與 Linux 打造的極速原生筆記應用程式與富文本編輯器。以 Rust + GPUI 建構。本地優先，設計精美。"
+    "source": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+    "zh": "Quiet：美觀、輕量、高效能的本機筆記應用程式，以 Rust 打造，專為人與代理共同協作而設計。macOS、Windows 與 Linux 皆以原生 Rust + GPUI 實作；你的筆記是你自己擁有的純文字檔案，並可選擇自行架設同步服務。"
   },
   "sarpstar/cinecode": {
     "source": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
@@ -906,10 +906,6 @@
   "beautifulrem/tdl-next": {
     "source": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
     "zh": "以 Rust 編寫、快速且可續傳的 Telegram 下載、上傳與匯出工具。命令列工具與全螢幕 TUI。"
-  },
-  "danielwh2/sprite-stacking": {
-    "source": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-    "zh": "Agent 技能：將四個像素藝術視圖轉換為可旋轉的偽 3D 精靈圖。支援 Claude Code、Codex、Cursor、OpenCode、Gemini CLI、Pi。"
   },
   "deterministic-machines/deslop-please": {
     "source": "Bring (back) sanity to your code",
@@ -1680,8 +1676,8 @@
     "zh": "用於程式碼代理交付的自架工作流程。透過腳本與人工核准關卡編排 CodeBuddy、Codex 與 Claude Code。包含供程式助理使用的本機工作流程。"
   },
   "Zaneris/passenger": {
-    "source": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-    "zh": "以 Avalonia 打造、適用於 C# 與 .NET 的開源 IDE，支援 Windows、macOS 與 Linux：由 Roslyn 驅動的編輯器、內建 Hot Reload 的除錯器、CPU 與記憶體分析器、Avalonia 與 WPF 的 XAML 工具，以及供程式代理使用的 MCP 伺服器。"
+    "source": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "zh": "免費開源的 C# 與 .NET IDE，支援 Windows、macOS 和 Linux：回溯除錯（step back debugging）、Hot Reload、CPU 與記憶體分析器、資料庫工具、即時 XAML 預覽、Godot 遊戲、Aspire 與容器，以及你的 AI 程式設計代理可以使用的工具。"
   },
   "ZiZc3/VI-Patch": {
     "source": "VI patches for PS5",
@@ -1706,5 +1702,33 @@
   "vllm-project/vllm-ascend": {
     "source": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "zh": "由社群維護、適用於華為昇騰（Ascend）的 vLLM 硬體外掛"
+  },
+  "Gradiated/grad": {
+    "source": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+    "zh": "面向開發者的開源後訓練（post-training）技術堆疊。訓練、評估並部署特定任務的模型。"
+  },
+  "SirilLM/siri-llm": {
+    "source": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "zh": "Siri 大模型：把 Siri 的通用問答和畫圖改成你自己的大模型"
+  },
+  "azakhary/humanoit": {
+    "source": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "zh": "開源的 3D 角色編輯器，可用於身體與臉部雕塑、以髮絲為基礎的毛髮梳理、服裝設計與動畫。"
+  },
+  "commaai/openpilot": {
+    "source": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "zh": "openpilot 是一個機器人作業系統。目前它可為 300 多款支援車款升級駕駛輔助系統。"
+  },
+  "danielwh2/ply2d": {
+    "source": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+    "zh": "ply2d：零 WebGL 的 2.5D 像素藝術引擎（gzip 壓縮後 6.9 KiB）、模型匯入器、React 元件、引擎轉接器，以及程式設計代理的技能。"
+  },
+  "google-gemini/gemini-skills": {
+    "source": "Skills for the Gemini API, SDK and model/agent interactions",
+    "zh": "適用於 Gemini API、SDK 及模型／代理互動的技能"
+  },
+  "lymvista/DeskDive": {
+    "source": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "zh": "開源、約 17 MB 的 Rust 版 OpenAI Skydive 替代方案，支援 Linux、Windows 與 macOS。擷取延遲低於 6 ms，支援 DeepSeek / Gemini Live / Ollama 等任何模型，並支援 stdio MCP。"
   }
 }
