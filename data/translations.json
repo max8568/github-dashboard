@@ -1152,8 +1152,8 @@
     "zh": "MCP 檔案系統工具"
   },
   "unslothai/unsloth": {
-    "source": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "zh": "本機使用者介面，可快速運行與訓練 LLM 及擴散模型。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+    "source": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "zh": "在本機執行與訓練 LLM 及擴散模型。支援 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。"
   },
   "wesmar/wsa-next": {
     "source": "WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, NFC, USB devices, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello, Magisk or KernelSU-Next, Vulkan, OpenGL ES 3.1, keymapper, files both ways, ARM translation. Free, MIT, Certum-signed.",
@@ -1588,8 +1588,8 @@
     "zh": "以 Rust 撰寫的 Blender MCP，工具呼叫速度快 20 倍。"
   },
   "GS-ZeroHook/ZeroHook": {
-    "source": "Keep your games hook-free: blocks overlay DLLs, telemetry, and vendor bloat for steadier 1% lows, with a live DLL hook detector. Free, open-source, nothing deleted, 100% reversible. • Get control over your PC again, it just works™",
-    "zh": "讓你的遊戲不受 Hook 干擾：封鎖覆蓋式 DLL、遙測與廠商附加程式，讓 1% 低點幀率更穩定，並內建即時 DLL Hook 偵測器。免費、開源、不刪除任何檔案，且 100% 可復原。• 重新掌控你的電腦，開箱即用™"
+    "source": "Keep your games hook-free: blocks overlay DLLs, telemetry and vendor bloat for steadier 1% lows, plus Live DLL Hooks, DPC latency checks, MSI Mode / Interrupt Affinity, Defender exclusions and PC Health Check. Open-source, nothing deleted, 100% reversible. Get control over your PC again, it just works™",
+    "zh": "讓遊戲免受 hook 干擾：阻擋覆蓋層 DLL、遙測與廠商附加軟體，讓 1% low 更穩定，另提供 Live DLL Hooks、DPC 延遲檢查、MSI Mode / Interrupt Affinity、Defender 排除項目與 PC Health Check。開源、不刪除任何東西、100% 可還原。重新掌控你的電腦，開箱即用™"
   },
   "danieldaeschle/rusty-teams": {
     "source": "A fast, native Microsoft Teams chat client.",
@@ -1658,5 +1658,53 @@
   "saadkamal/opensky": {
     "source": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "zh": "macOS、Windows 與 Linux 上最佳的開源 OpenAI Skydive 替代方案。可透過語音或文字，搭配 ChatGPT 或 Gemini Live 控制你的桌面，或使用 Ollama 與 Whisper 離線執行。"
+  },
+  "MengTo/Skills": {
+    "source": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+    "zh": "供設計師與開發者使用、適用於 Codex、Claude、Cursor 及其他 AI 程式設計代理的代理技能"
+  },
+  "NVlabs/nanolize": {
+    "source": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+    "zh": "將任意儲存庫改寫為 nano 版本。https://discord.com/invite/dfVuTAB4GD"
+  },
+  "RX-003/g1-multiline-research": {
+    "source": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "zh": "Google One 多商品訂閱鏈路復現筆記：操作手冊 + 踩坑清單"
+  },
+  "Rover1218/PixelPerch": {
+    "source": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "zh": "適用於 Windows 11 的動態島與玻璃工作列（取代工作列）：音樂、行事曆、檔案架、剪貼簿等功能。單一小檔案，以 Rust 撰寫。"
+  },
+  "Tencent/LoopForge": {
+    "source": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+    "zh": "用於程式碼代理交付的自架工作流程。透過腳本與人工核准關卡編排 CodeBuddy、Codex 與 Claude Code。包含供程式助理使用的本機工作流程。"
+  },
+  "Zaneris/passenger": {
+    "source": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "zh": "以 Avalonia 打造、適用於 C# 與 .NET 的開源 IDE，支援 Windows、macOS 與 Linux：由 Roslyn 驅動的編輯器、內建 Hot Reload 的除錯器、CPU 與記憶體分析器、Avalonia 與 WPF 的 XAML 工具，以及供程式代理使用的 MCP 伺服器。"
+  },
+  "ZiZc3/VI-Patch": {
+    "source": "VI patches for PS5",
+    "zh": "PS5 VI 補丁"
+  },
+  "aquasecurity/trivy": {
+    "source": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "zh": "找出漏洞、設定錯誤、機密資訊，以及容器、Kubernetes、程式碼儲存庫、雲端等環境中的 SBOM 等內容"
+  },
+  "future-agi/omega": {
+    "source": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "zh": "用於長時間運作、可自我改進的自主 AI 代理與代理團隊的新一代開源框架（Apache-2.0）"
+  },
+  "gofiber/fiber": {
+    "source": "⚡️ Express inspired web framework written in Go",
+    "zh": "⚡️ 受 Express 啟發、以 Go 撰寫的網頁框架"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "source": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "zh": "從 vibe coding 到 agentic engineering——熟能生巧，讓 claude 臻於完美"
+  },
+  "vllm-project/vllm-ascend": {
+    "source": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "zh": "由社群維護、適用於華為昇騰（Ascend）的 vLLM 硬體外掛"
   }
 }
