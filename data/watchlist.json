@@ -2177,66 +2177,66 @@
   "Tencent/LoopForge": {
     "lastSeen": "2026-12-17",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "MengTo/Skills": {
     "lastSeen": "2026-12-17",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "shanraisshan/claude-code-best-practice": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Zaneris/passenger": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "jamwithai/production-agentic-rag-course": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "vllm-project/vllm-ascend": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "aquasecurity/trivy": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "gofiber/fiber": {
     "lastSeen": "2026-12-17",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "future-agi/omega": {
     "lastSeen": "2026-12-17",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NVlabs/nanolize": {
     "lastSeen": "2026-12-17",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ZiZc3/VI-Patch": {
     "lastSeen": "2026-12-17",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Rover1218/PixelPerch": {
     "lastSeen": "2026-12-17",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "RX-003/g1-multiline-research": {
     "lastSeen": "2026-12-17",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
