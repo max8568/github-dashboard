@@ -2237,12 +2237,12 @@
   "google-gemini/gemini-skills": {
     "lastSeen": "2026-12-18",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "commaai/openpilot": {
     "lastSeen": "2026-12-18",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "danielwh2/ply2d": {
     "lastSeen": "2026-12-18",
@@ -2252,21 +2252,21 @@
   "lymvista/DeskDive": {
     "lastSeen": "2026-12-18",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "azakhary/humanoit": {
     "lastSeen": "2026-12-18",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "SirilLM/siri-llm": {
     "lastSeen": "2026-12-18",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Gradiated/grad": {
     "lastSeen": "2026-12-18",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
