@@ -64,8 +64,8 @@
     "zh": "RuiC-PoseAtlas｜姿態 + 服裝雙圖鑑：288 組人體姿態 × 5 視角 × 1,439 張人台線稿，加上 1,407 套無人物服裝 × 8 分類 × 86 個三語標籤。中／英／日切換、搜尋篩選、鍵盤瀏覽、原圖下載，純靜態、零依賴。"
   },
   "HolyArrs/HolyArrs": {
-    "source": "One self-hosted app for your shows, movies and music.",
-    "zh": "一款自架應用程式，用來管理你的節目、電影與音樂。"
+    "source": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
+    "zh": "一個自架應用程式即可取代整套媒體堆疊：影集、電影、音樂、字幕、請求與下載，全部整合在一個容器中。"
   },
   "Hut-hzf/ung220z-tool": {
     "source": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
@@ -288,8 +288,8 @@
     "zh": "逐步以 Rust 重寫你的應用程式，每一步都與原始版本比對。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
   },
   "ersinkoc/phonebox": {
-    "source": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-    "zh": "將舊的 Android 手機變成可自訂的桌面面板與觸控控制台，支援 Windows、Linux 與 macOS。提供 124 個小工具與 30 個範本，涵蓋系統狀態、AI 程式設計、媒體與自動化，支援 13 種語言。可透過 USB 或已配對的 Wi-Fi 連線，無需雲端。"
+    "source": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+    "zh": "將舊的 Android 手機變成 Windows、Linux 與 macOS 的桌面面板與觸控控制台：超過 160 個小工具與 35 種範本，涵蓋電腦狀態、AI 程式設計配額與工作階段、媒體、智慧家庭與自動化，支援 25 種語言。可透過 USB 或已配對的 Wi-Fi 連線；無需 root、無需帳號、無需雲端。"
   },
   "expo/exact": {
     "source": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. ",
@@ -320,8 +320,8 @@
     "zh": "開源 AI 影片編輯器：編輯你自己的素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式建立及重製任何影片。撰寫 HTML，輸出為 MP4。由 HeyGen 開發。"
   },
   "huami1314/GestaltX": {
-    "source": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-    "zh": "適用於 iOS 27.x 的 MobileGestalt 編輯器，具備區域代碼調整、裝置預設集與備份功能。"
+    "source": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+    "zh": "適用於 iOS 27.0 – 27.3 beta 1 的 MobileGestalt 編輯器，提供地區代碼調整、裝置預設集與備份功能。"
   },
   "interplains/Zero-Breach-Toolkit": {
     "source": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer.",
@@ -1730,5 +1730,41 @@
   "lymvista/DeskDive": {
     "source": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
     "zh": "開源、約 17 MB 的 Rust 版 OpenAI Skydive 替代方案，支援 Linux、Windows 與 macOS。擷取延遲低於 6 ms，支援 DeepSeek / Gemini Live / Ollama 等任何模型，並支援 stdio MCP。"
+  },
+  "Leonxlnx/cinetic": {
+    "source": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "zh": "由程式碼生成的電影級發表影片與動態設計，由你的程式設計代理導演。"
+  },
+  "NVIDIA/physicsnemo": {
+    "source": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "zh": "PhysicsNeMo 是一個開源框架，用於研究、實作、訓練與部署最先進的物理 AI 模型。"
+  },
+  "Ray-lea/Argus": {
+    "source": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+    "zh": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit."
+  },
+  "codeWithNitish01/OpenUltron": {
+    "source": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+    "zh": "你專屬的電腦語音 AI 助理（\"Ultron\"），費用為 $0。它認得你的聲音，只回應你，不會回應電視或陌生人。即時神經球體 HUD、離線喚醒詞、免費的 NVIDIA Nemotron/OpenRouter 大腦，以及本地 Ollama 備援。基於史丹佛的 OpenJarvis 打造。"
+  },
+  "fastrepl/anarlog": {
+    "source": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "zh": "開源、本地優先的 AI 記事本，專為私密會議設計。無機器人、使用本地 SQLite、支援自備金鑰（BYOK），並提供 Granola 的原生 Rust/GPUI 替代方案。"
+  },
+  "jonathanmuller/NoModem": {
+    "source": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "zh": "在 5 美元的 ESP32-S3 上實現 LTE：無需數據機晶片，也無需 SIM 卡。Wi-Fi 無線電透過 SoftSIM 變成軟體定義的 LTE 手機，支援真實 IP、UDP 與 TCP 通訊端。內含僅接收的基地台掃描器。"
+  },
+  "nexu-io/opentv": {
+    "source": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "zh": "🎬 開源的 Higgsfield 與 LibTV 替代方案，提供 200 多種爆紅短劇與動態漫畫範本，一鍵即可重新混編工作流程。🤖 支援 20 多種程式設計代理（Claude Code、Codex、DeepSeek），可使用零成本本地模型，以及成本僅十分之一的模型。🌍 在 ReelShort、DramaBox、ShortMax、PineDrama、紅果與 TikTok 上推出百萬觀看、帶來十萬美元收益的短劇。"
+  },
+  "php/php-src": {
+    "source": "The PHP Interpreter",
+    "zh": "PHP 直譯器"
+  },
+  "unitycatalog/unitycatalog": {
+    "source": "Open, Multi-modal Catalog for Data & AI",
+    "zh": "開放的多模態資料與 AI 目錄"
   }
 }
