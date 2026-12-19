@@ -2272,51 +2272,51 @@
   "Ray-lea/Argus": {
     "lastSeen": "2026-12-19",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Leonxlnx/cinetic": {
     "lastSeen": "2026-12-19",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "php/php-src": {
     "lastSeen": "2026-12-19",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "unitycatalog/unitycatalog": {
     "lastSeen": "2026-12-19",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "fastrepl/anarlog": {
     "lastSeen": "2026-12-19",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NVIDIA/physicsnemo": {
     "lastSeen": "2026-12-19",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anthropics/rattle": {
     "lastSeen": "2026-12-19",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "jonathanmuller/NoModem": {
     "lastSeen": "2026-12-19",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "codeWithNitish01/OpenUltron": {
     "lastSeen": "2026-12-19",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "nexu-io/opentv": {
     "lastSeen": "2026-12-19",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }

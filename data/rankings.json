@@ -373,6 +373,48 @@
         ]
       },
       {
+        "fullName": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars": 26059,
+        "gain": 23925,
+        "days": 30,
+        "series": [
+          2134,
+          2201,
+          2263,
+          2343,
+          2489,
+          2609,
+          2746,
+          2870,
+          2983,
+          3073,
+          3172,
+          3291,
+          3393,
+          3515,
+          3636,
+          3915,
+          4138,
+          5772,
+          7606,
+          8560,
+          9983,
+          11646,
+          13628,
+          14990,
+          16663,
+          18780,
+          20329,
+          21975,
+          23497,
+          25034,
+          26059
+        ]
+      },
+      {
         "fullName": "heygen-com/hyperframes",
         "url": "https://github.com/heygen-com/hyperframes",
         "description": "開源 AI 影片編輯器：編輯你自己的素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式建立及重製任何影片。撰寫 HTML，輸出為 MP4。由 HeyGen 開發。",
@@ -832,48 +874,6 @@
           85084,
           85365,
           85646
-        ]
-      },
-      {
-        "fullName": "pbakaus/impeccable",
-        "url": "https://github.com/pbakaus/impeccable",
-        "description": "程式碼代理的設計詞彙。以 polish 與 bolder 引導，以 critique 與 audit 審查，在 AI 粗製濫造的內容出貨前將其攔下。",
-        "language": "Rust",
-        "stars": 128139,
-        "gain": 15078,
-        "days": 30,
-        "series": [
-          113061,
-          113548,
-          114189,
-          114642,
-          115219,
-          null,
-          116350,
-          116936,
-          117573,
-          118083,
-          118535,
-          119001,
-          119858,
-          null,
-          120766,
-          121467,
-          122077,
-          122540,
-          123045,
-          123704,
-          124195,
-          124725,
-          125192,
-          125587,
-          125892,
-          126287,
-          null,
-          127088,
-          127358,
-          127748,
-          128139
         ]
       }
     ],
@@ -1867,6 +1867,25 @@
         ]
       },
       {
+        "fullName": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars": 26059,
+        "gain": 11069,
+        "days": 7,
+        "series": [
+          14990,
+          16663,
+          18780,
+          20329,
+          21975,
+          23497,
+          25034,
+          26059
+        ]
+      },
+      {
         "fullName": "LewisOrton/tailremote",
         "url": "https://github.com/LewisOrton/tailremote",
         "description": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Omarchy），超低延遲、極度順暢，支援透過 Tailscale 與區域網路連線。",
@@ -2000,6 +2019,25 @@
         ]
       },
       {
+        "fullName": "anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle",
+        "description": "",
+        "language": "Rust",
+        "stars": 7353,
+        "gain": 7353,
+        "days": 7,
+        "series": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          7353
+        ]
+      },
+      {
         "fullName": "tiann/iDroid",
         "url": "https://github.com/tiann/iDroid",
         "description": "打開一個 App，你已身處 iOS 中。",
@@ -2073,44 +2111,6 @@
           2933,
           4741,
           5653
-        ]
-      },
-      {
-        "fullName": "mksglu/context-mode",
-        "url": "https://github.com/mksglu/context-mode",
-        "description": "免費的本機外掛，讓工具輸出不進入編碼代理的上下文視窗。提供沙盒與 SQLite FTS5 搜尋，上下文中的位元組減少 99%。支援 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 種代理。零遙測。",
-        "language": "JavaScript",
-        "stars": 42495,
-        "gain": 5224,
-        "days": 7,
-        "series": [
-          37271,
-          38193,
-          39664,
-          null,
-          41480,
-          41764,
-          42120,
-          42495
-        ]
-      },
-      {
-        "fullName": "gary23w/f-ck_data_brokers",
-        "url": "https://github.com/gary23w/f-ck_data_brokers",
-        "description": "f*ck_data_brokers.py 是一個免費、開源的 Python 腳本，可代你向資料仲介商發送退出與刪除資料的請求。",
-        "language": "Python",
-        "stars": 10670,
-        "gain": 5224,
-        "days": 7,
-        "series": [
-          5446,
-          5494,
-          6540,
-          null,
-          9658,
-          10144,
-          10462,
-          10670
         ]
       }
     ],
