@@ -216,8 +216,8 @@
     "zh": "笑一個！為這個儲存庫點星，你的大頭貼就會從收據印表機列印出來。"
   },
   "backnotprop/plannotator": {
-    "source": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ",
-    "zh": "讓你時刻掌握並駕馭 Agent 的工作區——規劃、決策、計畫、標註、審查程式碼、與團隊分享，並一鍵將所有回饋傳送給 Agent。"
+    "source": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
+    "zh": "讓你隨時掌握並領先代理的工作空間：塑造、決策、規劃、標註、審查、決策收件匣、與團隊分享，並一鍵將所有回饋傳送給代理。"
   },
   "benjitaylor/skills": {
     "source": "Skills for AI coding agents.",
@@ -576,8 +576,8 @@
     "zh": "用於在任何硬體與量化格式上逐步優化本地 LLM 服務速度（解碼、推測解碼、預填充、KV、啟動、TTFT）的 Agent 技能"
   },
   "EL4CTEO/fast-anything": {
-    "source": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-    "zh": "修復那慢的 5%。給它一個感覺很慢的指令：它會分析執行過程、在私有副本中嘗試變更，並證明節省的時間，附上差異與記憶體成本。為程式設計代理提供的 CLI、MCP 伺服器與外掛程式。"
+    "source": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+    "zh": "找出效能瓶頸，在私有副本中測試修正並證明節省的時間，附上 diff 與記憶體成本。適用於 CLI、MCP 伺服器與程式設計代理的外掛程式。"
   },
   "Renly1994/xiaotang-daozai": {
     "source": "岛仔 Daozai 是一款用 Rust 构建的 Windows 桌面信息岛。抬眼就能看天气、系统性能、蓝牙电量、音乐歌词、邮件验证码、日程、待办和 AI 额度。内置插件集市，可按需扩展功能。",
@@ -612,8 +612,8 @@
     "zh": "此儲存庫將用於開發雨聲產生器，實際上它以白噪音模擬風聲，並內建雷暴模擬器。"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-    "source": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "zh": "在 dsh 裡安裝這個外掛即可，無需登入、註冊或填寫 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在內的前沿模型——完全免費，不限量。"
+    "source": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+    "zh": "無需其他操作，安裝即可免費使用 kimi k3.1pro、deepseek v4.1 flash 等前沿模型，完全免費不限量。本地 AI 路由閘道 + Agent 用戶端接管：沿用各家用戶端的登入狀態，一鍵為你裝置本地的 agent 接入 170+ 家模型額度，統一 OpenAI / Anthropic 介面，多帳號路由、簽到、餘額與請求報表統一管理，長期記憶，智慧決策模型選擇，支援一鍵在你的裝置上選擇並部署開源本地對話／TTS／生圖／影片模型，多種主流推論引擎自由選擇。"
   },
   "Goblinmine/homelab-diagram": {
     "source": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
@@ -1156,8 +1156,8 @@
     "zh": "WSA-Next：適用於 Windows 11、Windows 10 與 ARM64 的 WSA 版 Android 15，基於 AOSP 建置，包含 Google Play 與 Linux 6.18。C++23 安裝程式、藍牙、NFC、USB 裝置、Windows Hello 指紋辨識、SIM/SMS/MMS、透過 Windows Hello、Magisk 或 KernelSU-Next 取得 root 權限、Vulkan、OpenGL ES 3.1、按鍵對應工具、雙向檔案傳輸、ARM 轉譯。免費、MIT 授權、已使用 Certum 簽章。"
   },
   "zheznanohana/nekodrop": {
-    "source": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-    "zh": "用筆電內建無線網卡在 Windows 上原生收發 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上網，無需 USB 網卡、虛擬機或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac"
+    "source": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+    "zh": "一張無線網卡，兩個世界，永不斷線。利用筆電內建的無線網卡，在 Windows 上原生收發 AirDrop，Wi-Fi 照常上網，無需外接網卡、虛擬機或 Mac。"
   },
   "AgenticOrgLab/ExecOrchestra": {
     "source": "Heterogeneous Resource Routing and Orchestration",
@@ -1236,8 +1236,8 @@
     "zh": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。"
   },
   "tarpetos/mimvox": {
-    "source": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local. Early version.",
-    "zh": "在自己的電腦上複製你的聲音：以你的聲音用 70 種語言朗讀任何文字，並將影片配音成另一種語言。完全在本機運作。早期版本。"
+    "source": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.",
+    "zh": "在自己的電腦上複製你自己的聲音：以你的聲音用 70 種語言朗讀任何文字，並將影片配音成其他語言。完全本地執行。"
   },
   "tt-a1i/archify": {
     "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -1660,8 +1660,8 @@
     "zh": "供設計師與開發者使用、適用於 Codex、Claude、Cursor 及其他 AI 程式設計代理的代理技能"
   },
   "NVlabs/nanolize": {
-    "source": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-    "zh": "將任意儲存庫改寫為 nano 版本。https://discord.com/invite/dfVuTAB4GD"
+    "source": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+    "zh": "從 nano 開始，保持 nano。https://discord.com/invite/dfVuTAB4GD"
   },
   "RX-003/g1-multiline-research": {
     "source": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
@@ -1766,5 +1766,53 @@
   "unitycatalog/unitycatalog": {
     "source": "Open, Multi-modal Catalog for Data & AI",
     "zh": "開放的多模態資料與 AI 目錄"
+  },
+  "0x4m4/hexstrike-ai": {
+    "source": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "zh": "HexStrike AI MCP Agents 是一款進階的 MCP 伺服器，讓 AI 代理（Claude、GPT、Copilot 等）能自主執行 150 多種資安工具，用於自動化滲透測試、漏洞探索、漏洞獎金自動化與資安研究。無縫串接大型語言模型與實際的攻擊性資安能力。"
+  },
+  "HKUDS/Vibe-Trading": {
+    "source": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "zh": "Vibe-Trading：你的個人交易代理"
+  },
+  "HiveForensics-AI/knolo-core": {
+    "source": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "zh": "AI 代理用來彼此分享知識的開放框架。將知識打包成可攜、可驗證的「知識映像」，以摘要值釘選，透過 MCP 在本機掛載，並證明使用了哪些內容。本地優先、確定性，無需向量資料庫。"
+  },
+  "antirez/ds4": {
+    "source": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "zh": "適用於 Metal、CUDA 與 ROCm 的 DeepSeek 4 Flash 與 PRO 本地推論引擎"
+  },
+  "google/GNM": {
+    "source": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "zh": "一個開放的參數化人體模型與感知技術生態系，首推 GNM Head。"
+  },
+  "immich-app/immich": {
+    "source": "High performance self-hosted photo and video management solution.",
+    "zh": "高效能的自架式照片與影片管理解決方案。"
+  },
+  "juansebsol/re-pixel": {
+    "source": "RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust.",
+    "zh": "RePixel 是一款以 Rust 撰寫的開源桌面應用程式，用於 AI 圖像放大、增強與修復。"
+  },
+  "mikutyan4/P-Accept": {
+    "source": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+    "zh": "針對頂尖 AI 會議（ICLR、NeurIPS、ICML）提供校準的論文錄取機率與定位，並可零樣本遷移至建築領域會議。功能包括盲審同儕錨定排名、本地網頁 GUI，以及 Codex/Claude/Gemini 的代理技能。"
+  },
+  "seemoo-lab/openhaystack": {
+    "source": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+    "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "source": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "提供 3,823+ 個可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本地目錄探索、代理自主選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
+  },
+  "stefaniaeth2/uncensored-ai-photo-video-generator": {
+    "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+    "zh": "免費生成圖片與影片的最佳 AI！效果逼真、生成迅速，每天已有數百萬人在此使用：https://aicompaniondesk.com"
+  },
+  "yzddmr6/onepluspad-2pro-macos": {
+    "source": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
+    "zh": "在一加平板 2 Pro（驍龍 8 至尊版）上原生執行 macOS"
   }
 }
