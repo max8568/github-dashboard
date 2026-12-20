@@ -195,10 +195,6 @@
     "source": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
     "zh": "開源 AI 角色參考工作台（React/TS/Cloudflare Workers）與 ComfyUI 自訂節點外掛，三合一的姿勢、服裝與肖像工作室，支援 OpenAI GPT Image、Gemini、PixAI 與 ComfyUI（中文 / EN / ไทย）"
   },
-  "anomalyco/rune": {
-    "source": "Rune: Native UI framework",
-    "zh": "Rune：原生 UI 框架"
-  },
   "anonnerdfrenzy/survival-llm": {
     "source": "A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.",
     "zh": "一款免費的 AI 助理與求生資料庫，可在你自己的電腦上執行，無需網路。每個答案都會顯示來源。"
@@ -268,8 +264,8 @@
     "zh": "使用 Univer Office SDK 打造你自己的 AI 辦公室。將編輯、計算、協作與檔案處理整合進你的產品，供人員與 AI Agent 使用。基於可擴充的開源核心建構。"
   },
   "elementalsouls/Claude-BugHunter": {
-    "source": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "zh": "用於漏洞獵捕與外部紅隊作業的 Claude Code 技能套件，包含 87 項技能、17 個斜線指令，以及從 24 大核心漏洞類別中整理出的 681 種已揭露報告模式，另有企業身分與基礎設施攻擊矩陣。"
+    "source": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "zh": "用於漏洞獵捕與外部紅隊工作的 Claude Code 技能套件，包含 88 項技能、17 個斜線指令，以及涵蓋 24 個核心漏洞類別、精選自 681 份已披露報告的模式，另有企業身分與基礎架構攻擊矩陣。"
   },
   "elripalda/RecompLauncher": {
     "source": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
@@ -367,10 +363,6 @@
     "source": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
     "zh": "適用於 macOS、Windows 與 Linux 的小型快速容器，並提供免費公開連結，方便分享你的容器"
   },
-  "man15h/tellyscope": {
-    "source": "The ultimate Google TV, Android TV and Fire TV companion app. Debloat, cast, sideload apps, transfer files, swap launchers, open a shell. Under 5MB, No root, no PC.",
-    "zh": "終極的 Google TV、Android TV 與 Fire TV 伴侶應用程式。移除預載軟體、投放、側載應用程式、傳輸檔案、更換啟動器、開啟 shell。小於 5MB，無需 root，也不需電腦。"
-  },
   "mdiri-ai/SoduWork": {
     "source": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
     "zh": "為團隊與其代理打造的 AI 原生引擎。支援多 harness、多代理，可自行架設。"
@@ -388,8 +380,8 @@
     "zh": "避開常見的 App Store 與 Google Play 審核退件問題。提供開放式作業手冊與提交前檢查工具，內含 128 種已記錄的退件模式與修正方法、隱私權清單與資料安全檢查、117 項追蹤中的期限（歐盟 AI 法案、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
   },
   "modelflare-ai/AnyModelBot": {
-    "source": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and use your computer. Pay per use.",
-    "zh": "🤖 開源、本地優先的 Grok Bot、OpenAI dots 與 Claude Duet 替代方案。可在任何模型上打造你自己的 AI 機器人：透過單一 Modelflare 金鑰使用 GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等 70 多種模型。可在應用程式、微信或飛書中與其互動；它們會記住你、在背景工作、執行指令並使用你的電腦。按用量付費。"
+    "source": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
+    "zh": "🤖 桌面 AI 代理 • Grok Bot、OpenAI dots 與 Claude Duet 的替代方案。本地 AI 助手（桌面、微信、飛書機器人）。Modelflare 大模型 API 中繼站 · 多模型聚合，可查詢中繼站用量。直連不經中繼站。"
   },
   "morganlinton/BeautifulRust": {
     "source": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
@@ -410,10 +402,6 @@
   "obra/superpowers": {
     "source": "An agentic skills framework & software development methodology that works.",
     "zh": "一套真正有效的代理技能框架與軟體開發方法論。"
-  },
-  "oosexgang/hakios-xnu-kernel": {
-    "source": "Apple's open-source XNU kernel on Android phones: its own loader and drivers, Metal on the Adreno.",
-    "zh": "將 Apple 開源的 XNU 核心移植到 Android 手機上：具備自有載入器與驅動程式，並在 Adreno 上運行 Metal。"
   },
   "openvinotoolkit/openvino": {
     "source": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
@@ -671,10 +659,6 @@
     "source": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "zh": "整合你付費的所有方案（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等），並在任何代理中使用：Claude Code、Codex、Claude Desktop……當一個額度用完時，自動切換至下一個。"
   },
-  "Lemxy/WinRust": {
-    "source": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-    "zh": "以 Rust 打造的 Windows 殼層替代方案：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝檔 exe。"
-  },
   "RainBowLuoCS/Gamer": {
     "source": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents",
     "zh": "Gamer 官方實作：適用於長時程即時遊戲代理的通用視覺-語言-動作基礎模型"
@@ -696,8 +680,8 @@
     "zh": "適用於 Google Antigravity（CLI/Desktop/IDE）的非侵入式 MCP 加速外掛：減少 LLM 回合數（-34%）、Token 配額用量（-31%）與上傳流量（-40%），且不影響原生 UI 或 diff。"
   },
   "RMvdesi/obsidian-prism": {
-    "source": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-    "zh": "適用於 Antigravity 的光學 UI、阻尼彈簧動態編排、512K 淺水試管、像素吉祥物與雙模式思考套件（GPL-3.0）"
+    "source": "Modular optical UI, Borealis theme DLC gallery, 30 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
+    "zh": "Optical UI 模組化介面、Borealis 主題 DLC 圖庫、30 個隨選頻道、11 種語系、512K vial 與 Codex 工作流程套件，適用於 Antigravity（GPL-3.0）"
   },
   "avatarmanz/VIctory-7900XTX": {
     "source": "Goal: an Xbox Series title (your own dump) on PC as the Series X version at 4K with ray tracing, picture matching the Xbox first (textures, lighting), then 30+ fps. Porting, not emulating. RX 7900 XTX first. No game files.",
@@ -988,8 +972,8 @@
     "zh": "互動式電子電路學堂：用可以動手撥弄的模擬器學電路"
   },
   "mxhm11cr/WSM": {
-    "source": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-    "zh": "在 Windows 上以獨立視窗執行 Mac 應用程式，支援 Xcode、iOS 模擬器與桌面整合。macOS 27 支援為實驗性功能。請僅從官方儲存庫下載：https://github.com/mxhm11cr/WSM/releases"
+    "source": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "zh": "在 Windows 上以獨立視窗執行 Mac 應用程式，或使用 Mac 模式呈現完整桌面。在 macOS Tahoe 上大致穩定；macOS 27 仍屬實驗性質。請僅從官方儲存庫下載：https://github.com/mxhm11cr/WSM/releases"
   },
   "sostenesfreitas/ocarina-recomp": {
     "source": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
@@ -1584,8 +1568,8 @@
     "zh": "以 Rust 撰寫的 Blender MCP，工具呼叫速度快 20 倍。"
   },
   "GS-ZeroHook/ZeroHook": {
-    "source": "Keep your games hook-free: blocks overlay DLLs, telemetry and vendor bloat for steadier 1% lows, plus Live DLL Hooks, DPC latency checks, MSI Mode / Interrupt Affinity, Defender exclusions and PC Health Check. Open-source, nothing deleted, 100% reversible. Get control over your PC again, it just works™",
-    "zh": "讓遊戲免受 hook 干擾：阻擋覆蓋層 DLL、遙測與廠商附加軟體，讓 1% low 更穩定，另提供 Live DLL Hooks、DPC 延遲檢查、MSI Mode / Interrupt Affinity、Defender 排除項目與 PC Health Check。開源、不刪除任何東西、100% 可還原。重新掌控你的電腦，開箱即用™"
+    "source": "Keep your games hook-free: blocks overlay DLLs, telemetry and vendor bloat for steadier 1% lows, plus in-game FPS, stutter and DPC latency checks, Live DLL Hooks, MSI Mode / Interrupt Affinity, Power Plan, Defender exclusions and PC Health Check. Open-source, nothing deleted, 100% reversible. Get control over your PC again, it just works™",
+    "zh": "讓遊戲不受掛鉤干擾：封鎖覆蓋式 DLL、遙測與廠商附加程式，以獲得更穩定的 1% 低點；另提供遊戲內 FPS、卡頓與 DPC 延遲檢測、Live DLL Hooks、MSI Mode / Interrupt Affinity、Power Plan、Defender 排除項目與 PC Health Check。開源、不刪除任何檔案、100% 可還原。重新掌控你的電腦，它就是能用™"
   },
   "danieldaeschle/rusty-teams": {
     "source": "A fast, native Microsoft Teams chat client.",
@@ -1728,8 +1712,8 @@
     "zh": "適用於 Gemini API、SDK 及模型／代理互動的技能"
   },
   "lymvista/DeskDive": {
-    "source": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-    "zh": "開源、約 17 MB 的 Rust 版 OpenAI Skydive 替代方案，支援 Linux、Windows 與 macOS。擷取延遲低於 6 ms，支援 DeepSeek / Gemini Live / Ollama 等任何模型，並支援 stdio MCP。"
+    "source": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "zh": "開源、約 10–14 MB 的 Rust 替代方案，可替代 OpenAI Skydive，支援 Linux、Windows 與 macOS。擷取延遲低於 6 毫秒，支援 DeepSeek / Gemini Live / Ollama 等任意模型，並支援 stdio MCP。"
   },
   "Leonxlnx/cinetic": {
     "source": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -1814,5 +1798,61 @@
   "yzddmr6/onepluspad-2pro-macos": {
     "source": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
     "zh": "在一加平板 2 Pro（驍龍 8 至尊版）上原生執行 macOS"
+  },
+  "1jehuang/jcode": {
+    "source": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "zh": "以 Rust 撰寫的高效能程式開發代理框架（agent harness），專為大量多代理開發工作流程設計"
+  },
+  "Bndrwe/bob": {
+    "source": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+    "zh": "為 AI 代理提供 3D 建模、打光與路徑追蹤。單一 1.1 MB 檔案，無相依套件。"
+  },
+  "ChipBeeRegister/Lossless-Scaling-2026": {
+    "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "zh": "Lossless Scaling 是一款多功能應用程式，可在不損失畫質的情況下調整圖片與影片尺寸，支援多種格式與演算法，並在各平台的任何解析度下都能保持清晰。"
+  },
+  "SnailSploit/Claude-Red": {
+    "source": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "zh": "claude-red 是專為 Claude 技能系統設計的攻擊性資安技能精選庫。每項技能都是結構化的 SKILL.md 檔案，為 Claude 提供針對特定攻擊面的專家級方法論，涵蓋從 SQL 注入到 shellcode、從 EDR 規避到漏洞利用開發。"
+  },
+  "The-Rustceeans/WinRust": {
+    "source": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "zh": "以 Rust 撰寫的 Windows 外殼替代程式：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。"
+  },
+  "TiElixir/blender-anything": {
+    "source": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "zh": "用手機拍攝場景，即可在 Blender 中取回實際尺寸。這是一項代理技能，會先進行測量，並標示其推測的數值。"
+  },
+  "ZigZagBoi1/V14.00-v14.23-Research": {
+    "source": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+    "zh": "開源的 PS5 14.00 Kernal R/W V14.00-14.23 越獄研究。Kernel R/W 已完成。複製專案並自行建置。"
+  },
+  "debpalash/VoiceStudio": {
+    "source": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "zh": "VoiceStudio 是開源、完全本地運行的 ElevenLabs 替代方案，支援語音複製、語音設計、影片配音、聽寫、轉錄，以及以 646 種語言製作有聲書。"
+  },
+  "emberian/swarmholler": {
+    "source": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+    "zh": "離線搜尋 Anna’s Archive 及其他書籍與論文目錄。可透過 BitTorrent 取得個別檔案，或依 DOI 尋找開放取用的 PDF。"
+  },
+  "gogoymh/ontology-anything": {
+    "source": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "zh": "將任何資料（文字、PDF、Office、HWP、圖片、音訊、影片）轉換為經驗證、以結構描述為基礎並附帶來源追溯的本體（ontology）。無狀態 Rust CLI，提供 HTTP 與 gRPC 引擎。"
+  },
+  "khanhduytran0/3uFPSync": {
+    "source": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "zh": "獨立腳本，用於將 3uTools 的 FairPlay 憑證安裝至裝置，並允許對已下架的應用程式進行永久簽章。"
+  },
+  "openhackai/OpenHack": {
+    "source": "The #1 Open Source Pentest Harness",
+    "zh": "第一名的開源滲透測試 Harness"
+  },
+  "stencil-hq/tern": {
+    "source": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+    "zh": "⌥ 內建工作區整合的終端機。由 Stencil Labs 打造。"
+  },
+  "the-shop/mitnc": {
+    "source": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "zh": "MIT + NO CLAUDE 授權條款（MITNC-1.0）：對除 Anthropic, PBC 以外的所有人採用類似 MIT 的寬鬆條款"
   }
 }
