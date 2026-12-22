@@ -95,10 +95,6 @@
     "source": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "zh": "逐鏡頭逆向分析任何影片：判斷是實拍、AI 生成還是程式製作，並說明如何重製。拆解結果以開放的 VIDEO.md 格式輸出。逆向一切影片，逐個鏡頭看是拍的、AI 生成的還是程式碼做的，再告訴你怎麼復刻；拆解結果按 VIDEO.md 格式輸出。"
   },
-  "JustAResearcher/gpu-unlock-ada": {
-    "source": "GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmware generated locally",
-    "zh": "適用於 RTX 4090 的 GPU 張量解鎖原始碼，以及實驗性的 RTX 4070 Ti SUPER 支援；韌體於本機生成。"
-  },
   "KKKKhazix/agent-autoloop": {
     "source": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
     "zh": "讓你的命令列代理在背景自行接案、自行追蹤到底；平時不打擾你，遇到拿不定主意的事才發送卡片請你拍板定奪。"
@@ -195,10 +191,6 @@
     "source": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
     "zh": "開源 AI 角色參考工作台（React/TS/Cloudflare Workers）與 ComfyUI 自訂節點外掛，三合一的姿勢、服裝與肖像工作室，支援 OpenAI GPT Image、Gemini、PixAI 與 ComfyUI（中文 / EN / ไทย）"
   },
-  "anonnerdfrenzy/survival-llm": {
-    "source": "A free AI assistant and survival library that runs on your own computer, with no internet needed. Shows the source of every answer.",
-    "zh": "一款免費的 AI 助理與求生資料庫，可在你自己的電腦上執行，無需網路。每個答案都會顯示來源。"
-  },
   "anthropics/skills": {
     "source": "Public repository for Agent Skills",
     "zh": "Agent Skills 公開儲存庫"
@@ -275,10 +267,6 @@
     "source": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
     "zh": "一款 Claude Code 技能，可將任何機器變成可拆解的 3D 模擬器。"
   },
-  "enesozturk/dimensional-drawing": {
-    "source": "Create Apple style dimensional drawings of UI components.",
-    "zh": "建立 Apple 風格的 UI 元件尺寸標註圖。"
-  },
   "erkamyaman/rust-anything": {
     "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "zh": "逐步以 Rust 重寫你的應用程式，每一步都與原始版本比對。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
@@ -312,8 +300,8 @@
     "zh": "一個 Claude 技能，可將看起來像 AI 生成的 vibe coding 介面，轉換為經過設計的介面。"
   },
   "heygen-com/hyperframes": {
-    "source": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "zh": "開源 AI 影片編輯器：編輯你自己的素材，或使用 Claude Code、Codex 或免費的 Studio 應用程式建立及重製任何影片。撰寫 HTML，輸出為 MP4。由 HeyGen 開發。"
+    "source": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "zh": "開源 AI 影片編輯器：編輯你的影片素材，並透過 Claude Code、Codex 或 HyperFrames Studio 應用程式建立及重製任何影片。撰寫 HTML，渲染 MP4。由 HeyGen 開發。"
   },
   "huami1314/GestaltX": {
     "source": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
@@ -382,10 +370,6 @@
   "modelflare-ai/AnyModelBot": {
     "source": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
     "zh": "🤖 桌面 AI 代理 • Grok Bot、OpenAI dots 與 Claude Duet 的替代方案。本地 AI 助手（桌面、微信、飛書機器人）。Modelflare 大模型 API 中繼站 · 多模型聚合，可查詢中繼站用量。直連不經中繼站。"
-  },
-  "morganlinton/BeautifulRust": {
-    "source": "Agent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini CLI.",
-    "zh": "教導程式碼代理撰寫、審查並移植慣用 Rust 程式的代理技能，附帶經過測試的 clippy 設定。支援 Claude Code、Codex、Copilot、Cursor 與 Gemini CLI。"
   },
   "mromidev/claude-animated-shorts": {
     "source": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
@@ -1168,8 +1152,8 @@
     "zh": "針對 NVIDIA Blackwell 最佳化的本機推論引擎"
   },
   "kunkundi/crossdesk": {
-    "source": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-    "zh": "一款輕量級跨平台遠端桌面軟體，支援 Web 用戶端存取。"
+    "source": "A lightweight, cross-platform remote desktop software with support for Web Client access",
+    "zh": "輕量級跨平台遠端桌面軟體，支援網頁版用戶端存取。"
   },
   "larpcity/larp": {
     "source": "LarpCity main repository.",
@@ -1640,8 +1624,8 @@
     "zh": "macOS、Windows 與 Linux 上最佳的開源 OpenAI Skydive 替代方案。可透過語音或文字，搭配 ChatGPT 或 Gemini Live 控制你的桌面，或使用 Ollama 與 Whisper 離線執行。"
   },
   "MengTo/Skills": {
-    "source": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-    "zh": "供設計師與開發者使用、適用於 Codex、Claude、Cursor 及其他 AI 程式設計代理的代理技能"
+    "source": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "zh": "供設計師與開發者使用的 Agent 技能，適用於 Codex、Claude、Cursor 等 AI 程式碼代理。我在 DesignCode 開設課程，教授如何運用 AI 工具開發應用程式與遊戲。"
   },
   "NVlabs/nanolize": {
     "source": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
@@ -1652,8 +1636,8 @@
     "zh": "Google One 多商品訂閱鏈路復現筆記：操作手冊 + 踩坑清單"
   },
   "Rover1218/PixelPerch": {
-    "source": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-    "zh": "適用於 Windows 11 的動態島與玻璃工作列（取代工作列）：音樂、行事曆、檔案架、剪貼簿等功能。單一小檔案，以 Rust 撰寫。"
+    "source": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "zh": "適用於 Windows 11 與 Windows 10（x64 與 ARM64）的動態島與玻璃質感 Dock（工作列替代方案），提供音樂、行事曆、檔案暫存架、剪貼簿等功能。單一小型檔案，以 Rust 撰寫。"
   },
   "Tencent/LoopForge": {
     "source": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
@@ -1788,8 +1772,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "提供 3,823+ 個可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本地目錄探索、代理自主選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
+    "source": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "超過 3,899 項可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由代理自行選擇，以及計畫預覽功能。提供 CLI、MCP 與外掛程式。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1804,8 +1788,8 @@
     "zh": "以 Rust 撰寫的高效能程式開發代理框架（agent harness），專為大量多代理開發工作流程設計"
   },
   "Bndrwe/bob": {
-    "source": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-    "zh": "為 AI 代理提供 3D 建模、打光與路徑追蹤。單一 1.1 MB 檔案，無相依套件。"
+    "source": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+    "zh": "為 AI 代理提供 3D 建模、打光與路徑追蹤。在 31 個基準零件上平均比 Blender 快 194 倍。單一 1.11 MB 檔案，無相依套件。"
   },
   "ChipBeeRegister/Lossless-Scaling-2026": {
     "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
@@ -1814,10 +1798,6 @@
   "SnailSploit/Claude-Red": {
     "source": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
     "zh": "claude-red 是專為 Claude 技能系統設計的攻擊性資安技能精選庫。每項技能都是結構化的 SKILL.md 檔案，為 Claude 提供針對特定攻擊面的專家級方法論，涵蓋從 SQL 注入到 shellcode、從 EDR 規避到漏洞利用開發。"
-  },
-  "The-Rustceeans/WinRust": {
-    "source": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-    "zh": "以 Rust 撰寫的 Windows 外殼替代程式：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。"
   },
   "TiElixir/blender-anything": {
     "source": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
@@ -1854,5 +1834,61 @@
   "the-shop/mitnc": {
     "source": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "zh": "MIT + NO CLAUDE 授權條款（MITNC-1.0）：對除 Anthropic, PBC 以外的所有人採用類似 MIT 的寬鬆條款"
+  },
+  "51bodila/101-percent-of-astra-6.3": {
+    "source": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "zh": "解鎖 GPT-6.3 Astra 的 101%，依照 OpenAI 工程師建議的方式設定。完整 AGENTS.md，一次安裝即可。"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "source": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "zh": "在 OPPO Pad Mini（OPD2515，8.8 吋 2.5K 144Hz OLED）上原生運行 macOS 27.3，具備 iPadOS 等級的觸控體驗，並提供開機映像檔與雙重開機指南。"
+  },
+  "HuhDept/WinRust": {
+    "source": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "zh": "以 Rust 撰寫的 Windows 殼層替代方案：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。"
+  },
+  "HuskerMinion/techo5": {
+    "source": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+    "zh": "適用於 Echo Show 5（第 1 與第 2 代）的開源韌體：以 Alpine Linux 取代 Android，移除 Alexa。本機 Home Assistant 語音衛星，配備專屬觸控螢幕、裝置端喚醒詞、SSH，以及 A/B 分區 OTA 更新。"
+  },
+  "NVIDIA/garak": {
+    "source": "the LLM vulnerability scanner",
+    "zh": "LLM 漏洞掃描器"
+  },
+  "Sudhendra/pretrain-index": {
+    "source": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "zh": "以 Markdown 為核心的預訓練知識庫與輕量圖譜：354 份規格、1,450 條邊、24 個前沿實驗室機群、1,104 個經即時驗證的來源，提供 REST/Scalar API 與 MCP。"
+  },
+  "affaan-m/ECC": {
+    "source": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "zh": "Agent harness 效能最佳化系統。為 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直覺、記憶、安全性，以及以研究為先的開發方法。"
+  },
+  "deepseek-ai/3FS": {
+    "source": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+    "zh": "專為因應 AI 訓練與推論工作負載挑戰而設計的高效能分散式檔案系統。"
+  },
+  "huami1314/Facet": {
+    "source": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+    "zh": "iOS 錢包卡面、狀態列與系統自訂工具（iOS 26.0–27.4 測試版與 TrollStore）"
+  },
+  "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+    "source": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+    "zh": "AI 女友照片與影片生成器：打造你自己的 AI 女友或男友，聊天，並索取客製化照片與短片。寫實或動漫風格，18+ 無內容審查。免費開始：https://dchai.in/g/github.com/sn"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+    "source": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+    "zh": "動漫 AI 圖片與影片生成器：創建動漫角色、與之聊天，並直接在瀏覽器中取得動漫風格圖片。非串流網站。18+。試用：https://dchai.in/g/github.com/ss"
+  },
+  "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+    "source": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+    "zh": "供成人使用（18+）的無內容審查 AI 圖片與影片生成器。設計寫實或動漫角色，然後直接在聊天中取得該角色的照片與短片。無需 GPU，無需設定。免費開始：https://dchai.in/g/github.com/sn"
+  },
+  "kukuvm/kuku-remote": {
+    "source": "KuKu Remote — Open code. Your nodes. Smooth control.",
+    "zh": "KuKu Remote — 開放程式碼。你的節點。順暢掌控。"
+  },
+  "scenario-labs/skills": {
+    "source": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "zh": "透過任何 AI 代理取得可供正式使用的圖片、影片、音訊與 3D 素材：技能可挑選合適的模型、在花費前先報價，並透過 Scenario MCP 保持角色與品牌一致，另有專家團隊驅動 Blender、Maya、ZBrush、Unreal 與 Unity。"
   }
 }
