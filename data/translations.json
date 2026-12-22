@@ -188,8 +188,8 @@
     "zh": "misterdownloadmanager：終極開源、從零以純 Rust 撰寫的乾淨室（clean-room）下載管理器，支援 Windows、Mac 與 Linux。"
   },
   "anhao/ai-pose-gallery-zh": {
-    "source": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "zh": "開源 AI 角色參考工作台（React/TS/Cloudflare Workers）與 ComfyUI 自訂節點外掛，三合一的姿勢、服裝與肖像工作室，支援 OpenAI GPT Image、Gemini、PixAI 與 ComfyUI（中文 / EN / ไทย）"
+    "source": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "zh": "開源 AI 角色參考工作台與 ComfyUI 外掛 — 四合一圖庫，收錄 1,000 份原創角色設定表（三視圖 + 服裝拆解）、姿勢（深度）、服裝與肖像，並支援 GPT Image、Gemini、Qwen、Doubao、PixAI 與 ComfyUI Studio（中文 / EN / ไทย）"
   },
   "anthropics/skills": {
     "source": "Public repository for Agent Skills",
@@ -220,8 +220,8 @@
     "zh": "適用於 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 的編輯式圖表設計。54 種圖表類型。自足的 HTML + SVG。無陰影。拒絕 Mermaid 式的粗製濫造。"
   },
   "ccch1mneyyy/dsh-Go": {
-    "source": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-    "zh": "dsh-go — 把 DeepSeek Harness 裝進口袋：在手機本機執行，也能遙控你的電腦。"
+    "source": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "zh": "dsh-go — 把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：在手機本機執行，也能遙控你的電腦。"
   },
   "chadyi/StudyOnTV": {
     "source": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
@@ -234,10 +234,6 @@
   "cursor/plugins": {
     "source": "Cursor plugin specification and official plugins",
     "zh": "Cursor 外掛規格與官方外掛"
-  },
-  "daveebbelaar/bama": {
-    "source": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-    "zh": "BAMA：Build Any Mac App。Agent 技能，用於研究、複製、設計、建置、最佳化與測試原生 macOS 應用程式（使用 Swift 與 SwiftUI）。"
   },
   "deepseek-ai/chat-demo": {
     "source": "Chat Demo",
@@ -419,10 +415,6 @@
     "source": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
     "zh": "🛡️ BLA（bla-agents / Blind LLM Agents）— 開源藍色防禦 MCP 伺服器與 CLI，保護 JS/TS、Electron ASAR、WASM、Python、原生二進位檔、SQLite、GGUF/Safetensors 與 Android DEX，抵禦 AI 逆向工程代理（REA）。"
   },
-  "rddmwmddr/android-ad-cleaner": {
-    "source": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
-    "zh": "關掉國產安卓手機系統裡的廣告、熱搜、資訊推薦和行銷推播。不 root、可還原，支援 AI 智慧代理一鍵執行。"
-  },
   "s1dashu/quiet-md": {
     "source": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
     "zh": "Quiet：美觀、輕量、高效能的本機筆記應用程式，以 Rust 打造，專為人與代理共同協作而設計。macOS、Windows 與 Linux 皆以原生 Rust + GPUI 實作；你的筆記是你自己擁有的純文字檔案，並可選擇自行架設同步服務。"
@@ -439,10 +431,6 @@
     "source": "Hunt down social media accounts by username across social networks",
     "zh": "依使用者名稱在各社群網路中搜尋社群媒體帳號。"
   },
-  "shirai91/nx2android": {
-    "source": "A compatibility layer for porting Switch games to Android, one game at a time",
-    "zh": "一套相容層，逐一將 Switch 遊戲移植到 Android。"
-  },
   "simplexai-labs/linger": {
     "source": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
     "zh": "Linger 是一款開源個人代理，完全在你的電腦上執行。我們希望透過高效的模型與 harness 協同設計，把強大的本地 AI 帶到日常電腦上，打破大型科技公司對 AI 的掌控，讓每個人都能執行屬於自己的 AI。"
@@ -454,10 +442,6 @@
   "storytold/craft-anything": {
     "source": "Craft Anything: understand how any software works, and craft your own.",
     "zh": "Craft Anything：理解任何軟體的運作方式，並打造屬於你自己的作品。"
-  },
-  "t3dotgg/tstack": {
-    "source": "The agent skills I use every day. Works with Claude Code and Codex.",
-    "zh": "我每天都在用的 Agent Skills。支援 Claude Code 與 Codex。"
   },
   "thedotmack/claude-mem": {
     "source": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
@@ -498,10 +482,6 @@
   "wquguru/cicada": {
     "source": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
     "zh": "知了 Cicada · 任何會議和直播的即時字幕、同步口譯、AI 會議紀要，Mac、Windows、Linux、Android 免費開源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
-  },
-  "yjid/kensaku": {
-    "source": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
-    "zh": "即時且在本機搜尋文件、程式碼，甚至截圖內容。免費開源的檔案啟動器，支援 OCR、語意搜尋，以及 MCP Agent 存取。"
   },
   "zhouxiaoka/autoclip": {
     "source": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
@@ -564,8 +544,8 @@
     "zh": "12 個視覺參考圖庫與瀏覽器無限畫布 AI 創作台（5,700+ 素材、中英提示詞、多圖比較、ComfyUI 與 MCP）· 瀏覽器中的視覺參考圖庫與無限畫布 AI 創作台"
   },
   "haziqahmedqasmi/PeakCut": {
-    "source": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
-    "zh": "適用於長影片與直播的 AI 剪輯：產出可用於 Shorts、Reels 與 TikTok 的 9:16 帶字幕短片。可自行架設並使用你自己的 AI 金鑰，或前往 peakcut.live 使用完整版。"
+    "source": "AI clipping for long videos and live streams. Free, self-hosted, with your own AI key. Sponsored by Zernio: https://zernio.link/haziq-qasmi",
+    "zh": "為長影片與直播提供 AI 剪輯。免費、可自行架設，使用你自己的 AI 金鑰。由 Zernio 贊助：https://zernio.link/haziq-qasmi"
   },
   "voyager-so/vork": {
     "source": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
@@ -1360,8 +1340,8 @@
     "zh": "免費的本機外掛，讓工具輸出不進入編碼代理的上下文視窗。提供沙盒與 SQLite FTS5 搜尋，上下文中的位元組減少 99%。支援 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 及另外 4 種代理。零遙測。"
   },
   "tiann/iDroid": {
-    "source": "Open an app. You're in iOS.",
-    "zh": "打開一個 App，你已身處 iOS 中。"
+    "source": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+    "zh": "在 Android 上以一般應用程式的形式原生執行未經修改的 iOS 程式，亦支援 iPadOS、macOS、watchOS 與 tvOS。無需 root，也不需模擬器。"
   },
   "51bodila/all-uncensored-ai": {
     "source": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -1520,16 +1500,16 @@
     "zh": "Shannon 是針對網頁應用程式與 API 的 AI 滲透測試工具。它會分析你的原始碼、找出攻擊向量，並實際執行攻擊程式來證明漏洞存在，確保問題在進入正式環境前被發現。"
   },
   "LewisOrton/tailremote": {
-    "source": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-    "zh": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Omarchy），超低延遲、極度順暢，支援透過 Tailscale 與區域網路連線。"
+    "source": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "zh": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Linux），超低延遲、極致順暢，支援 Tailscale 與區域網路。"
   },
   "abhinavxd/libredesk": {
     "source": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
     "zh": "開源、可自架的單一執行檔客服系統，是 Intercom、Zendesk、Chatwoot 的輕量替代方案。"
   },
   "anomalyco/blood": {
-    "source": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-    "zh": "一種安全的系統程式語言，零 unsafe、具型別化效應、值語意，並採自託管的編譯器。"
+    "source": "A stupidly fast language for building anything.",
+    "zh": "一種快得離譜、可用來打造任何東西的程式語言。"
   },
   "antoniaci/blackbird": {
     "source": "An OSINT tool to search for accounts by username and email in social networks.",
@@ -1712,8 +1692,8 @@
     "zh": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit."
   },
   "codeWithNitish01/OpenUltron": {
-    "source": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-    "zh": "你專屬的電腦語音 AI 助理（\"Ultron\"），費用為 $0。它認得你的聲音，只回應你，不會回應電視或陌生人。即時神經球體 HUD、離線喚醒詞、免費的 NVIDIA Nemotron/OpenRouter 大腦，以及本地 Ollama 備援。基於史丹佛的 OpenJarvis 打造。"
+    "source": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+    "zh": "專屬於你的語音 AI 助理，適用於 Windows 與 Android，零成本（$0）。可以跟它對話，也能讓 Pilot 替你操作電腦或手機。遇到有風險的操作會先詢問。提供免費 AI 金鑰，或可完全離線使用。開源專案，以史丹佛大學的 OpenJarvis 為基礎打造。"
   },
   "fastrepl/anarlog": {
     "source": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
@@ -1772,8 +1752,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "超過 3,899 項可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由代理自行選擇，以及計畫預覽功能。提供 CLI、MCP 與外掛程式。"
+    "source": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "超過 3,913 個可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本地目錄探索、由代理自行選取，以及計畫預覽功能。提供 CLI、MCP 與外掛。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1788,8 +1768,8 @@
     "zh": "以 Rust 撰寫的高效能程式開發代理框架（agent harness），專為大量多代理開發工作流程設計"
   },
   "Bndrwe/bob": {
-    "source": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
-    "zh": "為 AI 代理提供 3D 建模、打光與路徑追蹤。在 31 個基準零件上平均比 Blender 快 194 倍。單一 1.11 MB 檔案，無相依套件。"
+    "source": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+    "zh": "專為 AI 代理設計的 3D 建模、打光與渲染引擎。單一 1.16 MB 檔案，無相依套件。"
   },
   "ChipBeeRegister/Lossless-Scaling-2026": {
     "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
@@ -1848,8 +1828,8 @@
     "zh": "以 Rust 撰寫的 Windows 殼層替代方案：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。"
   },
   "HuskerMinion/techo5": {
-    "source": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-    "zh": "適用於 Echo Show 5（第 1 與第 2 代）的開源韌體：以 Alpine Linux 取代 Android，移除 Alexa。本機 Home Assistant 語音衛星，配備專屬觸控螢幕、裝置端喚醒詞、SSH，以及 A/B 分區 OTA 更新。"
+    "source": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+    "zh": "適用於 Amazon Echo Show、Echo Spot 及其他智慧顯示器的開放韌體：以 Alpine Linux 取代 Fire OS，不含 Alexa。這是一個本地端的 Home Assistant 語音衛星，配備自有觸控螢幕、裝置端喚醒詞，以及經簽章的 A/B 更新。"
   },
   "NVIDIA/garak": {
     "source": "the LLM vulnerability scanner",
@@ -1890,5 +1870,49 @@
   "scenario-labs/skills": {
     "source": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
     "zh": "透過任何 AI 代理取得可供正式使用的圖片、影片、音訊與 3D 素材：技能可挑選合適的模型、在花費前先報價，並透過 Scenario MCP 保持角色與品牌一致，另有專家團隊驅動 Blender、Maya、ZBrush、Unreal 與 Unity。"
+  },
+  "IA-pour-adultes/ai-best-video-tool": {
+    "source": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+    "zh": "輕鬆創作 AI 火辣照片與影片，沒有那些惱人的限制。效果逼真、生成迅速，已有數百萬人每天使用。立即試用並領取免費點數 - https://tinyurl.com/ai-hot-git"
+  },
+  "Jakubantalik/transitions.dev": {
+    "source": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+    "zh": "UI 動態代理，內含 43 種以上精心設計的轉場效果庫，以及一項可融入你工作流程的技能。"
+  },
+  "Minglink/Antigravity-jailbreak": {
+    "source": "无限N代反重力破甲 v3.5.3 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 零延迟流式 + 看门狗自愈。下载见 Releases",
+    "zh": "無限N代反重力破甲 v3.5.3 · Antigravity 2.42.0+（Win/macOS/CLI 自動重錨適配 · 永久開源，非商業）：七層裝甲 + 零延遲串流 + 看門狗自癒。下載見 Releases"
+  },
+  "NVIDIA/NOCA": {
+    "source": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "zh": "NVIDIA Open Computer Agent（NOCA）：一款電腦操作代理與命令列工具，可在隔離的目標機器上執行桌面、瀏覽器與終端機工作流程。"
+  },
+  "cloudspannerecosystem/spannercg": {
+    "source": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+    "zh": "Spanner Code Graph 為程式設計代理提供企業級程式碼庫上下文。"
+  },
+  "earendil-works/pi": {
+    "source": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "zh": "AI 代理工具包：統一的 LLM API、代理迴圈、TUI、程式設計代理命令列工具"
+  },
+  "google/skills": {
+    "source": "Agent Skills for Google products and technologies",
+    "zh": "適用於 Google 產品與技術的 Agent Skills"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "source": "real time face swap and one-click video deepfake with only a single image",
+    "zh": "僅需一張圖片即可進行即時換臉，以及一鍵影片深偽（deepfake）製作。"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "source": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "zh": "將任何網站逆向工程為具型別的 API 用戶端。可搭配 Claude Code、Codex、Cursor 與 OpenCode 使用。"
+  },
+  "twbs/bootstrap": {
+    "source": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+    "zh": "最受歡迎的 HTML、CSS 與 JavaScript 框架，用於開發響應式、行動優先的網頁專案。"
+  },
+  "vitejs/vite": {
+    "source": "Next generation frontend tooling. It's fast!",
+    "zh": "新一代前端工具鏈。速度超快！"
   }
 }
