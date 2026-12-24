@@ -44,8 +44,8 @@
     "zh": "「CLI-Anything：讓所有軟體都原生支援代理」-- CLI-Hub: https://clianything.cc/"
   },
   "HKUDS/DeepTutor": {
-    "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-    "zh": "DeepTutor：終身個人化家教。開源文件：https://deeptutor.info"
+    "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+    "zh": "DeepTutor：終身個人化輔導。開源首頁：https://deeptutor.info"
   },
   "HRuiCcc/RuiC-PoseAtlas": {
     "source": "RuiC-PoseAtlas｜姿态 + 衣装双图鉴：288 组人体姿态 × 5 视角 × 1,439 张人台线稿，加 1,407 套无人物衣装 × 8 分类 × 86 个三语标签。中/英/日切换、搜索筛选、键盘浏览、原图下载，纯静态零依赖。",
@@ -264,8 +264,8 @@
     "zh": "開源 AI 影片編輯器：編輯你的影片素材，並透過 Claude Code、Codex 或 HyperFrames Studio 應用程式建立及重製任何影片。撰寫 HTML，渲染 MP4。由 HeyGen 開發。"
   },
   "huami1314/GestaltX": {
-    "source": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
-    "zh": "適用於 iOS 27.0 – 27.3 beta 1 的 MobileGestalt 編輯器，提供地區代碼調整、裝置預設集與備份功能。"
+    "source": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
+    "zh": "適用於 iOS 27.0 – 27.4 Beta 的 MobileGestalt 編輯器，提供地區代碼調整、裝置預設值與備份功能。"
   },
   "jacke-pp/open-yoki": {
     "source": "An AI live-stream host that runs on one server: voice, face, chat, memory, posts. The base yoki runs on. By Jacke_pp · contact: DM @Jacke_pp on X",
@@ -320,8 +320,8 @@
     "zh": "開源的 Grok Bot 替代方案，內建供機器人使用的虛擬機。"
   },
   "mjmirza/app-store-compliance": {
-    "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-    "zh": "避開常見的 App Store 與 Google Play 審核退件問題。提供開放式作業手冊與提交前檢查工具，內含 128 種已記錄的退件模式與修正方法、隱私權清單與資料安全檢查、117 項追蹤中的期限（歐盟 AI 法案、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
+    "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+    "zh": "避免常見的 App Store 與 Google Play 審核被拒。提供開放式操作手冊與提交前檢查工具，內含 128 種已記錄的拒絕模式與修正方法、隱私權清單與資料安全檢查、122 個追蹤中的期限（EU AI Act、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
   },
   "modelflare-ai/AnyModelBot": {
     "source": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
@@ -1684,8 +1684,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "超過 3,925 個可重複使用的 AI 代理程式技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、代理程式自主選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
+    "source": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "3,946+ 個可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由代理自行選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1808,12 +1808,12 @@
     "zh": "輕鬆創作 AI 火辣照片與影片，沒有那些惱人的限制。效果逼真、生成迅速，已有數百萬人每天使用。立即試用並領取免費點數 - https://tinyurl.com/ai-hot-git"
   },
   "Jakubantalik/transitions.dev": {
-    "source": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "zh": "UI 動態代理，內含 43 種以上精心設計的轉場效果庫，以及一項可融入你工作流程的技能。"
+    "source": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+    "zh": "UI 動態代理，提供 66+ 款精心設計的轉場效果函式庫，以及可融入你工作流程的技能。"
   },
   "Minglink/Antigravity-jailbreak": {
-    "source": "无限N代反重力破甲 v3.5.4 · Antigravity 2.42.0+（Win/macOS/CLI 自动重锚适配 · 永久开源，非商业）：七层装甲 + 零延迟流式 + 看门狗自愈。下载见 Releases",
-    "zh": "無限N代反重力破甲 v3.5.4 · Antigravity 2.42.0+（Win/macOS/CLI 自動重錨適配 · 永久開源，非商業）：七層裝甲 + 零延遲串流 + 看門狗自我修復。下載見 Releases"
+    "source": "无限N代反重力破甲 v3.6.0 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久开源，非商业）：分域选帧 + 风控熔断 + 原生主 Agent + 汉化保留。下载见 Releases",
+    "zh": "無限N代反重力破甲 v3.6.0 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久開源，非商業）：分域選幀 + 風控熔斷 + 原生主 Agent + 漢化保留。下載見 Releases"
   },
   "NVIDIA/NOCA": {
     "source": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -1942,5 +1942,61 @@
   "vllm-project/vllm": {
     "source": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "zh": "高吞吐量、記憶體高效率的 LLM 推論與服務引擎"
+  },
+  "BerriAI/litellm": {
+    "source": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "zh": "最快、最輕量的 AI Gateway。以 Rust 為核心並提供 Python SDK。可用 OpenAI（或原生）格式呼叫 100+ 個 LLM API，具備成本追蹤、防護機制、負載平衡與日誌紀錄 [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]"
+  },
+  "Cosmo/pectin": {
+    "source": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+    "zh": "在 Raspberry Pi 5、Compute Module 5 與 Raspberry Pi 500+ 上直接執行 macOS，具備硬體加速的 Metal 圖形與原生硬體整合。"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "source": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "zh": "ZDTaichu5.1-4B：用於理解物理世界與長時程具身行動的多模態基礎模型"
+  },
+  "Thysrael/Horizon": {
+    "source": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "zh": "📡 你自己的 AI 新聞雷達。產生中英文每日簡報。 | 用 AI 建構你專屬的新聞雷達"
+  },
+  "anomalyco/rune": {
+    "source": "Rune: Native UI framework",
+    "zh": "Rune：原生 UI 框架"
+  },
+  "anthropics/sandbox-runtime": {
+    "source": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+    "zh": "一款輕量級沙箱工具，可在作業系統層級對任意程序強制執行檔案系統與網路限制，無需容器。"
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+    "source": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+    "zh": "完全不受審查的成人（18+）AI 圖像與影片產生器，支援自然語音與文字。在此選擇最佳產生器：https://aicompaniondesk.com"
+  },
+  "daedlock/hyperbox": {
+    "source": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+    "zh": "以 Rust 撰寫的極速電子郵件用戶端，專為現代人設計。支援 Linux、macOS 與 Windows。"
+  },
+  "f/prompts.chat": {
+    "source": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "zh": "前身為 Awesome ChatGPT Prompts。分享、探索並收藏社群提示詞。免費且開源，可為組織自行架設，確保完整隱私。"
+  },
+  "google-gemini/demolab": {
+    "source": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "zh": "用於建構與重現 Gemini 模型展示的技能、提示詞與腳本"
+  },
+  "pydantic/monty": {
+    "source": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "zh": "以 Rust 撰寫的安全 Python 沙箱，用於執行 AI 產生的程式碼。"
+  },
+  "wondelai/skills": {
+    "source": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+    "zh": "Wondel.ai 代理技能：來自暢銷書籍的商業、行銷、UX 與程式開發框架。提供 50 項技能與 12 條引導式流程，適用於 Claude Code、Codex、Cursor 及其他 agentskills.io 代理。"
+  },
+  "x119/OpenIHU": {
+    "source": "Take control of your Volvo. ",
+    "zh": "掌控你的 Volvo。"
+  },
+  "yushu-ing/MacOverseas": {
+    "source": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+    "zh": "【Mac解鎖助手 / MacOverseas】開源原生 macOS 跨區解鎖與 Siri 大型語言模型伴侶：免關 SIP 即可讓 Siri 串接 Claude、DeepSeek、GPT、Gemini，並解鎖 Apple News、國際地圖、私密代理及國行 Apple 智慧。可在中國／全球版 Mac 上解鎖 Apple Intelligence、Siri LLM、Apple News、全球 Apple 地圖與 iCloud 私密轉送（Liquid Glass · 中文／日本語／EN）"
   }
 }
