@@ -2427,121 +2427,121 @@
   "mlflow/mlflow": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "pydantic/pydantic": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "apache/kafka": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "solidjs/solid": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sveltejs/svelte": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "golang/go": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "dmlc/xgboost": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "vllm-project/vllm": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "n8n-io/n8n": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "electron/electron": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "eslint/eslint": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "ruvnet/RuView": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "gohugoio/hugo": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mongodb/mongo": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "keycloak/keycloak": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "appwrite/appwrite": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mrdoob/three.js": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "evanw/esbuild": {
     "lastSeen": "2026-12-24",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "PycKamil/skyfall": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anthropics/crypto-notes": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/darkline": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "aliumutidiz/frame-rust": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "cayden970207/nb3-pixel-character-craft": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "museaigen/awesome-muse-prompts": {
     "lastSeen": "2026-12-24",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
