@@ -2547,71 +2547,71 @@
   "wondelai/skills": {
     "lastSeen": "2026-12-25",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/rune": {
     "lastSeen": "2026-12-25",
     "priority": 1,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "google-gemini/demolab": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "f/prompts.chat": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "BerriAI/litellm": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anthropics/sandbox-runtime": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "pydantic/monty": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Thysrael/Horizon": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "x119/OpenIHU": {
     "lastSeen": "2026-12-25",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "lastSeen": "2026-12-25",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "cvhris144/uncensored-ai-photo-video-generators": {
     "lastSeen": "2026-12-25",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "yushu-ing/MacOverseas": {
     "lastSeen": "2026-12-25",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "daedlock/hyperbox": {
     "lastSeen": "2026-12-25",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "Cosmo/pectin": {
     "lastSeen": "2026-12-25",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
