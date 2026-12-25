@@ -24,8 +24,8 @@
     "zh": "讓 AI 使用你的 iPhone 或 Android 手機，並由你全程參與：無論是來自 macOS、Windows 或 Linux 的任何 MCP 代理，或 Pinky 本身，都直接在手機上運作。"
   },
   "Eglantine-Community/Eglantine": {
-    "source": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-    "zh": "一款為 Windows、Linux 和 macOS 打造的實驗性 Switch 2 模擬器。"
+    "source": "A free and open-source Nintendo Switch 2 emulator derived from Eden, yuzu and Sudachi. Available for Windows, Linux, macOS and Android.",
+    "zh": "免費開源的 Nintendo Switch 2 模擬器，衍生自 Eden、yuzu 與 Sudachi。支援 Windows、Linux、macOS 與 Android。"
   },
   "Eynnzerr/TelemetryCleaner": {
     "source": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
@@ -163,10 +163,6 @@
     "source": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
     "zh": "misterdownloadmanager：終極開源、從零以純 Rust 撰寫的乾淨室（clean-room）下載管理器，支援 Windows、Mac 與 Linux。"
   },
-  "anhao/ai-pose-gallery-zh": {
-    "source": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-    "zh": "開源 AI 角色參考工作台與 ComfyUI 外掛 — 四合一圖庫，收錄 1,000 份原創角色設定表（三視圖 + 服裝拆解）、姿勢（深度）、服裝與肖像，並支援 GPT Image、Gemini、Qwen、Doubao、PixAI 與 ComfyUI Studio（中文 / EN / ไทย）"
-  },
   "anthropics/skills": {
     "source": "Public repository for Agent Skills",
     "zh": "Agent Skills 公開儲存庫"
@@ -174,10 +170,6 @@
   "apex-compute/ANR": {
     "source": "Apex Neural Rendering (ANR) by Apex Compute",
     "zh": "Apex Neural Rendering (ANR)，由 Apex Compute 開發"
-  },
-  "aschmelyun/print-my-profile-pic": {
-    "source": "Say cheese! Star this repo and your profile picture gets printed out on a receipt printer.",
-    "zh": "笑一個！為這個儲存庫點星，你的大頭貼就會從收據印表機列印出來。"
   },
   "backnotprop/plannotator": {
     "source": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
@@ -251,10 +243,6 @@
     "source": "Entire MacOS running in your terminal.",
     "zh": "在你的終端機中執行完整的 macOS。"
   },
-  "haydenschmitty/floorplan": {
-    "source": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-    "zh": "看清你的應用程式實際如何組合在一起。這是由 Claude 或 Codex 繪製、以白話文呈現的互動式程式碼庫地圖。"
-  },
   "heydamir/unslop": {
     "source": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
     "zh": "一個 Claude 技能，可將看起來像 AI 生成的 vibe coding 介面，轉換為經過設計的介面。"
@@ -288,8 +276,8 @@
     "zh": "🧠 兩小時從零訓練出你自己的 64M LLM。"
   },
   "kajisho5/ffmpeg-skill": {
-    "source": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "zh": "供程式碼 Agent 使用的本機影片編輯器：41 種 FFmpeg 工具，附機器可讀契約與 MCP 伺服器，適用於 Claude Code、Cursor 與 Codex。剪輯、字幕、重新取景、響度、各平台匯出。無雲端、無需 API 金鑰。"
+    "source": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+    "zh": "AI Agent 的影片剪輯工具：說明要修改什麼，一次呼叫即可在你的電腦上以 FFmpeg 完成，並檢查檔案。支援字幕、直式影片、移除停頓與響度調整。適用於 Claude Code、Cursor 與 Codex。無雲端、無 API 金鑰。"
   },
   "kevinraymond/florilegium": {
     "source": "Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
@@ -322,10 +310,6 @@
   "mjmirza/app-store-compliance": {
     "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
     "zh": "避免常見的 App Store 與 Google Play 審核被拒。提供開放式操作手冊與提交前檢查工具，內含 128 種已記錄的拒絕模式與修正方法、隱私權清單與資料安全檢查、122 個追蹤中的期限（EU AI Act、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
-  },
-  "modelflare-ai/AnyModelBot": {
-    "source": "🤖 Desktop AI agent • Alternative to Grok Bot, OpenAI dots & Claude Duet. 本地 AI 助手（桌面、微信、飞书机器人）。Modelflare 大模型 API 中转站 · 多模型聚合，可查中转站用量。直连不经中转站。",
-    "zh": "🤖 桌面 AI 代理 • Grok Bot、OpenAI dots 與 Claude Duet 的替代方案。本地 AI 助手（桌面、微信、飛書機器人）。Modelflare 大模型 API 中繼站 · 多模型聚合，可查詢中繼站用量。直連不經中繼站。"
   },
   "mromidev/claude-animated-shorts": {
     "source": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
@@ -468,8 +452,8 @@
     "zh": "島仔 Daozai 是一款用 Rust 建構的 Windows 桌面資訊島。抬眼就能看天氣、系統效能、藍牙電量、音樂歌詞、郵件驗證碼、行程、待辦事項和 AI 額度。內建外掛市集，可依需求擴充功能。"
   },
   "adriadam10/mkw-recomp": {
-    "source": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
-    "zh": "將《Mario Kart World》（Nintendo Switch 2）靜態重新編譯為原生 PC 程式"
+    "source": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program · Discord: https://discord.gg/8uYBkjQkEg",
+    "zh": "將 Mario Kart World（Nintendo Switch 2）靜態重新編譯為原生 PC 程式 · Discord：https://discord.gg/8uYBkjQkEg"
   },
   "atuizz/posewear": {
     "source": "12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual reference library & infinite-canvas AI studio in the browser",
@@ -490,10 +474,6 @@
   "AFK-surf/xnulinux": {
     "source": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
     "zh": "將 XNU 以可載入核心模組的形式運行於 Linux 內（為 arm64 Linux 提供 macOS 相容層）"
-  },
-  "AhmadHassan-BTed/RainGen-RainGenerator": {
-    "source": "This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an integrated thunderstorm simulator.",
-    "zh": "此儲存庫將用於開發雨聲產生器，實際上它以白噪音模擬風聲，並內建雷暴模擬器。"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
     "source": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
@@ -716,8 +696,8 @@
     "zh": "免費開源的 Windows 剪貼簿管理工具，具備可搜尋的歷史紀錄、圖片預覽、標籤、編輯與備份功能。"
   },
   "clipy-recorder/clipy": {
-    "source": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-    "zh": "開源、AI 原生的螢幕錄影工具。錄下螢幕並說話，Claude Code、Codex 與 Cursor 等 AI Agent 即可取得逐字稿、關鍵時刻與截圖。"
+    "source": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+    "zh": "開源的 AI 螢幕錄製工具，適用於 Mac、Windows 與 Linux，是 Loom 的替代方案。錄製螢幕並說話，Claude Code、Codex、Cursor 等 AI Agent 即可取得逐字稿、關鍵時刻與截圖。"
   },
   "flint63-code/gitdesk-windows": {
     "source": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
@@ -856,8 +836,8 @@
     "zh": "Agent 技能，用於完全以程式碼製作、附旁白的電影式影片。"
   },
   "ferloom/Wireless-Device-Battery-Monitor": {
-    "source": "BatteryHub - Rewritten in Rust",
-    "zh": "BatteryHub - 以 Rust 重寫"
+    "source": "BatteryHub: battery levels of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Small, free, written in Rust.",
+    "zh": "BatteryHub：在 Windows 10/11 工作列上顯示無線滑鼠、耳機、鍵盤與控制器的電量。體積小、免費，以 Rust 撰寫。"
   },
   "jiwoochris/artex-global": {
     "source": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
@@ -1608,8 +1588,8 @@
     "zh": "適用於 Gemini API、SDK 及模型／代理互動的技能"
   },
   "lymvista/DeskDive": {
-    "source": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
-    "zh": "OpenAI Skydive 的原生 Rust 替代方案（約 14–17 MB），支援 Linux、macOS 與 Windows。擷取延遲低於 6 毫秒、可即時接管、零遙測，支援 DeepSeek、Ollama 及任何模型，並支援 MCP。"
+    "source": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+    "zh": "以 Rust 原生實作的 OpenAI Skydive 替代方案（≤ 21 MiB），支援 Linux、macOS 與 Windows。擷取延遲 <6 ms，可即時接手，零遙測，支援任何模型與 MCP。"
   },
   "Leonxlnx/cinetic": {
     "source": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -1684,8 +1664,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "3,946+ 個可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由代理自行選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
+    "source": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "可重複使用的 3,967 個以上 AI Agent 技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由 Agent 自行選擇，以及計畫預覽。提供 CLI、MCP 與外掛。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1700,8 +1680,8 @@
     "zh": "以 Rust 撰寫的高效能程式開發代理框架（agent harness），專為大量多代理開發工作流程設計"
   },
   "Bndrwe/bob": {
-    "source": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-    "zh": "專為 AI 代理設計的 3D 建模、打光與渲染引擎。單一 1.16 MB 檔案，無相依套件。"
+    "source": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+    "zh": "為 AI Agent 打造的 3D 建模、打光與渲染引擎。單一 1.25 MB 檔案，無相依套件。"
   },
   "ChipBeeRegister/Lossless-Scaling-2026": {
     "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
@@ -1988,8 +1968,8 @@
     "zh": "以 Rust 撰寫的安全 Python 沙箱，用於執行 AI 產生的程式碼。"
   },
   "wondelai/skills": {
-    "source": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
-    "zh": "Wondel.ai 代理技能：來自暢銷書籍的商業、行銷、UX 與程式開發框架。提供 50 項技能與 12 條引導式流程，適用於 Claude Code、Codex、Cursor 及其他 agentskills.io 代理。"
+    "source": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "zh": "以知名書籍的方法解決商業、設計與程式問題。共 67 個 Agent 技能，其中 14 個為引導式專案，適用於 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI Agent。"
   },
   "x119/OpenIHU": {
     "source": "Take control of your Volvo. ",
@@ -1998,5 +1978,45 @@
   "yushu-ing/MacOverseas": {
     "source": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
     "zh": "【Mac解鎖助手 / MacOverseas】開源原生 macOS 跨區解鎖與 Siri 大型語言模型伴侶：免關 SIP 即可讓 Siri 串接 Claude、DeepSeek、GPT、Gemini，並解鎖 Apple News、國際地圖、私密代理及國行 Apple 智慧。可在中國／全球版 Mac 上解鎖 Apple Intelligence、Siri LLM、Apple News、全球 Apple 地圖與 iCloud 私密轉送（Liquid Glass · 中文／日本語／EN）"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "source": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "zh": "將請求轉換為 2D 遊戲美術的 Agent 技能：角色、動作、地圖，以及現在可在瀏覽器中遊玩的完整遊戲。"
+  },
+  "Gamer92000/echo-dot-assist": {
+    "source": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "zh": "將 Amazon Echo（Echo Dot 3、Echo Dot 2、Echo 2）變成本機的 Home Assistant 語音衛星。保留 Amazon 的麥克風處理與喚醒詞引擎，以一個小型 C 常駐程式取代 Alexa，支援 ESPHome 與 Wyoming 協定。透過 Music Assistant 實現多房間音樂，支援藍牙喇叭與代理，無需雲端。"
+  },
+  "RitOnchain/opentick": {
+    "source": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "zh": "以單一原生執行檔實作的開源 TradingView 替代方案，以 Anthropic's Rattle 撰寫。UI 130 KB，記憶體約 8 MB，0 相依套件。免註冊、免 API 金鑰。"
+  },
+  "armanlife/arman-vpn-client": {
+    "source": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+    "zh": "非官方的 Firefox VPN 用戶端，適用於 Android、Windows、macOS 與 Linux。可搭配你的 Mozilla 帳號使用。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "source": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "zh": "dsh-go — 將 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：手機本機執行，也能遙控你的電腦。"
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "source": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "zh": "DSH 官方首推的 TUI 外掛，高效能、低資源佔用，可愛像素鯨魚，滑鼠互動流暢，透過 npm 一鍵安裝。"
+  },
+  "fursonek/smooth": {
+    "source": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "zh": "以 Rust 撰寫、適用於 Windows 11 的工具列、首頁面板、開始功能表與視窗切換器。"
+  },
+  "mirabase/mirabase": {
+    "source": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+    "zh": "開源的 AI Agent 記憶與脈絡系統：檔案輸入，脈絡輸出。包含版本化檔案、可搜尋的知識庫與長期記憶，並依每項任務編譯為一個附引用、受 token 預算限制的脈絡包。同一個 Space 可由 Claude Code、Codex、Cursor 及任何 MCP 用戶端共用。"
+  },
+  "rustyardorg/rustyard": {
+    "source": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+    "zh": "免費開源的 Rust 應用程式商店與套件管理工具。內含供 AI Agent 使用的 MCP 伺服器、REST API 與開放的登錄庫。"
+  },
+  "yetone/alma": {
+    "source": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "zh": "適用於 macOS、Windows、Linux、iPhone 與 Android 的 herdr AI Agent 框架與圖形化用戶端。"
   }
 }
