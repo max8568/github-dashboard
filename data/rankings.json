@@ -79,6 +79,48 @@
         ]
       },
       {
+        "fullName": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — 將 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：手機本機執行，也能遙控你的電腦。",
+        "language": "Dart",
+        "stars": 77563,
+        "gain": 46395,
+        "days": 30,
+        "series": [
+          31168,
+          31834,
+          32401,
+          33032,
+          33630,
+          34444,
+          35268,
+          35940,
+          36540,
+          37097,
+          37797,
+          38450,
+          39129,
+          39794,
+          41333,
+          43991,
+          46650,
+          49163,
+          51515,
+          54237,
+          56855,
+          59472,
+          61672,
+          63701,
+          65700,
+          67435,
+          69087,
+          70702,
+          73413,
+          75945,
+          77563
+        ]
+      },
+      {
         "fullName": "walidboulanouar/freefall",
         "url": "https://github.com/walidboulanouar/freefall",
         "description": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。",
@@ -832,48 +874,6 @@
           168495,
           169969,
           171719
-        ]
-      },
-      {
-        "fullName": "debpalash/VoiceStudio",
-        "url": "https://github.com/debpalash/VoiceStudio",
-        "description": "VoiceStudio 是開源、完全本地運行的 ElevenLabs 替代方案，支援語音複製、語音設計、影片配音、聽寫、轉錄，以及以 646 種語言製作有聲書。",
-        "language": "Python",
-        "stars": 135627,
-        "gain": 17507,
-        "days": 30,
-        "series": [
-          118120,
-          118601,
-          119074,
-          119573,
-          120170,
-          120722,
-          121213,
-          121636,
-          122107,
-          122821,
-          123411,
-          124229,
-          124229,
-          124620,
-          125146,
-          125622,
-          126017,
-          126426,
-          127170,
-          128017,
-          128543,
-          129123,
-          129531,
-          129946,
-          130611,
-          131395,
-          133225,
-          134160,
-          134718,
-          135215,
-          135627
         ]
       }
     ],
@@ -1791,6 +1791,25 @@
         ]
       },
       {
+        "fullName": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — 將 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：手機本機執行，也能遙控你的電腦。",
+        "language": "Dart",
+        "stars": 77563,
+        "gain": 13862,
+        "days": 7,
+        "series": [
+          63701,
+          65700,
+          67435,
+          69087,
+          70702,
+          73413,
+          75945,
+          77563
+        ]
+      },
+      {
         "fullName": "walidboulanouar/freefall",
         "url": "https://github.com/walidboulanouar/freefall",
         "description": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。",
@@ -2092,25 +2111,6 @@
           134718,
           135215,
           135627
-        ]
-      },
-      {
-        "fullName": "azakhary/humanoit",
-        "url": "https://github.com/azakhary/humanoit",
-        "description": "開源的 3D 角色編輯器，可用於身體與臉部雕塑、以髮絲為基礎的毛髮梳理、服裝設計與動畫。",
-        "language": "JavaScript",
-        "stars": 7810,
-        "gain": 5668,
-        "days": 7,
-        "series": [
-          2142,
-          4060,
-          5379,
-          6278,
-          6812,
-          7219,
-          7579,
-          7810
         ]
       }
     ],
