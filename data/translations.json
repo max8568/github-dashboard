@@ -47,10 +47,6 @@
     "source": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
     "zh": "DeepTutor：終身個人化輔導。開源首頁：https://deeptutor.info"
   },
-  "HRuiCcc/RuiC-PoseAtlas": {
-    "source": "RuiC-PoseAtlas｜姿态 + 衣装双图鉴：288 组人体姿态 × 5 视角 × 1,439 张人台线稿，加 1,407 套无人物衣装 × 8 分类 × 86 个三语标签。中/英/日切换、搜索筛选、键盘浏览、原图下载，纯静态零依赖。",
-    "zh": "RuiC-PoseAtlas｜姿態 + 服裝雙圖鑑：288 組人體姿態 × 5 視角 × 1,439 張人台線稿，加上 1,407 套無人物服裝 × 8 分類 × 86 個三語標籤。中／英／日切換、搜尋篩選、鍵盤瀏覽、原圖下載，純靜態、零依賴。"
-  },
   "HolyArrs/HolyArrs": {
     "source": "One self-hosted app replaces your entire media stack: shows, movies, music, subtitles, requests and downloads in one container.",
     "zh": "一個自架應用程式即可取代整套媒體堆疊：影集、電影、音樂、字幕、請求與下載，全部整合在一個容器中。"
@@ -144,8 +140,8 @@
     "zh": "你唯一需要的下載器。下載器的集大成者。"
   },
   "ZiChuanLan/freebie-radar": {
-    "source": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-    "zh": "白嫖與資訊資源聚合雷達：100+ 個來源定時採集，AI 二審過濾假福利，依取得方式分級隔離抽獎、試用、推廣，並透過 Telegram 即時推送。"
+    "source": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
+    "zh": "白嫖與資訊資源聚合雷達：100+ 個來源定時採集 + AI 二審過濾假福利 + 取得方式分級隔離抽獎／試用／推廣 + Telegram 即時推播 + 適配 Muse 和 hermes 等個人助理"
   },
   "ag-ui-protocol/ag-ui": {
     "source": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -255,10 +251,6 @@
     "source": "An MobileGestalt editor for iOS 27.0 – 27.4 Beta, featuring region-code tweaks, device presets, backups.",
     "zh": "適用於 iOS 27.0 – 27.4 Beta 的 MobileGestalt 編輯器，提供地區代碼調整、裝置預設值與備份功能。"
   },
-  "jacke-pp/open-yoki": {
-    "source": "An AI live-stream host that runs on one server: voice, face, chat, memory, posts. The base yoki runs on. By Jacke_pp · contact: DM @Jacke_pp on X",
-    "zh": "AI 直播主持人，執行於單一伺服器上：語音、臉部、聊天、記憶、貼文。是 yoki 所依賴的基礎。由 Jacke_pp 製作 · 聯絡方式：在 X 上私訊 @Jacke_pp"
-  },
   "jamesondh/chimera-vocal-synth": {
     "source": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
     "zh": "終極人聲合成器，能唱歌、說話、打節奏等等"
@@ -287,13 +279,9 @@
     "source": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
     "zh": "在 Windows 10/11 工作列上顯示無線滑鼠、耳機、鍵盤與控制器的電量。輕量級系統匣應用程式，無需廠商軟體。支援 Logitech、Razer、SteelSeries、Corsair、HyperX、Glorious、PS4/PS5 DualSense、Xbox 及藍牙裝置。"
   },
-  "lexifina/global-law": {
-    "source": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
-    "zh": "git 中的世界法律：任何條文、任何國家、任何日期，以及寫下每個字的法律。"
-  },
   "libracoder/kiri": {
-    "source": "Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers",
-    "zh": "可在 macOS、Windows 與 Linux 上運行的小型快速容器，並提供免費公開連結以分享您的容器"
+    "source": "Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.",
+    "zh": "極速、相容 Docker 的容器執行環境，支援 macOS、Windows 與 Linux，並提供 Linux 虛擬機、Kubernetes，以及內建 HTTPS 分享功能。"
   },
   "mdiri-ai/SoduWork": {
     "source": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
@@ -612,8 +600,8 @@
     "zh": "超級遊戲代理——用 AI 打造你的第一款 $100K 遊戲。為 20 多種編碼代理（Claude Code、Codex、DeepSeek）提供 Unity 與 Unreal 支援，並附 100 多款爆紅遊戲可供重混創作。可將 3D 與迷你遊戲發佈至 TapTap、微信、抖音、Telegram 與 itch.io，並可將可玩廣告投放至 9 個廣告網路（AppLovin、Meta、TikTok 等）。"
   },
   "qianyiai/KuroCat": {
-    "source": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
-    "zh": "KuroCat — 免費開源的 3D/2D 桌面打字貓寵物與 AI 夥伴（Bongo Cat 替代方案，Rust/Tauri，支援 Win/Mac/Linux/Android）"
+    "source": "KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+    "zh": "KuroCat（kurocat.org）— 免費開源的 3D／2D 桌面打字貓與 AI 程式設計夥伴（Bongo Cat 替代方案，Rust/Tauri，支援 Win/Mac/Linux/Android）"
   },
   "trustno1-coder/VIctory-NVIDIA": {
     "source": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
@@ -1520,8 +1508,8 @@
     "zh": "供設計師與開發者使用的 Agent 技能，適用於 Codex、Claude、Cursor 等 AI 程式碼代理。我在 DesignCode 開設課程，教授如何運用 AI 工具開發應用程式與遊戲。"
   },
   "NVlabs/nanolize": {
-    "source": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
-    "zh": "從 nano 開始，保持 nano。https://discord.com/invite/dfVuTAB4GD"
+    "source": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "zh": "從 nano 出發，保持 nano。Nano code2video。https://discord.com/invite/dfVuTAB4GD"
   },
   "RX-003/g1-multiline-research": {
     "source": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
@@ -1664,8 +1652,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "可重複使用的 3,967 個以上 AI Agent 技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由 Agent 自行選擇，以及計畫預覽。提供 CLI、MCP 與外掛。"
+    "source": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "超過 3,978 項可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本地目錄探索、代理自主選擇與計畫預覽功能。提供 CLI、MCP 與外掛。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1680,8 +1668,8 @@
     "zh": "以 Rust 撰寫的高效能程式開發代理框架（agent harness），專為大量多代理開發工作流程設計"
   },
   "Bndrwe/bob": {
-    "source": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-    "zh": "為 AI Agent 打造的 3D 建模、打光與渲染引擎。單一 1.25 MB 檔案，無相依套件。"
+    "source": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "zh": "專為 AI 代理設計的 3D 建模、打光與渲染引擎。單一小檔案，無任何相依套件。"
   },
   "ChipBeeRegister/Lossless-Scaling-2026": {
     "source": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
@@ -2018,5 +2006,49 @@
   "yetone/alma": {
     "source": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "zh": "適用於 macOS、Windows、Linux、iPhone 與 Android 的 herdr AI Agent 框架與圖形化用戶端。"
+  },
+  "RxinnotRstar/Rxinns-video-museum": {
+    "source": "收录某些奇怪的视频。",
+    "zh": "收錄某些奇怪的影片。"
+  },
+  "agegr/pi-web": {
+    "source": "Web UI for the pi coding agent",
+    "zh": "pi coding agent 的網頁介面"
+  },
+  "anomalyco/baku": {
+    "source": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+    "zh": "以 Agent 為優先的無頭 Blender：warm daemon、CLI + MCP，並以 JavaScript 提供 bpy API（Psychoscript，無需 Python）"
+  },
+  "anomalyco/bloodshot": {
+    "source": "A code-first film studio written in Blood",
+    "zh": "以 Blood 撰寫、以程式碼為先的電影工作室"
+  },
+  "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+    "source": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "zh": "依品質、一致性與每次產出成本比較 AI 圖像與影片生成器。前往 https://aicompanionexplorer.com 探索工具並閱讀完整評測。"
+  },
+  "context-dot-dev/blood-browser": {
+    "source": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "zh": "以 Blood 從零撰寫的無頭瀏覽器：單一檔案即可支援 HTML、Markdown、截圖、Playwright、Puppeteer、Selenium 與 MCP"
+  },
+  "future-agi/future-agi": {
+    "source": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "zh": "開源的端到端平台，用於評估、觀測與改進 LLM 及 AI 代理應用程式。追蹤 · 評估 · 模擬 · 資料集 · 閘道 · 護欄。可自行架設。Apache 2.0 授權。"
+  },
+  "google/or-tools": {
+    "source": "Google's Operations Research tools:",
+    "zh": "Google 的運籌學工具："
+  },
+  "opendatalab/MinerU": {
+    "source": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "zh": "將 PDF 與 Office 文件等複雜文件轉換為適用於 LLM 的 markdown／JSON，供你的 Agentic 工作流程使用。"
+  },
+  "sergebulaev/linkedin-skills": {
+    "source": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "zh": "適用於 LinkedIn 的 Claude 技能。共 12 項 Claude Code 與 Codex 技能，可從終端機撰寫貼近真人語氣的 LinkedIn 貼文、打造引人注目的留言、分析你的動態，並建立發佈節奏。內容工程由 Creative Content Crafts 提供。MIT 授權。"
+  },
+  "zhenbai123/GPT-code-video-skills": {
+    "source": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演",
+    "zh": "GPT 程式碼生成影片技能包（GPT、Claude、Gemini、Muse、豆包工作、千問、MiniMax、Kimi 皆適用｜支援 6 種語言切換）— 內建零相依影片逆向拆解、反推提示詞、四層 VIDEO.md、HTML/PDF 報告、高保真嚴格復刻、662 個影片技能與純程式碼動畫導演"
   }
 }
