@@ -2632,61 +2632,61 @@
   "google/or-tools": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anthropics/claude-code-action": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "future-agi/future-agi": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "sergebulaev/linkedin-skills": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "RxinnotRstar/Rxinns-video-museum": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "opendatalab/MinerU": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "agegr/pi-web": {
     "lastSeen": "2026-12-27",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/bloodshot": {
     "lastSeen": "2026-12-27",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "arezoumarita2-spec/ai-image-video-generators-no-filter": {
     "lastSeen": "2026-12-27",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "context-dot-dev/blood-browser": {
     "lastSeen": "2026-12-27",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/baku": {
     "lastSeen": "2026-12-27",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "zhenbai123/GPT-code-video-skills": {
     "lastSeen": "2026-12-27",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }

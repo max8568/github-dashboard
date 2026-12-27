@@ -2095,22 +2095,22 @@
         ]
       },
       {
-        "fullName": "yetone/alma",
-        "url": "https://github.com/yetone/alma",
-        "description": "適用於 macOS、Windows、Linux、iPhone 與 Android 的 herdr AI Agent 框架與圖形化用戶端。",
-        "language": "Go",
-        "stars": 6129,
-        "gain": 6129,
+        "fullName": "RxinnotRstar/Rxinns-video-museum",
+        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+        "description": "收錄某些奇怪的影片。",
+        "language": "JavaScript",
+        "stars": 6300,
+        "gain": 6251,
         "days": 7,
         "series": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          2893,
-          4798,
-          6129
+          49,
+          50,
+          162,
+          1337,
+          2882,
+          4709,
+          5808,
+          6300
         ]
       }
     ],
