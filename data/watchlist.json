@@ -2627,51 +2627,51 @@
   "thisnick/agent-wechat": {
     "lastSeen": "2026-12-29",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "LiteLoaderCC/LiteloaderCC": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "canaone-ca/canada-one": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "recompdev/tequila": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "rysana-os/ftlc": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "KrisWuli006/k-graph-saas": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "vunokfertoas/codex-jailbreak": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "CMToolbox/WARP.yaml": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "pingdotgg/t3os": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "igorsyrbu/openboard": {
     "lastSeen": "2026-12-29",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
