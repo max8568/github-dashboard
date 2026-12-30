@@ -71,10 +71,6 @@
     "source": "iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)",
     "zh": "iOS / iPadOS 國行 Apple 智慧、eSIM 與 MobileGestalt 系統設定工具箱（中英雙語 · 防白蘋果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)"
   },
-  "Lee-xeo/Claude-Cage": {
-    "source": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
-    "zh": "Cage：為 Claude 特製的輕量化虛擬機，徹底杜絕網路洩漏。支援多平台，提供多帳號管理、遠端部署、行動端操控。"
-  },
   "Leviidev/Henge": {
     "source": "Emulate macOS on iOS and iPadOS",
     "zh": "在 iOS 與 iPadOS 上模擬 macOS"
@@ -99,10 +95,6 @@
     "source": "The open-source agent for CI/CD reliability.",
     "zh": "開源的 CI/CD 可靠性代理。"
   },
-  "Verlintas/NOIR": {
-    "source": "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.",
-    "zh": "手機隱私稽核：用 adb 掃描安卓應用程式的權限、回報端點與資料流向，並提出可還原的處置方式。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes."
-  },
   "WoYun520/gif-factory": {
     "source": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
     "zh": "GIF 工廠：依風格製作像素風、人物與寵物、黏土吉祥物、光柵卡與動態海報的 GIF Skill。"
@@ -110,10 +102,6 @@
   "XiaoYouChR/Ghost-Downloader-3": {
     "source": "The only downloader you need. 下载器的集大成者。",
     "zh": "你唯一需要的下載器。下載器的集大成者。"
-  },
-  "ZiChuanLan/freebie-radar": {
-    "source": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
-    "zh": "白嫖與資訊資源聚合雷達：100+ 個來源定時採集 + AI 二審過濾假福利 + 取得方式分級隔離抽獎／試用／推廣 + Telegram 即時推播 + 適配 Muse 和 hermes 等個人助理"
   },
   "ag-ui-protocol/ag-ui": {
     "source": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
@@ -162,10 +150,6 @@
   "deepseek-ai/chat-demo": {
     "source": "Chat Demo",
     "zh": "聊天示範"
-  },
-  "deepseek-ai/dsh-superagent-prototype": {
-    "source": "Towards a More Autonomous Agent System",
-    "zh": "邁向更自主的 Agent 系統"
   },
   "dream-num/univer": {
     "source": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
@@ -232,8 +216,8 @@
     "zh": "在 Windows 10/11 工作列上顯示無線滑鼠、耳機、鍵盤與控制器的電量。輕量級系統匣應用程式，無需廠商軟體。支援 Logitech、Razer、SteelSeries、Corsair、HyperX、Glorious、PS4/PS5 DualSense、Xbox 及藍牙裝置。"
   },
   "libracoder/kiri": {
-    "source": "A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
-    "zh": "即插即用的 Rust 容器 rutume，完整相容 Docker Engine、支援 Kubernetes CRI v1，並可在 macOS、Windows 與 Linux 上使用 --GPU 直通。"
+    "source": "A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.",
+    "zh": "可直接替換的 Rust 容器執行環境，也是免費的 Docker Desktop 替代方案，完整相容 Docker Engine、支援 Kubernetes CRI v1，並可在 macOS、Windows 與 Linux 上使用 --GPU 直通。"
   },
   "meta/astryx": {
     "source": "An open source design system that's fully customizable and agent ready",
@@ -299,14 +283,6 @@
     "source": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
     "zh": "Linger 是一款開源個人代理，完全在你的電腦上執行。我們希望透過高效的模型與 harness 協同設計，把強大的本地 AI 帶到日常電腦上，打破大型科技公司對 AI 的掌控，讓每個人都能執行屬於自己的 AI。"
   },
-  "sqlpxc/airhand": {
-    "source": "High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser",
-    "zh": "高效能、低延遲的遠端桌面 QUIC 傳輸協定 · 硬體編碼與解碼 · Windows 最高 120 fps · macOS · Linux · Android · iOS · 瀏覽器"
-  },
-  "storytold/craft-anything": {
-    "source": "Craft Anything: understand how any software works, and craft your own.",
-    "zh": "Craft Anything：理解任何軟體的運作方式，並打造屬於你自己的作品。"
-  },
   "thedotmack/claude-mem": {
     "source": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
     "zh": "為每個 Agent 提供跨工作階段的持久上下文。擷取 Agent 在工作階段中的所有操作，以 AI 壓縮後，將相關上下文注入後續工作階段。支援 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等更多工具。"
@@ -334,10 +310,6 @@
   "zhouxiaoka/autoclip": {
     "source": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "zh": "AutoClip｜開源的 OpusClip 替代方案——本地優先的 AI 剪輯與 MCP 伺服器，零訂閱費用。一個連結，一鍵出片。開源 AI 影片剪輯桌面工具，將 Podcast、訪談、課程等長影片自動剪成短影片，產生字幕、封面與發布文案，適配抖音、小紅書、TikTok、Reels 與 YouTube Shorts。"
-  },
-  "zortos293/Lichii": {
-    "source": "VERY experimental Nintendo Switch 1/2 emulator",
-    "zh": "非常實驗性的 Nintendo Switch 1/2 模擬器"
   },
   "CzzzzzzJ/mdldm-maitian": {
     "source": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
@@ -1360,8 +1332,8 @@
     "zh": "趁你睡覺時花用剩餘的 AI token，將筆記中的點子轉化為專案。"
   },
   "horizon-rust/horizon": {
-    "source": "Minecraft 26.4 rewritten in Rust.",
-    "zh": "以 Rust 重寫的 Minecraft 26.4。"
+    "source": "Minecraft 26.4.1 rewritten in Rust.",
+    "zh": "以 Rust 重寫的 Minecraft 26.4.1。"
   },
   "infinitary-labs/infinitary-apps": {
     "source": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
@@ -1564,8 +1536,8 @@
     "zh": "今天就打造你自己的「AirTag」🏷！這是透過 Apple 龐大的「尋找」網路追蹤個人藍牙裝置的框架。"
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "超過 4,028 項可重複使用的 AI 代理技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、由代理自行選擇與計畫預覽功能。提供 CLI、MCP 與外掛。"
+    "source": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "超過 4,039+ 個可重複使用的 AI 代理程式技能，適用於 Claude Code、Codex、Cursor 與 Gemini CLI。AAS Core 新增本機目錄探索、代理程式自主選擇與計畫預覽功能。提供 CLI、MCP 與外掛程式。"
   },
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
     "source": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
@@ -1680,8 +1652,8 @@
     "zh": "KuKu Remote — 開放程式碼。你的節點。順暢掌控。"
   },
   "scenario-labs/skills": {
-    "source": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-    "zh": "透過任何 AI 代理取得可供正式使用的圖片、影片、音訊與 3D 素材：技能可挑選合適的模型、在花費前先報價，並透過 Scenario MCP 保持角色與品牌一致，另有專家團隊驅動 Blender、Maya、ZBrush、Unreal 與 Unity。"
+    "source": "Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.",
+    "zh": "透過 Scenario MCP，教導 AI 代理程式製作可投入正式作業的圖片、影片、音訊與 3D 內容的技能：選擇合適的模型、花費前先估價、維持角色與品牌一致性。另附可操控 Blender、Maya、ZBrush、3ds Max、Photoshop、After Effects、Unreal、Unity、Godot 與 Roblox Studio 的專家工具。"
   },
   "IA-pour-adultes/ai-best-video-tool": {
     "source": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
@@ -1692,8 +1664,8 @@
     "zh": "UI 動效代理、內含 66 種精心設計的轉場效果，以及可融入你工作流程的技能。"
   },
   "Minglink/Antigravity-jailbreak": {
-    "source": "无限N代反重力破甲 v3.6.0 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久开源，非商业）：分域选帧 + 风控熔断 + 原生主 Agent + 汉化保留。下载见 Releases",
-    "zh": "無限N代反重力破甲 v3.6.0 · Antigravity 2.42.0+（Win/macOS/Linux/CLI · 永久開源，非商業）：分域選幀 + 風控熔斷 + 原生主 Agent + 漢化保留。下載見 Releases"
+    "source": "无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases",
+    "zh": "無限 N 代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改磁碟記憶體重錨 + CLOUD_CODE_URL + 在途 L5 + 原生側邊欄外掛 · 永久開源，非商業用途）。下載請見 Releases"
   },
   "NVIDIA/NOCA": {
     "source": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -1992,8 +1964,8 @@
     "zh": "透過大規模弱監督實現穩健的語音辨識"
   },
   "superdesk-one/superdesk": {
-    "source": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
-    "zh": "AI 分析工作台 + 混合終端機，適用於代幣化股票、RWA、IPO 與加密貨幣。提供給 AI 代理的 MCP 伺服器，以及 Telegram 警示"
+    "source": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+    "zh": "代幣化股票與實際股價並列呈現，另有 22 個加密貨幣與股票市場雷達。在瀏覽器中執行，並提供供 AI 代理程式使用的 MCP 伺服器。"
   },
   "yushui2022/Moltskin-Browser": {
     "source": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
@@ -2038,5 +2010,41 @@
   "vunokfertoas/codex-jailbreak": {
     "source": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
     "zh": "Codex 破甲（codex jailbreak）：codex 破甲提示詞 / 破甲指令 / 破甲 skill，相容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
+  },
+  "11charts/11charts-app": {
+    "source": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+    "zh": "適用於加密貨幣的免費委託流（Order Flow）終端機。提供 Footprint、Delta 聚類、CVD、TPO、DOM、逐筆回放。支援 Windows 與 macOS。"
+  },
+  "ZiChuanLan/Resource-radar": {
+    "source": "资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
+    "zh": "資訊資源聚合雷達：100+ 個來源定時擷取 + AI 二審過濾假福利 + 依取得方式分級隔離抽獎／試用／推廣 + Telegram 即時推播 + 適配 Muse 和 hermes 等個人助理"
+  },
+  "andrew-babo/gflow4ai": {
+    "source": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "zh": "GFlow for AI Agents — 一款免費開源的 Windows 工作室，讓 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理程式，透過你自己的 Google Flow 帳號建立圖片與影片。"
+  },
+  "everettjf/PocketNT": {
+    "source": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "zh": "在 Android 上無需虛擬機器即可執行 Windows 程式：ARM64 原生執行，x64 與 32 位元 x86 則透過 Windows 內建的轉譯器執行。一個使用者模式的 NT 核心。"
+  },
+  "fournarin/claymation": {
+    "source": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+    "zh": "畫出來的東西會以黏土活起來。適用於 three.js 的定格動畫黏土工具包，並附帶可供程式設計代理使用的技能。"
+  },
+  "infiniflow/ragflow": {
+    "source": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "zh": "RAGFlow 是一個原生面向代理的資料庫：從檢索增強生成（RAG）引擎發展為上下文基礎設施。"
+  },
+  "shinyobjectz/raea": {
+    "source": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "zh": "Render Anything Engine：告訴你的 AI 要做什麼。以 React 與 TypeScript 製作影片、動態圖形、3D 與遊戲，並在你自己的 GPU 上算繪。採 Rust + Bevy 打造，支援 macOS、Linux 與 Windows。"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+    "source": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+    "zh": "新版本發布：Freebotter —— 讓你的免費聊天機器人擁有他人付費才能使用的功能：終端機、螢幕分享、無限上傳、記憶等等。基於 PCP：只需一個連結，就能將你的 LLM 連接到任何你掌控的對象。這正是 PCP（Pirate Context Protocol）的核心理念。由 Thom Heinrich 建立。"
+  },
+  "zhinea/tinydroid": {
+    "source": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "zh": "一個完整的 Android 模擬器，只需 50 MB 記憶體。無需虛擬機器，以單一程序在 Windows、Linux 與瀏覽器中執行 Android 11 應用程式。"
   }
 }

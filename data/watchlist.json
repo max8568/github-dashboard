@@ -45,7 +45,7 @@
     "backfill": "done"
   },
   "pbakaus/impeccable": {
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -95,7 +95,7 @@
     "backfill": "done"
   },
   "mvanhorn/last30days-skill": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -150,7 +150,7 @@
     "backfill": "done"
   },
   "cursor/plugins": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -199,16 +199,6 @@
     "priority": 0,
     "backfill": "done"
   },
-  "storytold/craft-anything": {
-    "lastSeen": "2026-11-29",
-    "priority": 3,
-    "backfill": "done"
-  },
-  "deepseek-ai/dsh-superagent-prototype": {
-    "lastSeen": "2026-11-29",
-    "priority": 3,
-    "backfill": "done"
-  },
   "libracoder/kiri": {
     "lastSeen": "2026-12-01",
     "priority": 3,
@@ -224,18 +214,8 @@
     "priority": 3,
     "backfill": "done"
   },
-  "zortos293/Lichii": {
-    "lastSeen": "2026-11-29",
-    "priority": 3,
-    "backfill": "done"
-  },
   "huami1314/GestaltX": {
     "lastSeen": "2026-12-08",
-    "priority": 3,
-    "backfill": "done"
-  },
-  "Lee-xeo/Claude-Cage": {
-    "lastSeen": "2026-11-29",
     "priority": 3,
     "backfill": "done"
   },
@@ -286,11 +266,6 @@
   },
   "jhaizhou-ops/S2Arm": {
     "lastSeen": "2026-12-07",
-    "priority": 3,
-    "backfill": "done"
-  },
-  "Verlintas/NOIR": {
-    "lastSeen": "2026-11-29",
     "priority": 3,
     "backfill": "done"
   },
@@ -401,16 +376,6 @@
   },
   "HybridRobotics/supermimic": {
     "lastSeen": "2026-12-09",
-    "priority": 3,
-    "backfill": "done"
-  },
-  "sqlpxc/airhand": {
-    "lastSeen": "2026-11-29",
-    "priority": 3,
-    "backfill": "done"
-  },
-  "ZiChuanLan/freebie-radar": {
-    "lastSeen": "2026-12-11",
     "priority": 3,
     "backfill": "done"
   },
@@ -955,7 +920,7 @@
     "backfill": "done"
   },
   "mxhm11cr/WSM": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -990,7 +955,7 @@
     "backfill": "done"
   },
   "p-e-w/heretic": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1020,12 +985,12 @@
     "backfill": "done"
   },
   "VoltAgent/awesome-design-md": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
   "stablyai/orca": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1035,7 +1000,7 @@
     "backfill": "done"
   },
   "mattpocock/skills": {
-    "lastSeen": "2026-12-24",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -1045,7 +1010,7 @@
     "backfill": "done"
   },
   "thesysdev/openui": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1065,7 +1030,7 @@
     "backfill": "done"
   },
   "BitterSecurity/Decepticon": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1105,7 +1070,7 @@
     "backfill": "done"
   },
   "luka0x12/Lyra": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1140,7 +1105,7 @@
     "backfill": "done"
   },
   "unslothai/unsloth": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1170,7 +1135,7 @@
     "backfill": "done"
   },
   "openai/mcpfs": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1205,7 +1170,7 @@
     "backfill": "done"
   },
   "jesdga95/basalt": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1255,7 +1220,7 @@
     "backfill": "done"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1290,22 +1255,22 @@
     "backfill": "done"
   },
   "wrong-nebula/sculta": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "HKUDS/Game-Anything": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "MiniMax-AI/MFlashKV": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "xikhar/pixelcore": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1400,12 +1365,12 @@
     "backfill": "done"
   },
   "google-deepmind/formal-papers": {
-    "lastSeen": "2026-12-28",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "sai2fast/zword": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1420,12 +1385,12 @@
     "backfill": "done"
   },
   "seeARMS/keystone": {
-    "lastSeen": "2026-12-28",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "atomsprout/vphone-windows": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1440,7 +1405,7 @@
     "backfill": "done"
   },
   "mksglu/context-mode": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1450,7 +1415,7 @@
     "backfill": "done"
   },
   "langbot-app/LangBot": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1465,7 +1430,7 @@
     "backfill": "done"
   },
   "RitOnchain/awesome-claude-trading": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1475,22 +1440,22 @@
     "backfill": "done"
   },
   "tiann/iDroid": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Covex-Code/covex-neuron": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "QwinkleTee/fastsh": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "datawhalechina/how-agentic": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1515,7 +1480,7 @@
     "backfill": "done"
   },
   "BaaRai/ARTEX": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1545,7 +1510,7 @@
     "backfill": "done"
   },
   "NousResearch/hermes-agent": {
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -1565,22 +1530,22 @@
     "backfill": "done"
   },
   "51bodila/quant-trading-math": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "51bodila/all-uncensored-ai": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Misakago/langcore-live2d-studio": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "QwenLM/Qwen-SVG": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1630,17 +1595,17 @@
     "backfill": "done"
   },
   "anshpay/simbox": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "RitOnchain/awesome-free-ai-apis": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "mrnote-ai/MRNote": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1650,7 +1615,7 @@
     "backfill": "done"
   },
   "anomalyco/tear": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1660,17 +1625,17 @@
     "backfill": "done"
   },
   "shengshu-ai/Vidu-S3": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "facebookresearch/universal-brain": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Aditya1404Sal/wasmdroid": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1685,12 +1650,12 @@
     "backfill": "done"
   },
   "ACE-Music/ACE-Music-V1-Flash": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "BilibiliSponsorBlock/plugin": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1730,22 +1695,22 @@
     "backfill": "done"
   },
   "LewisOrton/tailremote": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "anomalyco/blood": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "nvdriver/nvdriver-windows": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "EL4CTEO/blender-skills": {
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1760,32 +1725,32 @@
     "backfill": "done"
   },
   "openai/plugins": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
   "walidboulanouar/freefall": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "petergpt/cpp-3d-styles": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "erkamyaman/sleepytoken": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "EL4CTEO/rust-blender-mcp": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "doorlessai/explainer-video": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1810,7 +1775,7 @@
     "backfill": "done"
   },
   "warpdotdev/open-factory-spec": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1835,12 +1800,12 @@
     "backfill": "done"
   },
   "lostfnm/hotd0g": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "saadkamal/opensky": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1860,12 +1825,12 @@
     "backfill": "done"
   },
   "MengTo/Skills": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
   "shanraisshan/claude-code-best-practice": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1895,12 +1860,12 @@
     "backfill": "done"
   },
   "future-agi/omega": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "NVlabs/nanolize": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1910,7 +1875,7 @@
     "backfill": "done"
   },
   "Rover1218/PixelPerch": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1920,7 +1885,7 @@
     "backfill": "done"
   },
   "google-gemini/gemini-skills": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -1935,17 +1900,17 @@
     "backfill": "done"
   },
   "lymvista/DeskDive": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "azakhary/humanoit": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "SirilLM/siri-llm": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -1960,7 +1925,7 @@
     "backfill": "done"
   },
   "Leonxlnx/cinetic": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -1975,7 +1940,7 @@
     "backfill": "done"
   },
   "fastrepl/anarlog": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -1985,12 +1950,12 @@
     "backfill": "done"
   },
   "anthropics/rattle": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "jonathanmuller/NoModem": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2000,12 +1965,12 @@
     "backfill": "done"
   },
   "nexu-io/opentv": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "google/GNM": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -2040,7 +2005,7 @@
     "backfill": "done"
   },
   "HKUDS/Vibe-Trading": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -2060,7 +2025,7 @@
     "backfill": "done"
   },
   "mikutyan4/P-Accept": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2095,17 +2060,17 @@
     "backfill": "done"
   },
   "the-shop/mitnc": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Bndrwe/bob": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "emberian/swarmholler": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2115,22 +2080,22 @@
     "backfill": "done"
   },
   "TiElixir/blender-anything": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "khanhduytran0/3uFPSync": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "gogoymh/ontology-anything": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "stencil-hq/tern": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2160,7 +2125,7 @@
     "backfill": "done"
   },
   "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2175,17 +2140,17 @@
     "backfill": "done"
   },
   "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "huami1314/Facet": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Sudhendra/pretrain-index": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2205,12 +2170,12 @@
     "backfill": "done"
   },
   "NVIDIA/NOCA": {
-    "lastSeen": "2026-12-25",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "kalil0321/reverse-api-engineer": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -2240,12 +2205,12 @@
     "backfill": "done"
   },
   "hacksider/Deep-Live-Cam": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
   "21ar/open-ui": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2255,22 +2220,22 @@
     "backfill": "done"
   },
   "IA-pour-adultes/ai-best-video-tool": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "larp-more-better/larp-more-better": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Minglink/Antigravity-jailbreak": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "mlflow/mlflow": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -2360,32 +2325,32 @@
     "backfill": "done"
   },
   "PycKamil/skyfall": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "anthropics/crypto-notes": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "anomalyco/darkline": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "aliumutidiz/frame-rust": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "museaigen/awesome-muse-prompts": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "wondelai/skills": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
@@ -2395,8 +2360,8 @@
     "backfill": "done"
   },
   "google-gemini/demolab": {
-    "lastSeen": "2026-12-28",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 0,
     "backfill": "done"
   },
   "f/prompts.chat": {
@@ -2410,8 +2375,8 @@
     "backfill": "done"
   },
   "anthropics/sandbox-runtime": {
-    "lastSeen": "2026-12-25",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "pydantic/monty": {
@@ -2420,8 +2385,8 @@
     "backfill": "done"
   },
   "Thysrael/Horizon": {
-    "lastSeen": "2026-12-29",
-    "priority": 1,
+    "lastSeen": "2026-12-30",
+    "priority": 0,
     "backfill": "done"
   },
   "x119/OpenIHU": {
@@ -2430,7 +2395,7 @@
     "backfill": "done"
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2440,7 +2405,7 @@
     "backfill": "done"
   },
   "yushu-ing/MacOverseas": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2450,17 +2415,17 @@
     "backfill": "done"
   },
   "Cosmo/pectin": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "ccch1mneyyy/dsh-Go": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
   "Gamer92000/echo-dot-assist": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 1,
     "backfill": "done"
   },
@@ -2475,43 +2440,43 @@
     "backfill": "done"
   },
   "0x0funky/agent-sprite-forge": {
-    "lastSeen": "2026-12-29",
-    "priority": 1,
+    "lastSeen": "2026-12-30",
+    "priority": 0,
     "backfill": "done"
   },
   "yetone/alma": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "fursonek/smooth": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "rustyardorg/rustyard": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "mirabase/mirabase": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "SamG-Coder/ProcThreeTree": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "RitOnchain/opentick": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "google/or-tools": {
-    "lastSeen": "2026-12-29",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "anthropics/claude-code-action": {
@@ -2525,8 +2490,8 @@
     "backfill": "done"
   },
   "sergebulaev/linkedin-skills": {
-    "lastSeen": "2026-12-29",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "RxinnotRstar/Rxinns-video-museum": {
@@ -2535,8 +2500,8 @@
     "backfill": "done"
   },
   "opendatalab/MinerU": {
-    "lastSeen": "2026-12-29",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "agegr/pi-web": {
@@ -2545,7 +2510,7 @@
     "backfill": "done"
   },
   "anomalyco/bloodshot": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
@@ -2555,28 +2520,28 @@
     "backfill": "done"
   },
   "context-dot-dev/blood-browser": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "anomalyco/baku": {
-    "lastSeen": "2026-12-28",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "zhenbai123/GPT-code-video-skills": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "Wan-Video/Wan2.2": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 0,
     "backfill": "done"
   },
   "Panniantong/Agent-Reach": {
-    "lastSeen": "2026-12-29",
-    "priority": 2,
+    "lastSeen": "2026-12-30",
+    "priority": 1,
     "backfill": "done"
   },
   "openai/whisper": {
@@ -2590,7 +2555,7 @@
     "backfill": "done"
   },
   "HeyPuter/everything": {
-    "lastSeen": "2026-12-28",
+    "lastSeen": "2026-12-30",
     "priority": 2,
     "backfill": "done"
   },
@@ -2615,62 +2580,107 @@
     "backfill": "done"
   },
   "superdesk-one/superdesk": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "cayden970207/nb3-pixel-craft": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "thisnick/agent-wechat": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 2,
     "backfill": "done"
   },
   "LiteLoaderCC/LiteloaderCC": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "canaone-ca/canada-one": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "recompdev/tequila": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "rysana-os/ftlc": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "KrisWuli006/k-graph-saas": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "vunokfertoas/codex-jailbreak": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "CMToolbox/WARP.yaml": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "pingdotgg/t3os": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "priority": 3,
     "backfill": "done"
   },
   "igorsyrbu/openboard": {
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "done"
+  },
+  "shinyobjectz/raea": {
+    "lastSeen": "2026-12-30",
+    "priority": 2,
+    "backfill": "pending"
+  },
+  "infiniflow/ragflow": {
+    "lastSeen": "2026-12-30",
+    "priority": 2,
+    "backfill": "pending"
+  },
+  "everettjf/PocketNT": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "zhinea/tinydroid": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "andrew-babo/gflow4ai": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "thom-heinrich/piratecontextprotocol": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "11charts/11charts-app": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "fournarin/claymation": {
+    "lastSeen": "2026-12-30",
+    "priority": 3,
+    "backfill": "pending"
+  },
+  "ZiChuanLan/Resource-radar": {
+    "lastSeen": "2026-12-11",
     "priority": 3,
     "backfill": "done"
   }

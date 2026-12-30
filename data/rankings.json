@@ -1,9 +1,8 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "month": {
     "windowDays": 30,
     "dates": [
-      "2026-11-29",
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
@@ -33,7 +32,8 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "items": [
       {
@@ -41,11 +41,10 @@
         "url": "https://github.com/stablyai/orca",
         "description": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。",
         "language": "TypeScript",
-        "stars": 220388,
-        "gain": 76528,
+        "stars": 223019,
+        "gain": 77239,
         "days": 30,
         "series": [
-          143860,
           145780,
           147922,
           150120,
@@ -75,7 +74,8 @@
           213317,
           215195,
           216973,
-          220388
+          220388,
+          223019
         ]
       },
       {
@@ -83,11 +83,10 @@
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — 將 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：手機本機執行，也能遙控你的電腦。",
         "language": "Dart",
-        "stars": 83527,
-        "gain": 50495,
+        "stars": 84757,
+        "gain": 51127,
         "days": 30,
         "series": [
-          33032,
           33630,
           34444,
           35268,
@@ -117,7 +116,8 @@
           77563,
           79889,
           81736,
-          83527
+          83527,
+          84757
         ]
       },
       {
@@ -125,11 +125,10 @@
         "url": "https://github.com/walidboulanouar/freefall",
         "description": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。",
         "language": "Python",
-        "stars": 46350,
-        "gain": 46350,
+        "stars": 47038,
+        "gain": 47038,
         "days": 30,
         "series": [
-          null,
           null,
           null,
           null,
@@ -159,7 +158,8 @@
           43628,
           44481,
           45374,
-          46350
+          46350,
+          47038
         ]
       },
       {
@@ -167,11 +167,10 @@
         "url": "https://github.com/wrong-nebula/sculta",
         "description": "專為 AI 代理打造、僅 1.2 MB 的純 Rust 3D 建模引擎，是無頭 Blender 的獨立替代方案：B-rep 建模、CLI 與 MCP 伺服器。",
         "language": "Rust",
-        "stars": 41276,
-        "gain": 41276,
+        "stars": 41898,
+        "gain": 41898,
         "days": 30,
         "series": [
-          null,
           null,
           null,
           null,
@@ -201,7 +200,8 @@
           38411,
           39504,
           40347,
-          41276
+          41276,
+          41898
         ]
       },
       {
@@ -209,11 +209,10 @@
         "url": "https://github.com/Ray-lea/Argus",
         "description": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stars": 42018,
-        "gain": 38846,
+        "stars": 43646,
+        "gain": 40355,
         "days": 30,
         "series": [
-          3172,
           3291,
           3393,
           3515,
@@ -243,7 +242,8 @@
           37309,
           38631,
           39896,
-          42018
+          42018,
+          43646
         ]
       },
       {
@@ -251,11 +251,10 @@
         "url": "https://github.com/anthropics/rattle",
         "description": "",
         "language": "Rust",
-        "stars": 34138,
-        "gain": 34138,
+        "stars": 34360,
+        "gain": 34360,
         "days": 30,
         "series": [
-          null,
           null,
           null,
           null,
@@ -285,7 +284,8 @@
           33252,
           33533,
           33808,
-          34138
+          34138,
+          34360
         ]
       },
       {
@@ -293,11 +293,10 @@
         "url": "https://github.com/pingdotgg/t3code",
         "description": "從任何電腦或手機控制 Claude Code、Codex 等工具的最佳方式。",
         "language": "TypeScript",
-        "stars": 115684,
-        "gain": 32689,
+        "stars": 117139,
+        "gain": 33185,
         "days": 30,
         "series": [
-          82995,
           83954,
           85504,
           null,
@@ -327,7 +326,8 @@
           112209,
           113299,
           114231,
-          115684
+          115684,
+          117139
         ]
       },
       {
@@ -335,11 +335,10 @@
         "url": "https://github.com/BaaRai/ARTEX",
         "description": "ARTEX：AI 自主滲透測試系統。自架、與模型無關、具證據支撐的發現結果。為 Autumn-27/ARTEX 的社群延續版本，採用 AGPL-3.0 授權。",
         "language": "Go",
-        "stars": 56541,
-        "gain": 31735,
+        "stars": 58251,
+        "gain": 32267,
         "days": 30,
         "series": [
-          24806,
           25984,
           27261,
           28872,
@@ -369,7 +368,8 @@
           52797,
           53792,
           54990,
-          56541
+          56541,
+          58251
         ]
       },
       {
@@ -377,11 +377,10 @@
         "url": "https://github.com/Koimsurai/Arke",
         "description": "一款快速、美觀的 Windows 檔案總管，絕不讓你久等。以 Rust 與 GPUI 打造。",
         "language": "Rust",
-        "stars": 30084,
-        "gain": 28579,
+        "stars": 31290,
+        "gain": 29531,
         "days": 30,
         "series": [
-          1505,
           1759,
           2550,
           null,
@@ -411,7 +410,8 @@
           27041,
           27889,
           28645,
-          30084
+          30084,
+          31290
         ]
       },
       {
@@ -419,11 +419,10 @@
         "url": "https://github.com/the-shop/mitnc",
         "description": "MIT + No Capture License (MITNC-1.1)：採 MIT 風格的寬鬆授權，但排除對 AI 研究施加不對等限制或 VIP 閘門控管的受控群體（Controlled Groups）",
         "language": "",
-        "stars": 25858,
-        "gain": 25858,
+        "stars": 26109,
+        "gain": 26109,
         "days": 30,
         "series": [
-          null,
           null,
           null,
           null,
@@ -453,7 +452,8 @@
           24690,
           25165,
           25491,
-          25858
+          25858,
+          26109
         ]
       },
       {
@@ -461,11 +461,10 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。",
         "language": "Shell",
-        "stars": 359524,
-        "gain": 24734,
+        "stars": 360810,
+        "gain": 25156,
         "days": 30,
         "series": [
-          334790,
           335654,
           336458,
           337273,
@@ -495,7 +494,8 @@
           357502,
           358039,
           358590,
-          359524
+          359524,
+          360810
         ]
       },
       {
@@ -503,11 +503,10 @@
         "url": "https://github.com/gelenmedya/rustyfiles",
         "description": "一款快速、不會卡頓的 Windows 與 macOS 檔案管理員：支援分頁、雙窗格、將壓縮檔視為資料夾，以及類似 Quick Look 的預覽功能。以 Rust 撰寫，可取代 File Explorer 與 Finder。",
         "language": "Rust",
-        "stars": 25602,
-        "gain": 24536,
+        "stars": 26560,
+        "gain": 24919,
         "days": 30,
         "series": [
-          1066,
           1641,
           2161,
           null,
@@ -537,7 +536,8 @@
           21993,
           23216,
           24415,
-          25602
+          25602,
+          26560
         ]
       },
       {
@@ -545,11 +545,10 @@
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "跨平台成人內容聚合用戶端：圖集、影片、ASMR、小說與遊戲資源，支援聚合搜尋、排行榜、閱讀播放、訂閱追更、離線下載與隱私保護 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stars": 25722,
-        "gain": 24039,
+        "stars": 25985,
+        "gain": 24137,
         "days": 30,
         "series": [
-          1683,
           1848,
           1930,
           2000,
@@ -579,7 +578,8 @@
           25288,
           25450,
           25568,
-          25722
+          25722,
+          25985
         ]
       },
       {
@@ -587,11 +587,10 @@
         "url": "https://github.com/heygen-com/hyperframes",
         "description": "開源 AI 影片編輯器：編輯你的影片素材，並透過 Claude Code、Codex 或 HyperFrames Studio 應用程式建立及重製任何影片。撰寫 HTML，渲染 MP4。由 HeyGen 開發。",
         "language": "TypeScript",
-        "stars": 115724,
-        "gain": 23618,
+        "stars": 116368,
+        "gain": 23629,
         "days": 30,
         "series": [
-          92106,
           92739,
           93644,
           null,
@@ -621,91 +620,8 @@
           113846,
           114419,
           115013,
-          115724
-        ]
-      },
-      {
-        "fullName": "tiann/iDroid",
-        "url": "https://github.com/tiann/iDroid",
-        "description": "在 Android 上以一般應用程式的形式原生執行未經修改的 iOS 程式，亦支援 iPadOS、macOS、watchOS 與 tvOS。無需 root，也不需模擬器。",
-        "language": "C++",
-        "stars": 22726,
-        "gain": 22726,
-        "days": 30,
-        "series": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          2766,
-          6292,
-          8986,
-          10606,
-          12123,
-          null,
-          14296,
-          14766,
-          15459,
-          16228,
-          17016,
-          17659,
-          18300,
-          18919,
-          19843,
-          20618,
-          21075,
-          21567,
-          22049,
-          22726
-        ]
-      },
-      {
-        "fullName": "Niko1221/Strata",
-        "url": "https://github.com/Niko1221/Strata",
-        "description": "在任何消費級硬體上運行大型 AI 模型：支援 Windows / Linux / Mac 的一鍵安裝。Strata 推論引擎支援所有 Intel、AMD、Nvidia 與 Apple 硬體。",
-        "language": "C++",
-        "stars": 70989,
-        "gain": 22036,
-        "days": 30,
-        "series": [
-          48953,
-          49199,
-          49553,
-          49863,
-          50134,
-          50482,
-          51257,
-          52019,
-          53952,
-          56708,
-          57992,
-          59270,
-          60190,
-          61014,
-          61885,
-          62971,
-          null,
-          64503,
-          64912,
-          65395,
-          65924,
-          66360,
-          66851,
-          67403,
-          67893,
-          68395,
-          68806,
-          69246,
-          69736,
-          70357,
-          70989
+          115724,
+          116368
         ]
       },
       {
@@ -713,11 +629,10 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "供紅隊使用的自主式駭客 Agent",
         "language": "Python",
-        "stars": 28418,
-        "gain": 21482,
+        "stars": 30408,
+        "gain": 23434,
         "days": 30,
         "series": [
-          6936,
           6974,
           7008,
           7024,
@@ -747,49 +662,8 @@
           23955,
           24389,
           26155,
-          28418
-        ]
-      },
-      {
-        "fullName": "DietrichGebert/ponytail",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "description": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。",
-        "language": "JavaScript",
-        "stars": 221245,
-        "gain": 20600,
-        "days": 30,
-        "series": [
-          200645,
-          201384,
-          202171,
-          202907,
-          203602,
-          204222,
-          204813,
-          205388,
-          206010,
-          206712,
-          207340,
-          208000,
-          208642,
-          209828,
-          210973,
-          212614,
-          null,
-          214244,
-          214735,
-          215391,
-          216004,
-          216597,
-          217169,
-          217803,
-          218329,
-          218838,
-          219295,
-          219719,
-          220085,
-          220556,
-          221245
+          28418,
+          30408
         ]
       },
       {
@@ -797,11 +671,10 @@
         "url": "https://github.com/anomalyco/blood",
         "description": "一種快得離譜、可用來打造任何東西的程式語言。",
         "language": "C",
-        "stars": 20258,
-        "gain": 20258,
+        "stars": 23413,
+        "gain": 23413,
         "days": 30,
         "series": [
-          null,
           null,
           null,
           null,
@@ -831,16 +704,17 @@
           11577,
           13630,
           16254,
-          20258
+          20258,
+          23413
         ]
       },
       {
-        "fullName": "LewisOrton/tailremote",
-        "url": "https://github.com/LewisOrton/tailremote",
-        "description": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Linux），超低延遲、極致順暢，支援 Tailscale 與區域網路。",
-        "language": "C",
-        "stars": 19481,
-        "gain": 19481,
+        "fullName": "tiann/iDroid",
+        "url": "https://github.com/tiann/iDroid",
+        "description": "在 Android 上以一般應用程式的形式原生執行未經修改的 iOS 程式，亦支援 iPadOS、macOS、watchOS 與 tvOS。無需 root，也不需模擬器。",
+        "language": "C++",
+        "stars": 23369,
+        "gain": 23369,
         "days": 30,
         "series": [
           null,
@@ -851,241 +725,71 @@
           null,
           null,
           null,
-          75,
-          373,
-          422,
-          485,
-          589,
-          655,
-          710,
-          2947,
           null,
-          8067,
-          8967,
-          10042,
-          11090,
-          11724,
-          12340,
-          12996,
-          13513,
-          15074,
-          16227,
-          16754,
-          17527,
-          18395,
-          19481
-        ]
-      }
-    ],
-    "itemsByStars": [
-      {
-        "fullName": "mattpocock/skills",
-        "url": "https://github.com/mattpocock/skills",
-        "description": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。",
-        "language": "Shell",
-        "stars": 359524,
-        "gain": 24734,
-        "days": 30,
-        "series": [
-          334790,
-          335654,
-          336458,
-          337273,
-          338047,
-          338744,
-          339582,
-          340506,
-          341279,
-          342258,
-          343005,
-          343930,
-          344701,
-          345278,
-          345881,
-          346667,
           null,
-          348806,
-          349621,
-          350794,
-          351997,
-          353003,
-          353803,
-          354690,
-          355436,
-          356200,
-          356919,
-          357502,
-          358039,
-          358590,
-          359524
+          2766,
+          6292,
+          8986,
+          10606,
+          12123,
+          null,
+          14296,
+          14766,
+          15459,
+          16228,
+          17016,
+          17659,
+          18300,
+          18919,
+          19843,
+          20618,
+          21075,
+          21567,
+          22049,
+          22726,
+          23369
         ]
       },
       {
-        "fullName": "obra/superpowers",
-        "url": "https://github.com/obra/superpowers",
-        "description": "一套真正有效的代理技能框架與軟體開發方法論。",
-        "language": "Shell",
-        "stars": 345113,
-        "gain": 15966,
+        "fullName": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "description": "在任何消費級硬體上運行大型 AI 模型：支援 Windows / Linux / Mac 的一鍵安裝。Strata 推論引擎支援所有 Intel、AMD、Nvidia 與 Apple 硬體。",
+        "language": "C++",
+        "stars": 71509,
+        "gain": 22310,
         "days": 30,
         "series": [
-          329147,
-          329917,
-          331145,
+          49199,
+          49553,
+          49863,
+          50134,
+          50482,
+          51257,
+          52019,
+          53952,
+          56708,
+          57992,
+          59270,
+          60190,
+          61014,
+          61885,
+          62971,
           null,
-          331149,
-          332168,
-          332862,
-          333343,
-          333925,
-          334587,
-          335100,
-          335690,
-          336180,
-          336618,
-          336988,
-          337514,
-          null,
-          338830,
-          339214,
-          339762,
-          340409,
-          340879,
-          341307,
-          341868,
-          342365,
-          342899,
-          343314,
-          343724,
-          344111,
-          344543,
-          345113
-        ]
-      },
-      {
-        "fullName": "affaan-m/ECC",
-        "url": "https://github.com/affaan-m/ECC",
-        "description": "Agent harness 效能最佳化系統。為 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直覺、記憶、安全性，以及以研究為先的開發方法。",
-        "language": "JavaScript",
-        "stars": 331122,
-        "gain": 19420,
-        "days": 30,
-        "series": [
-          311702,
-          312294,
-          313049,
-          313981,
-          314723,
-          315388,
-          316020,
-          316594,
-          317248,
-          318227,
-          319218,
-          319955,
-          320571,
-          321067,
-          321632,
-          322235,
-          322761,
-          323407,
-          323850,
-          324296,
-          324668,
-          325199,
-          325841,
-          326344,
-          326862,
-          327477,
-          328107,
-          328909,
-          329711,
-          330417,
-          331122
-        ]
-      },
-      {
-        "fullName": "NousResearch/hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "description": "會與你一同成長的智慧代理",
-        "language": "Python",
-        "stars": 276996,
-        "gain": 10645,
-        "days": 30,
-        "series": [
-          266351,
-          266632,
-          266947,
-          267236,
-          267551,
-          267862,
-          268154,
-          268393,
-          268659,
-          268949,
-          269320,
-          269696,
-          270521,
-          270812,
-          271282,
-          271908,
-          null,
-          273266,
-          273550,
-          273925,
-          274253,
-          274572,
-          274862,
-          275231,
-          275498,
-          275738,
-          275976,
-          276224,
-          276450,
-          276682,
-          276996
-        ]
-      },
-      {
-        "fullName": "firecrawl/firecrawl",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "description": "Firecrawl 是讓你的代理更聰明的知識基礎設施。它將你的代理連結到網路，以及我們的資料庫 Alexandria（收錄其他所有內容）。",
-        "language": "TypeScript",
-        "stars": 225064,
-        "gain": 12739,
-        "days": 30,
-        "series": [
-          212325,
-          212992,
-          214032,
-          null,
-          215051,
-          216148,
-          216888,
-          217249,
-          217603,
-          218083,
-          218442,
-          218796,
-          219217,
-          219593,
-          219862,
-          220176,
-          null,
-          220879,
-          221113,
-          221402,
-          221710,
-          221980,
-          222331,
-          222757,
-          223119,
-          223470,
-          223751,
-          224009,
-          224310,
-          224609,
-          225064
+          64503,
+          64912,
+          65395,
+          65924,
+          66360,
+          66851,
+          67403,
+          67893,
+          68395,
+          68806,
+          69246,
+          69736,
+          70357,
+          70989,
+          71509
         ]
       },
       {
@@ -1093,11 +797,10 @@
         "url": "https://github.com/DietrichGebert/ponytail",
         "description": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。",
         "language": "JavaScript",
-        "stars": 221245,
-        "gain": 20600,
+        "stars": 221912,
+        "gain": 20528,
         "days": 30,
         "series": [
-          200645,
           201384,
           202171,
           202907,
@@ -1127,7 +830,262 @@
           219719,
           220085,
           220556,
-          221245
+          221245,
+          221912
+        ]
+      },
+      {
+        "fullName": "LewisOrton/tailremote",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "description": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Linux），超低延遲、極致順暢，支援 Tailscale 與區域網路。",
+        "language": "C",
+        "stars": 19972,
+        "gain": 19972,
+        "days": 30,
+        "series": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          75,
+          373,
+          422,
+          485,
+          589,
+          655,
+          710,
+          2947,
+          null,
+          8067,
+          8967,
+          10042,
+          11090,
+          11724,
+          12340,
+          12996,
+          13513,
+          15074,
+          16227,
+          16754,
+          17527,
+          18395,
+          19481,
+          19972
+        ]
+      }
+    ],
+    "itemsByStars": [
+      {
+        "fullName": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。",
+        "language": "Shell",
+        "stars": 360810,
+        "gain": 25156,
+        "days": 30,
+        "series": [
+          335654,
+          336458,
+          337273,
+          338047,
+          338744,
+          339582,
+          340506,
+          341279,
+          342258,
+          343005,
+          343930,
+          344701,
+          345278,
+          345881,
+          346667,
+          null,
+          348806,
+          349621,
+          350794,
+          351997,
+          353003,
+          353803,
+          354690,
+          355436,
+          356200,
+          356919,
+          357502,
+          358039,
+          358590,
+          359524,
+          360810
+        ]
+      },
+      {
+        "fullName": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "一套真正有效的代理技能框架與軟體開發方法論。",
+        "language": "Shell",
+        "stars": 345596,
+        "gain": 15679,
+        "days": 30,
+        "series": [
+          329917,
+          331145,
+          null,
+          331149,
+          332168,
+          332862,
+          333343,
+          333925,
+          334587,
+          335100,
+          335690,
+          336180,
+          336618,
+          336988,
+          337514,
+          null,
+          338830,
+          339214,
+          339762,
+          340409,
+          340879,
+          341307,
+          341868,
+          342365,
+          342899,
+          343314,
+          343724,
+          344111,
+          344543,
+          345113,
+          345596
+        ]
+      },
+      {
+        "fullName": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "description": "Agent harness 效能最佳化系統。為 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直覺、記憶、安全性，以及以研究為先的開發方法。",
+        "language": "JavaScript",
+        "stars": 331747,
+        "gain": 19453,
+        "days": 30,
+        "series": [
+          312294,
+          313049,
+          313981,
+          314723,
+          315388,
+          316020,
+          316594,
+          317248,
+          318227,
+          319218,
+          319955,
+          320571,
+          321067,
+          321632,
+          322235,
+          322761,
+          323407,
+          323850,
+          324296,
+          324668,
+          325199,
+          325841,
+          326344,
+          326862,
+          327477,
+          328107,
+          328909,
+          329711,
+          330417,
+          331122,
+          331747
+        ]
+      },
+      {
+        "fullName": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "會與你一同成長的智慧代理",
+        "language": "Python",
+        "stars": 277516,
+        "gain": 10884,
+        "days": 30,
+        "series": [
+          266632,
+          266947,
+          267236,
+          267551,
+          267862,
+          268154,
+          268393,
+          268659,
+          268949,
+          269320,
+          269696,
+          270521,
+          270812,
+          271282,
+          271908,
+          null,
+          273266,
+          273550,
+          273925,
+          274253,
+          274572,
+          274862,
+          275231,
+          275498,
+          275738,
+          275976,
+          276224,
+          276450,
+          276682,
+          276996,
+          277516
+        ]
+      },
+      {
+        "fullName": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl 是讓你的代理更聰明的知識基礎設施。它將你的代理連結到網路，以及我們的資料庫 Alexandria（收錄其他所有內容）。",
+        "language": "TypeScript",
+        "stars": 225520,
+        "gain": 12528,
+        "days": 30,
+        "series": [
+          212992,
+          214032,
+          null,
+          215051,
+          216148,
+          216888,
+          217249,
+          217603,
+          218083,
+          218442,
+          218796,
+          219217,
+          219593,
+          219862,
+          220176,
+          null,
+          220879,
+          221113,
+          221402,
+          221710,
+          221980,
+          222331,
+          222757,
+          223119,
+          223470,
+          223751,
+          224009,
+          224310,
+          224609,
+          225064,
+          225520
         ]
       },
       {
@@ -1135,11 +1093,10 @@
         "url": "https://github.com/stablyai/orca",
         "description": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。",
         "language": "TypeScript",
-        "stars": 220388,
-        "gain": 76528,
+        "stars": 223019,
+        "gain": 77239,
         "days": 30,
         "series": [
-          143860,
           145780,
           147922,
           150120,
@@ -1169,7 +1126,50 @@
           213317,
           215195,
           216973,
-          220388
+          220388,
+          223019
+        ]
+      },
+      {
+        "fullName": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "description": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。",
+        "language": "JavaScript",
+        "stars": 221912,
+        "gain": 20528,
+        "days": 30,
+        "series": [
+          201384,
+          202171,
+          202907,
+          203602,
+          204222,
+          204813,
+          205388,
+          206010,
+          206712,
+          207340,
+          208000,
+          208642,
+          209828,
+          210973,
+          212614,
+          null,
+          214244,
+          214735,
+          215391,
+          216004,
+          216597,
+          217169,
+          217803,
+          218329,
+          218838,
+          219295,
+          219719,
+          220085,
+          220556,
+          221245,
+          221912
         ]
       },
       {
@@ -1177,11 +1177,10 @@
         "url": "https://github.com/n8n-io/n8n",
         "description": "具備原生 AI 功能的 Fair-code 工作流程自動化平台。結合視覺化建置與自訂程式碼，可自架或使用雲端版，並提供 400 多種整合。",
         "language": "TypeScript",
-        "stars": 215875,
-        "gain": 3959,
+        "stars": 215975,
+        "gain": 3949,
         "days": 30,
         "series": [
-          211916,
           212026,
           212165,
           212297,
@@ -1211,7 +1210,8 @@
           215547,
           215665,
           215751,
-          215875
+          215875,
+          215975
         ]
       },
       {
@@ -1219,11 +1219,10 @@
         "url": "https://github.com/anthropics/skills",
         "description": "Agent Skills 公開儲存庫",
         "language": "Python",
-        "stars": 213213,
-        "gain": 11262,
+        "stars": 213518,
+        "gain": 11167,
         "days": 30,
         "series": [
-          201951,
           202351,
           202965,
           null,
@@ -1253,7 +1252,8 @@
           212242,
           212532,
           212818,
-          213213
+          213213,
+          213518
         ]
       },
       {
@@ -1261,11 +1261,10 @@
         "url": "https://github.com/avelino/awesome-go",
         "description": "精選的優秀 Go 框架、函式庫與軟體清單。",
         "language": "Go",
-        "stars": 202537,
-        "gain": 6043,
+        "stars": 202744,
+        "gain": 6055,
         "days": 30,
         "series": [
-          196494,
           196689,
           196876,
           197046,
@@ -1295,7 +1294,8 @@
           201829,
           202050,
           202275,
-          202537
+          202537,
+          202744
         ]
       },
       {
@@ -1303,11 +1303,10 @@
         "url": "https://github.com/f/prompts.chat",
         "description": "前身為 Awesome ChatGPT Prompts。分享、探索並收藏社群提示詞。免費且開源，可為組織自行架設，確保完整隱私。",
         "language": "MDX",
-        "stars": 181739,
-        "gain": 3228,
+        "stars": 181794,
+        "gain": 3188,
         "days": 30,
         "series": [
-          178511,
           178606,
           178701,
           178800,
@@ -1337,49 +1336,8 @@
           181519,
           181609,
           181667,
-          181739
-        ]
-      },
-      {
-        "fullName": "twbs/bootstrap",
-        "url": "https://github.com/twbs/bootstrap",
-        "description": "最受歡迎的 HTML、CSS 與 JavaScript 框架，用於開發響應式、行動優先的網頁專案。",
-        "language": "JavaScript",
-        "stars": 175699,
-        "gain": 750,
-        "days": 30,
-        "series": [
-          174949,
-          174959,
-          174964,
-          174976,
-          174993,
-          175007,
-          175017,
-          175026,
-          175040,
-          175054,
-          175074,
-          175089,
-          175099,
-          175112,
-          175119,
-          175127,
-          175137,
-          175148,
-          175163,
-          175173,
-          175181,
-          175197,
-          175203,
-          175221,
-          175381,
-          175656,
-          175658,
-          175670,
-          175682,
-          175688,
-          175699
+          181739,
+          181794
         ]
       },
       {
@@ -1387,11 +1345,10 @@
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。",
         "language": "Python",
-        "stars": 174903,
-        "gain": 19436,
+        "stars": 175796,
+        "gain": 19910,
         "days": 30,
         "series": [
-          155467,
           155886,
           156402,
           157018,
@@ -1421,7 +1378,50 @@
           171719,
           172935,
           173818,
-          174903
+          174903,
+          175796
+        ]
+      },
+      {
+        "fullName": "twbs/bootstrap",
+        "url": "https://github.com/twbs/bootstrap",
+        "description": "最受歡迎的 HTML、CSS 與 JavaScript 框架，用於開發響應式、行動優先的網頁專案。",
+        "language": "JavaScript",
+        "stars": 175700,
+        "gain": 741,
+        "days": 30,
+        "series": [
+          174959,
+          174964,
+          174976,
+          174993,
+          175007,
+          175017,
+          175026,
+          175040,
+          175054,
+          175074,
+          175089,
+          175099,
+          175112,
+          175119,
+          175127,
+          175137,
+          175148,
+          175163,
+          175173,
+          175181,
+          175197,
+          175203,
+          175221,
+          175381,
+          175656,
+          175658,
+          175670,
+          175682,
+          175688,
+          175699,
+          175700
         ]
       },
       {
@@ -1429,11 +1429,10 @@
         "url": "https://github.com/VoltAgent/awesome-design-md",
         "description": "收錄熱門品牌設計系統分析的 DESIGN.md 檔案集合。將其放入專案中，讓程式撰寫 Agent 生成相符的使用者介面。",
         "language": "",
-        "stars": 148005,
-        "gain": 18490,
+        "stars": 148791,
+        "gain": 19077,
         "days": 30,
         "series": [
-          129515,
           129714,
           129986,
           130259,
@@ -1463,7 +1462,8 @@
           146312,
           146771,
           147268,
-          148005
+          148005,
+          148791
         ]
       },
       {
@@ -1471,11 +1471,10 @@
         "url": "https://github.com/ggml-org/llama.cpp",
         "description": "以 C/C++ 實作的 LLM 推論",
         "language": "C++",
-        "stars": 141109,
-        "gain": 4657,
+        "stars": 141215,
+        "gain": 4608,
         "days": 30,
         "series": [
-          136452,
           136607,
           136789,
           136931,
@@ -1505,7 +1504,8 @@
           140701,
           140848,
           140983,
-          141109
+          141109,
+          141215
         ]
       },
       {
@@ -1513,11 +1513,10 @@
         "url": "https://github.com/golang/go",
         "description": "Go 程式語言",
         "language": "Go",
-        "stars": 138708,
-        "gain": 1054,
+        "stars": 138727,
+        "gain": 1052,
         "days": 30,
         "series": [
-          137654,
           137675,
           137694,
           137719,
@@ -1547,7 +1546,8 @@
           138554,
           138619,
           138667,
-          138708
+          138708,
+          138727
         ]
       },
       {
@@ -1555,11 +1555,10 @@
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio 是開源、完全本地運行的 ElevenLabs 替代方案，支援語音複製、語音設計、影片配音、聽寫、轉錄，以及以 646 種語言製作有聲書。",
         "language": "Python",
-        "stars": 137239,
-        "gain": 17666,
+        "stars": 137812,
+        "gain": 17642,
         "days": 30,
         "series": [
-          119573,
           120170,
           120722,
           121213,
@@ -1589,7 +1588,8 @@
           135627,
           136070,
           136543,
-          137239
+          137239,
+          137812
         ]
       },
       {
@@ -1597,11 +1597,10 @@
         "url": "https://github.com/pbakaus/impeccable",
         "description": "程式碼代理的設計詞彙。以 polish 與 bolder 引導，以 critique 與 audit 審查，在 AI 粗製濫造的內容出貨前將其攔下。",
         "language": "Rust",
-        "stars": 132247,
-        "gain": 13712,
+        "stars": 133022,
+        "gain": 14021,
         "days": 30,
         "series": [
-          118535,
           119001,
           119858,
           null,
@@ -1631,7 +1630,8 @@
           130909,
           131262,
           131695,
-          132247
+          132247,
+          133022
         ]
       },
       {
@@ -1639,11 +1639,10 @@
         "url": "https://github.com/earendil-works/pi",
         "description": "AI 代理工具包：統一的 LLM API、代理迴圈、TUI、程式設計代理命令列工具",
         "language": "TypeScript",
-        "stars": 130300,
-        "gain": 6080,
+        "stars": 130516,
+        "gain": 6089,
         "days": 30,
         "series": [
-          124220,
           124427,
           124618,
           124833,
@@ -1673,7 +1672,8 @@
           129680,
           129838,
           129993,
-          130300
+          130300,
+          130516
         ]
       },
       {
@@ -1681,11 +1681,10 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "讓你的 AI 代理看見整個網際網路。讀取與搜尋 Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書，一個 CLI，零 API 費用。",
         "language": "Python",
-        "stars": 128784,
-        "gain": 13495,
+        "stars": 130267,
+        "gain": 14691,
         "days": 30,
         "series": [
-          115289,
           115576,
           115883,
           116148,
@@ -1715,7 +1714,8 @@
           123674,
           125513,
           126597,
-          128784
+          128784,
+          130267
         ]
       }
     ]
@@ -1723,52 +1723,52 @@
   "week": {
     "windowDays": 7,
     "dates": [
-      "2026-12-22",
       "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "items": [
-      {
-        "fullName": "stablyai/orca",
-        "url": "https://github.com/stablyai/orca",
-        "description": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。",
-        "language": "TypeScript",
-        "stars": 220388,
-        "gain": 18158,
-        "days": 7,
-        "series": [
-          202230,
-          204838,
-          207713,
-          210705,
-          213317,
-          215195,
-          216973,
-          220388
-        ]
-      },
       {
         "fullName": "anomalyco/blood",
         "url": "https://github.com/anomalyco/blood",
         "description": "一種快得離譜、可用來打造任何東西的程式語言。",
         "language": "C",
-        "stars": 20258,
-        "gain": 17467,
+        "stars": 23413,
+        "gain": 19717,
         "days": 7,
         "series": [
-          2791,
           3696,
           7316,
           9646,
           11577,
           13630,
           16254,
-          20258
+          20258,
+          23413
+        ]
+      },
+      {
+        "fullName": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。",
+        "language": "TypeScript",
+        "stars": 223019,
+        "gain": 18181,
+        "days": 7,
+        "series": [
+          204838,
+          207713,
+          210705,
+          213317,
+          215195,
+          216973,
+          220388,
+          223019
         ]
       },
       {
@@ -1776,56 +1776,18 @@
         "url": "https://github.com/ccch1mneyyy/dsh-Go",
         "description": "dsh-go — 將 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 裝進口袋：手機本機執行，也能遙控你的電腦。",
         "language": "Dart",
-        "stars": 83527,
-        "gain": 14440,
+        "stars": 84757,
+        "gain": 14055,
         "days": 7,
         "series": [
-          69087,
           70702,
           73413,
           75945,
           77563,
           79889,
           81736,
-          83527
-        ]
-      },
-      {
-        "fullName": "HuhDept/WinRust",
-        "url": "https://github.com/HuhDept/WinRust",
-        "description": "以 Rust 撰寫的 Windows 殼層替代方案：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。",
-        "language": "Rust",
-        "stars": 19339,
-        "gain": 11557,
-        "days": 7,
-        "series": [
-          7782,
-          8844,
-          11423,
-          13208,
-          14791,
-          16218,
-          17830,
-          19339
-        ]
-      },
-      {
-        "fullName": "Ray-lea/Argus",
-        "url": "https://github.com/Ray-lea/Argus",
-        "description": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "language": "Rust",
-        "stars": 42018,
-        "gain": 10884,
-        "days": 7,
-        "series": [
-          31134,
-          32841,
-          34589,
-          36089,
-          37309,
-          38631,
-          39896,
-          42018
+          83527,
+          84757
         ]
       },
       {
@@ -1833,18 +1795,56 @@
         "url": "https://github.com/fursonek/smooth",
         "description": "以 Rust 撰寫、適用於 Windows 11 的工具列、首頁面板、開始功能表與視窗切換器。",
         "language": "Rust",
-        "stars": 10781,
-        "gain": 10781,
+        "stars": 12042,
+        "gain": 12042,
         "days": 7,
         "series": [
-          null,
           null,
           null,
           145,
           2632,
           6110,
           8624,
-          10781
+          10781,
+          12042
+        ]
+      },
+      {
+        "fullName": "HuhDept/WinRust",
+        "url": "https://github.com/HuhDept/WinRust",
+        "description": "以 Rust 撰寫的 Windows 殼層替代方案：工作列、檔案總管、NTFS 搜尋、工作管理員、磁碟清理工具。單一安裝程式 exe。",
+        "language": "Rust",
+        "stars": 20162,
+        "gain": 11318,
+        "days": 7,
+        "series": [
+          8844,
+          11423,
+          13208,
+          14791,
+          16218,
+          17830,
+          19339,
+          20162
+        ]
+      },
+      {
+        "fullName": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "現代 Windows 工作管理員 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars": 43646,
+        "gain": 10805,
+        "days": 7,
+        "series": [
+          32841,
+          34589,
+          36089,
+          37309,
+          38631,
+          39896,
+          42018,
+          43646
         ]
       },
       {
@@ -1852,94 +1852,18 @@
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。",
         "language": "Python",
-        "stars": 174903,
-        "gain": 8410,
+        "stars": 175796,
+        "gain": 8507,
         "days": 7,
         "series": [
-          166493,
           167289,
           168495,
           169969,
           171719,
           172935,
           173818,
-          174903
-        ]
-      },
-      {
-        "fullName": "kalil0321/reverse-api-engineer",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "description": "將任何網站逆向工程為具型別的 API 用戶端。可搭配 Claude Code、Codex、Cursor 與 OpenCode 使用。",
-        "language": "Python",
-        "stars": 14754,
-        "gain": 7930,
-        "days": 7,
-        "series": [
-          6824,
-          7766,
-          8552,
-          9950,
-          11467,
-          12814,
-          13872,
-          14754
-        ]
-      },
-      {
-        "fullName": "pingdotgg/t3code",
-        "url": "https://github.com/pingdotgg/t3code",
-        "description": "從任何電腦或手機控制 Claude Code、Codex 等工具的最佳方式。",
-        "language": "TypeScript",
-        "stars": 115684,
-        "gain": 7879,
-        "days": 7,
-        "series": [
-          107805,
-          108802,
-          109862,
-          110963,
-          112209,
-          113299,
-          114231,
-          115684
-        ]
-      },
-      {
-        "fullName": "walidboulanouar/freefall",
-        "url": "https://github.com/walidboulanouar/freefall",
-        "description": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。",
-        "language": "Python",
-        "stars": 46350,
-        "gain": 7735,
-        "days": 7,
-        "series": [
-          38615,
-          40168,
-          41590,
-          42687,
-          43628,
-          44481,
-          45374,
-          46350
-        ]
-      },
-      {
-        "fullName": "yetone/alma",
-        "url": "https://github.com/yetone/alma",
-        "description": "適用於 macOS、Windows、Linux、iPhone 與 Android 的 herdr AI Agent 框架與圖形化用戶端。",
-        "language": "Go",
-        "stars": 7724,
-        "gain": 7724,
-        "days": 7,
-        "series": [
-          null,
-          null,
-          null,
-          2893,
-          4798,
-          6129,
-          6847,
-          7724
+          174903,
+          175796
         ]
       },
       {
@@ -1947,132 +1871,56 @@
         "url": "https://github.com/BaaRai/ARTEX",
         "description": "ARTEX：AI 自主滲透測試系統。自架、與模型無關、具證據支撐的發現結果。為 Autumn-27/ARTEX 的社群延續版本，採用 AGPL-3.0 授權。",
         "language": "Go",
-        "stars": 56541,
-        "gain": 7707,
+        "stars": 58251,
+        "gain": 8456,
         "days": 7,
         "series": [
-          48834,
           49795,
           50778,
           51653,
           52797,
           53792,
           54990,
-          56541
+          56541,
+          58251
         ]
       },
       {
-        "fullName": "gelenmedya/rustyfiles",
-        "url": "https://github.com/gelenmedya/rustyfiles",
-        "description": "一款快速、不會卡頓的 Windows 與 macOS 檔案管理員：支援分頁、雙窗格、將壓縮檔視為資料夾，以及類似 Quick Look 的預覽功能。以 Rust 撰寫，可取代 File Explorer 與 Finder。",
-        "language": "Rust",
-        "stars": 25602,
-        "gain": 7678,
+        "fullName": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "description": "從任何電腦或手機控制 Claude Code、Codex 等工具的最佳方式。",
+        "language": "TypeScript",
+        "stars": 117139,
+        "gain": 8337,
         "days": 7,
         "series": [
-          17924,
-          18941,
-          19961,
-          20928,
-          21993,
-          23216,
-          24415,
-          25602
+          108802,
+          109862,
+          110963,
+          112209,
+          113299,
+          114231,
+          115684,
+          117139
         ]
       },
       {
-        "fullName": "NVIDIA/NOCA",
-        "url": "https://github.com/NVIDIA/NOCA",
-        "description": "NVIDIA Open Computer Agent（NOCA）：一款電腦操作代理與命令列工具，可在隔離的目標機器上執行桌面、瀏覽器與終端機工作流程。",
-        "language": "Python",
-        "stars": 14085,
-        "gain": 7275,
+        "fullName": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "description": "適用於 macOS、Windows、Linux、iPhone 與 Android 的 herdr AI Agent 框架與圖形化用戶端。",
+        "language": "Go",
+        "stars": 8041,
+        "gain": 8041,
         "days": 7,
         "series": [
-          6810,
-          8673,
-          11128,
-          12265,
-          12999,
-          13352,
-          13646,
-          14085
-        ]
-      },
-      {
-        "fullName": "RxinnotRstar/Rxinns-video-museum",
-        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-        "description": "收錄某些奇怪的影片。",
-        "language": "JavaScript",
-        "stars": 7418,
-        "gain": 7256,
-        "days": 7,
-        "series": [
-          162,
-          1337,
-          2882,
-          4709,
-          5808,
-          6300,
-          6768,
-          7418
-        ]
-      },
-      {
-        "fullName": "Koimsurai/Arke",
-        "url": "https://github.com/Koimsurai/Arke",
-        "description": "一款快速、美觀的 Windows 檔案總管，絕不讓你久等。以 Rust 與 GPUI 打造。",
-        "language": "Rust",
-        "stars": 30084,
-        "gain": 7127,
-        "days": 7,
-        "series": [
-          22957,
-          24068,
-          25166,
-          26169,
-          27041,
-          27889,
-          28645,
-          30084
-        ]
-      },
-      {
-        "fullName": "Thysrael/Horizon",
-        "url": "https://github.com/Thysrael/Horizon",
-        "description": "📡 你的個人 AI 新聞雷達。少一點雜訊，多一點訊號。 | 用 AI 打造你專屬的新聞雷達",
-        "language": "Python",
-        "stars": 22772,
-        "gain": 6652,
-        "days": 7,
-        "series": [
-          16120,
-          16170,
-          16501,
-          16910,
-          17991,
-          19533,
-          20970,
-          22772
-        ]
-      },
-      {
-        "fullName": "LewisOrton/tailremote",
-        "url": "https://github.com/LewisOrton/tailremote",
-        "description": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Linux），超低延遲、極致順暢，支援 Tailscale 與區域網路。",
-        "language": "C",
-        "stars": 19481,
-        "gain": 6485,
-        "days": 7,
-        "series": [
-          12996,
-          13513,
-          15074,
-          16227,
-          16754,
-          17527,
-          18395,
-          19481
+          null,
+          null,
+          2893,
+          4798,
+          6129,
+          6847,
+          7724,
+          8041
         ]
       },
       {
@@ -2080,37 +1928,189 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "供紅隊使用的自主式駭客 Agent",
         "language": "Python",
-        "stars": 28418,
-        "gain": 6475,
+        "stars": 30408,
+        "gain": 7777,
         "days": 7,
         "series": [
-          21943,
           22631,
           23179,
           23609,
           23955,
           24389,
           26155,
-          28418
+          28418,
+          30408
         ]
       },
       {
-        "fullName": "Leonxlnx/cinetic",
-        "url": "https://github.com/Leonxlnx/cinetic",
-        "description": "由程式碼生成的電影級發表影片與動態設計，由你的程式設計代理導演。",
-        "language": "TypeScript",
-        "stars": 15245,
-        "gain": 6276,
+        "fullName": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "將任何網站逆向工程為具型別的 API 用戶端。可搭配 Claude Code、Codex、Cursor 與 OpenCode 使用。",
+        "language": "Python",
+        "stars": 15408,
+        "gain": 7642,
         "days": 7,
         "series": [
-          8969,
-          10413,
-          11580,
-          12305,
-          12892,
-          13688,
-          14345,
-          15245
+          7766,
+          8552,
+          9950,
+          11467,
+          12814,
+          13872,
+          14754,
+          15408
+        ]
+      },
+      {
+        "fullName": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 你的個人 AI 新聞雷達。少一點雜訊，多一點訊號。 | 用 AI 打造你專屬的新聞雷達",
+        "language": "Python",
+        "stars": 23790,
+        "gain": 7620,
+        "days": 7,
+        "series": [
+          16170,
+          16501,
+          16910,
+          17991,
+          19533,
+          20970,
+          22772,
+          23790
+        ]
+      },
+      {
+        "fullName": "gelenmedya/rustyfiles",
+        "url": "https://github.com/gelenmedya/rustyfiles",
+        "description": "一款快速、不會卡頓的 Windows 與 macOS 檔案管理員：支援分頁、雙窗格、將壓縮檔視為資料夾，以及類似 Quick Look 的預覽功能。以 Rust 撰寫，可取代 File Explorer 與 Finder。",
+        "language": "Rust",
+        "stars": 26560,
+        "gain": 7619,
+        "days": 7,
+        "series": [
+          18941,
+          19961,
+          20928,
+          21993,
+          23216,
+          24415,
+          25602,
+          26560
+        ]
+      },
+      {
+        "fullName": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "讓你的 AI 代理看見整個網際網路。讀取與搜尋 Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書，一個 CLI，零 API 費用。",
+        "language": "Python",
+        "stars": 130267,
+        "gain": 7288,
+        "days": 7,
+        "series": [
+          122979,
+          123221,
+          123453,
+          123674,
+          125513,
+          126597,
+          128784,
+          130267
+        ]
+      },
+      {
+        "fullName": "Koimsurai/Arke",
+        "url": "https://github.com/Koimsurai/Arke",
+        "description": "一款快速、美觀的 Windows 檔案總管，絕不讓你久等。以 Rust 與 GPUI 打造。",
+        "language": "Rust",
+        "stars": 31290,
+        "gain": 7222,
+        "days": 7,
+        "series": [
+          24068,
+          25166,
+          26169,
+          27041,
+          27889,
+          28645,
+          30084,
+          31290
+        ]
+      },
+      {
+        "fullName": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "OpenAI Skydive 的第一名開源替代方案。開口說話，它就幫你點擊。適用於 macOS 的語音＋螢幕代理，可搭配任何模型運作。",
+        "language": "Python",
+        "stars": 47038,
+        "gain": 6870,
+        "days": 7,
+        "series": [
+          40168,
+          41590,
+          42687,
+          43628,
+          44481,
+          45374,
+          46350,
+          47038
+        ]
+      },
+      {
+        "fullName": "anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "description": "以 Blood 撰寫、以程式碼為先的電影工作室",
+        "language": "C",
+        "stars": 6870,
+        "gain": 6870,
+        "days": 7,
+        "series": [
+          null,
+          null,
+          null,
+          966,
+          2817,
+          4512,
+          5999,
+          6870
+        ]
+      },
+      {
+        "fullName": "RxinnotRstar/Rxinns-video-museum",
+        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+        "description": "收錄某些奇怪的影片。",
+        "language": "JavaScript",
+        "stars": 7805,
+        "gain": 6468,
+        "days": 7,
+        "series": [
+          1337,
+          2882,
+          4709,
+          5808,
+          6300,
+          6768,
+          7418,
+          7805
+        ]
+      },
+      {
+        "fullName": "LewisOrton/tailremote",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "description": "最快的遠端桌面。0.5 MB 原生主機程式（macOS · Windows · Linux），超低延遲、極致順暢，支援 Tailscale 與區域網路。",
+        "language": "C",
+        "stars": 19972,
+        "gain": 6459,
+        "days": 7,
+        "series": [
+          13513,
+          15074,
+          16227,
+          16754,
+          17527,
+          18395,
+          19481,
+          19972
         ]
       }
     ],
@@ -2120,18 +2120,18 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "專為真正工程師打造的技能。直接取自我的 .agents 目錄。",
         "language": "Shell",
-        "stars": 359524,
-        "gain": 4834,
+        "stars": 360810,
+        "gain": 5374,
         "days": 7,
         "series": [
-          354690,
           355436,
           356200,
           356919,
           357502,
           358039,
           358590,
-          359524
+          359524,
+          360810
         ]
       },
       {
@@ -2139,18 +2139,18 @@
         "url": "https://github.com/obra/superpowers",
         "description": "一套真正有效的代理技能框架與軟體開發方法論。",
         "language": "Shell",
-        "stars": 345113,
-        "gain": 3245,
+        "stars": 345596,
+        "gain": 3231,
         "days": 7,
         "series": [
-          341868,
           342365,
           342899,
           343314,
           343724,
           344111,
           344543,
-          345113
+          345113,
+          345596
         ]
       },
       {
@@ -2158,18 +2158,18 @@
         "url": "https://github.com/affaan-m/ECC",
         "description": "Agent harness 效能最佳化系統。為 Claude Code、Codex、Opencode、Cursor 等工具提供技能、直覺、記憶、安全性，以及以研究為先的開發方法。",
         "language": "JavaScript",
-        "stars": 331122,
-        "gain": 4778,
+        "stars": 331747,
+        "gain": 4885,
         "days": 7,
         "series": [
-          326344,
           326862,
           327477,
           328107,
           328909,
           329711,
           330417,
-          331122
+          331122,
+          331747
         ]
       },
       {
@@ -2177,18 +2177,18 @@
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "會與你一同成長的智慧代理",
         "language": "Python",
-        "stars": 276996,
-        "gain": 1765,
+        "stars": 277516,
+        "gain": 2018,
         "days": 7,
         "series": [
-          275231,
           275498,
           275738,
           275976,
           276224,
           276450,
           276682,
-          276996
+          276996,
+          277516
         ]
       },
       {
@@ -2196,37 +2196,18 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl 是讓你的代理更聰明的知識基礎設施。它將你的代理連結到網路，以及我們的資料庫 Alexandria（收錄其他所有內容）。",
         "language": "TypeScript",
-        "stars": 225064,
-        "gain": 2307,
+        "stars": 225520,
+        "gain": 2401,
         "days": 7,
         "series": [
-          222757,
           223119,
           223470,
           223751,
           224009,
           224310,
           224609,
-          225064
-        ]
-      },
-      {
-        "fullName": "DietrichGebert/ponytail",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "description": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。",
-        "language": "JavaScript",
-        "stars": 221245,
-        "gain": 3442,
-        "days": 7,
-        "series": [
-          217803,
-          218329,
-          218838,
-          219295,
-          219719,
-          220085,
-          220556,
-          221245
+          225064,
+          225520
         ]
       },
       {
@@ -2234,18 +2215,37 @@
         "url": "https://github.com/stablyai/orca",
         "description": "Orca 讓你使用自己的訂閱（例如 Claude Code、Grok、Agy、Codex）運行一組機器人。支援桌面、行動裝置與遠端執行環境。",
         "language": "TypeScript",
-        "stars": 220388,
-        "gain": 18158,
+        "stars": 223019,
+        "gain": 18181,
         "days": 7,
         "series": [
-          202230,
           204838,
           207713,
           210705,
           213317,
           215195,
           216973,
-          220388
+          220388,
+          223019
+        ]
+      },
+      {
+        "fullName": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "description": "讓你的 AI 代理像會議室裡最懶的資深開發者一樣思考。最好的程式碼，就是你從來不必寫的程式碼。",
+        "language": "JavaScript",
+        "stars": 221912,
+        "gain": 3583,
+        "days": 7,
+        "series": [
+          218329,
+          218838,
+          219295,
+          219719,
+          220085,
+          220556,
+          221245,
+          221912
         ]
       },
       {
@@ -2253,18 +2253,18 @@
         "url": "https://github.com/n8n-io/n8n",
         "description": "具備原生 AI 功能的 Fair-code 工作流程自動化平台。結合視覺化建置與自訂程式碼，可自架或使用雲端版，並提供 400 多種整合。",
         "language": "TypeScript",
-        "stars": 215875,
-        "gain": 1000,
+        "stars": 215975,
+        "gain": 978,
         "days": 7,
         "series": [
-          214875,
           214997,
           215104,
           215417,
           215547,
           215665,
           215751,
-          215875
+          215875,
+          215975
         ]
       },
       {
@@ -2272,18 +2272,18 @@
         "url": "https://github.com/anthropics/skills",
         "description": "Agent Skills 公開儲存庫",
         "language": "Python",
-        "stars": 213213,
-        "gain": 2619,
+        "stars": 213518,
+        "gain": 2597,
         "days": 7,
         "series": [
-          210594,
           210921,
           211298,
           211864,
           212242,
           212532,
           212818,
-          213213
+          213213,
+          213518
         ]
       },
       {
@@ -2291,18 +2291,18 @@
         "url": "https://github.com/avelino/awesome-go",
         "description": "精選的優秀 Go 框架、函式庫與軟體清單。",
         "language": "Go",
-        "stars": 202537,
-        "gain": 1530,
+        "stars": 202744,
+        "gain": 1527,
         "days": 7,
         "series": [
-          201007,
           201217,
           201415,
           201609,
           201829,
           202050,
           202275,
-          202537
+          202537,
+          202744
         ]
       },
       {
@@ -2310,37 +2310,18 @@
         "url": "https://github.com/f/prompts.chat",
         "description": "前身為 Awesome ChatGPT Prompts。分享、探索並收藏社群提示詞。免費且開源，可為組織自行架設，確保完整隱私。",
         "language": "MDX",
-        "stars": 181739,
-        "gain": 1268,
+        "stars": 181794,
+        "gain": 1207,
         "days": 7,
         "series": [
-          180471,
           180587,
           180721,
           181093,
           181519,
           181609,
           181667,
-          181739
-        ]
-      },
-      {
-        "fullName": "twbs/bootstrap",
-        "url": "https://github.com/twbs/bootstrap",
-        "description": "最受歡迎的 HTML、CSS 與 JavaScript 框架，用於開發響應式、行動優先的網頁專案。",
-        "language": "JavaScript",
-        "stars": 175699,
-        "gain": 478,
-        "days": 7,
-        "series": [
-          175221,
-          175381,
-          175656,
-          175658,
-          175670,
-          175682,
-          175688,
-          175699
+          181739,
+          181794
         ]
       },
       {
@@ -2348,18 +2329,37 @@
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "description": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。",
         "language": "Python",
-        "stars": 174903,
-        "gain": 8410,
+        "stars": 175796,
+        "gain": 8507,
         "days": 7,
         "series": [
-          166493,
           167289,
           168495,
           169969,
           171719,
           172935,
           173818,
-          174903
+          174903,
+          175796
+        ]
+      },
+      {
+        "fullName": "twbs/bootstrap",
+        "url": "https://github.com/twbs/bootstrap",
+        "description": "最受歡迎的 HTML、CSS 與 JavaScript 框架，用於開發響應式、行動優先的網頁專案。",
+        "language": "JavaScript",
+        "stars": 175700,
+        "gain": 319,
+        "days": 7,
+        "series": [
+          175381,
+          175656,
+          175658,
+          175670,
+          175682,
+          175688,
+          175699,
+          175700
         ]
       },
       {
@@ -2367,18 +2367,18 @@
         "url": "https://github.com/VoltAgent/awesome-design-md",
         "description": "收錄熱門品牌設計系統分析的 DESIGN.md 檔案集合。將其放入專案中，讓程式撰寫 Agent 生成相符的使用者介面。",
         "language": "",
-        "stars": 148005,
-        "gain": 4137,
+        "stars": 148791,
+        "gain": 4385,
         "days": 7,
         "series": [
-          143868,
           144406,
           145050,
           145800,
           146312,
           146771,
           147268,
-          148005
+          148005,
+          148791
         ]
       },
       {
@@ -2386,18 +2386,18 @@
         "url": "https://github.com/ggml-org/llama.cpp",
         "description": "以 C/C++ 實作的 LLM 推論",
         "language": "C++",
-        "stars": 141109,
-        "gain": 970,
+        "stars": 141215,
+        "gain": 940,
         "days": 7,
         "series": [
-          140139,
           140275,
           140415,
           140564,
           140701,
           140848,
           140983,
-          141109
+          141109,
+          141215
         ]
       },
       {
@@ -2405,18 +2405,18 @@
         "url": "https://github.com/golang/go",
         "description": "Go 程式語言",
         "language": "Go",
-        "stars": 138708,
-        "gain": 410,
+        "stars": 138727,
+        "gain": 395,
         "days": 7,
         "series": [
-          138298,
           138332,
           138382,
           138519,
           138554,
           138619,
           138667,
-          138708
+          138708,
+          138727
         ]
       },
       {
@@ -2424,18 +2424,18 @@
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio 是開源、完全本地運行的 ElevenLabs 替代方案，支援語音複製、語音設計、影片配音、聽寫、轉錄，以及以 646 種語言製作有聲書。",
         "language": "Python",
-        "stars": 137239,
-        "gain": 4014,
+        "stars": 137812,
+        "gain": 3652,
         "days": 7,
         "series": [
-          133225,
           134160,
           134718,
           135215,
           135627,
           136070,
           136543,
-          137239
+          137239,
+          137812
         ]
       },
       {
@@ -2443,18 +2443,18 @@
         "url": "https://github.com/pbakaus/impeccable",
         "description": "程式碼代理的設計詞彙。以 polish 與 bolder 引導，以 critique 與 audit 審查，在 AI 粗製濫造的內容出貨前將其攔下。",
         "language": "Rust",
-        "stars": 132247,
-        "gain": 2941,
+        "stars": 133022,
+        "gain": 3282,
         "days": 7,
         "series": [
-          129306,
           129740,
           130173,
           130596,
           130909,
           131262,
           131695,
-          132247
+          132247,
+          133022
         ]
       },
       {
@@ -2462,18 +2462,18 @@
         "url": "https://github.com/earendil-works/pi",
         "description": "AI 代理工具包：統一的 LLM API、代理迴圈、TUI、程式設計代理命令列工具",
         "language": "TypeScript",
-        "stars": 130300,
-        "gain": 2126,
+        "stars": 130516,
+        "gain": 2001,
         "days": 7,
         "series": [
-          128174,
           128515,
           128953,
           129380,
           129680,
           129838,
           129993,
-          130300
+          130300,
+          130516
         ]
       },
       {
@@ -2481,18 +2481,18 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "讓你的 AI 代理看見整個網際網路。讀取與搜尋 Twitter、Reddit、YouTube、GitHub、Bilibili、小紅書，一個 CLI，零 API 費用。",
         "language": "Python",
-        "stars": 128784,
-        "gain": 6058,
+        "stars": 130267,
+        "gain": 7288,
         "days": 7,
         "series": [
-          122726,
           122979,
           123221,
           123453,
           123674,
           125513,
           126597,
-          128784
+          128784,
+          130267
         ]
       }
     ]
