@@ -127,17 +127,9 @@
     "source": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. ",
     "zh": "讓你隨時掌握並領先代理的工作空間：塑造、決策、規劃、標註、審查、決策收件匣、與團隊分享，並一鍵將所有回饋傳送給代理。"
   },
-  "caru-ini/stack-diagram": {
-    "source": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-    "zh": "Agent 技能：用一句話描述你的技術堆疊，即可獲得附官方標誌的架構圖。"
-  },
   "cathrynlavery/diagram-design": {
     "source": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "zh": "適用於 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 與 Pi 的編輯式圖表設計。54 種圖表類型。自足的 HTML + SVG。無陰影。拒絕 Mermaid 式的粗製濫造。"
-  },
-  "chadyi/StudyOnTV": {
-    "source": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
-    "zh": "StudyOnTV（題了個題）— 開源的 Android TV、平板與手機學習關卡，孩童需回答問題才能解鎖螢幕使用時間。完全在本機執行：無需伺服器、無需帳號。家長掃描 QR Code 即可透過區域網路管理。先學習，再觀看。"
   },
   "cloudflare/security-audit-skill": {
     "source": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
@@ -160,8 +152,8 @@
     "zh": "用於漏洞獵捕與外部紅隊工作的 Claude Code 技能套件，包含 88 項技能、17 個斜線指令，以及涵蓋 24 個核心漏洞類別、精選自 681 份已披露報告的模式，另有企業身分與基礎架構攻擊矩陣。"
   },
   "erkamyaman/rust-anything": {
-    "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-    "zh": "逐步以 Rust 重寫你的應用程式，每一步都與原始版本比對。支援 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。"
+    "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+    "zh": "逐步將你的應用程式以 Rust 重寫，每一步都與原始版本比對。Claude Code 外掛與技能，同樣可用於 Codex 與 Cursor。可移植 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 與 Swift。"
   },
   "ersinkoc/phonebox": {
     "source": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
@@ -231,10 +223,6 @@
     "source": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 122 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
     "zh": "避免常見的 App Store 與 Google Play 審核被拒。提供開放式操作手冊與提交前檢查工具，內含 128 種已記錄的拒絕模式與修正方法、隱私權清單與資料安全檢查、122 個追蹤中的期限（EU AI Act、DSA、COPPA、年齡相關法規），以及供 AI 程式設計代理使用的技能。"
   },
-  "mromidev/claude-animated-shorts": {
-    "source": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
-    "zh": "免費的 Claude 技能：以 three.js + Remotion 製作爆紅的動畫故事短片（3D 世界中的 2D 角色）。"
-  },
   "mvanhorn/last30days-skill": {
     "source": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
     "zh": "排名第一的代理式社群搜尋引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 及 15 個以上來源研究任何主題。"
@@ -262,10 +250,6 @@
   "pookjw/HermesEnabler": {
     "source": "Enable Hermès Watch Faces on any Apple Watch devices",
     "zh": "在任何 Apple Watch 裝置上啟用 Hermès 錶面。"
-  },
-  "s1dashu/quiet-md": {
-    "source": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
-    "zh": "Quiet：美觀、輕量、高效能的本機筆記應用程式，以 Rust 打造，專為人與代理共同協作而設計。macOS、Windows 與 Linux 皆以原生 Rust + GPUI 實作；你的筆記是你自己擁有的純文字檔案，並可選擇自行架設同步服務。"
   },
   "sarpstar/cinecode": {
     "source": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
@@ -303,10 +287,6 @@
     "source": "The personal finance app for everyone (by everyone)",
     "zh": "人人都能用的個人財務應用程式（由大家共同打造）"
   },
-  "wquguru/cicada": {
-    "source": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
-    "zh": "知了 Cicada · 任何會議和直播的即時字幕、同步口譯、AI 會議紀要，Mac、Windows、Linux、Android 免費開源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android."
-  },
   "zhouxiaoka/autoclip": {
     "source": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
     "zh": "AutoClip｜開源的 OpusClip 替代方案——本地優先的 AI 剪輯與 MCP 伺服器，零訂閱費用。一個連結，一鍵出片。開源 AI 影片剪輯桌面工具，將 Podcast、訪談、課程等長影片自動剪成短影片，產生字幕、封面與發布文案，適配抖音、小紅書、TikTok、Reels 與 YouTube Shorts。"
@@ -314,10 +294,6 @@
   "CzzzzzzJ/mdldm-maitian": {
     "source": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
     "zh": "麥田：自媒體多平台發布中控與資料監控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 資料大螢幕"
-  },
-  "duwqijlk/muse-protocol": {
-    "source": "muse.ai 注册与邀请码兑换协议研究（纯 HTTP Python 实现）",
-    "zh": "muse.ai 註冊與邀請碼兌換協定研究（純 HTTP Python 實作）"
   },
   "imxieyi/Kernarium": {
     "source": "Run Android with real Linux kernel natively on iOS.",
@@ -494,10 +470,6 @@
   "zephyr4123/snug": {
     "source": "让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library.",
     "zh": "讓遠端 Mac 在任何裝置上都有原生般的體驗。支援 UU遠程、CrossDesk、連連控、RustDesk（自架伺服器）、ToDesk 與向日葵（官方適配版）：每台裝置專屬螢幕，畫面填滿無黑邊；觸控與桌面兩種模式；原生觸控手勢，App 資源庫。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library."
-  },
-  "Codelab781/windows-clipboard-sync-manager": {
-    "source": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-    "zh": "適用於 Windows 的免費開源剪貼簿管理工具，支援跨裝置同步、剪貼簿歷史紀錄，以及文字、圖片與檔案分享。"
   },
   "DeadInternetStudios/100x-engineer-skill": {
     "source": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
@@ -1664,8 +1636,8 @@
     "zh": "UI 動效代理、內含 66 種精心設計的轉場效果，以及可融入你工作流程的技能。"
   },
   "Minglink/Antigravity-jailbreak": {
-    "source": "无限N代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改盘内存重锚 + CLOUD_CODE_URL + 在途 L5 + 原生侧边栏插件 · 永久开源，非商业）。下载见 Releases",
-    "zh": "無限 N 代反重力破甲 v4.0.0 · Antigravity 2.43.1+（零改磁碟記憶體重錨 + CLOUD_CODE_URL + 在途 L5 + 原生側邊欄外掛 · 永久開源，非商業用途）。下載請見 Releases"
+    "source": "Infinite Gen N · Antigravity Armor v4.0.5 (EN/中文) · Zero-Disk-Patch CLOUD_CODE_URL + Multi-Core Engine + Sidebar Console + Antigravity 2.43.1+ (Win/macOS/Linux/CLI)",
+    "zh": "Infinite Gen N · Antigravity Armor v4.0.5 (EN/中文) · 零磁碟修補 CLOUD_CODE_URL + 多核心引擎 + 側邊欄控制台 + Antigravity 2.43.1+ (Win/macOS/Linux/CLI)"
   },
   "NVIDIA/NOCA": {
     "source": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -2004,8 +1976,8 @@
     "zh": "FTLC 是一款 C 與 C++ 編譯器"
   },
   "thisnick/agent-wechat": {
-    "source": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-    "zh": "適用於桌面版、CLI、API 與 AI 代理（OpenClaw）的開源微信用戶端替代方案 · 開源微信用戶端"
+    "source": "Paused. Updates: thisnick.me/updates",
+    "zh": "暫停中。更新：thisnick.me/updates"
   },
   "vunokfertoas/codex-jailbreak": {
     "source": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
@@ -2016,8 +1988,8 @@
     "zh": "適用於加密貨幣的免費委託流（Order Flow）終端機。提供 Footprint、Delta 聚類、CVD、TPO、DOM、逐筆回放。支援 Windows 與 macOS。"
   },
   "ZiChuanLan/Resource-radar": {
-    "source": "资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
-    "zh": "資訊資源聚合雷達：100+ 個來源定時擷取 + AI 二審過濾假福利 + 依取得方式分級隔離抽獎／試用／推廣 + Telegram 即時推播 + 適配 Muse 和 hermes 等個人助理"
+    "source": "资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离白嫖/抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手",
+    "zh": "資訊資源聚合雷達：100+ 個來源定時採集 + AI 二審過濾假福利 + 取得方式分級隔離白嫖/抽獎/試用/推廣 + Telegram 即時推送 + 適配 Muse 和 hermes 等個人助理"
   },
   "andrew-babo/gflow4ai": {
     "source": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
@@ -2036,8 +2008,8 @@
     "zh": "RAGFlow 是一個原生面向代理的資料庫：從檢索增強生成（RAG）引擎發展為上下文基礎設施。"
   },
   "shinyobjectz/raea": {
-    "source": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-    "zh": "Render Anything Engine：告訴你的 AI 要做什麼。以 React 與 TypeScript 製作影片、動態圖形、3D 與遊戲，並在你自己的 GPU 上算繪。採 Rust + Bevy 打造，支援 macOS、Linux 與 Windows。"
+    "source": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "zh": "Render Anything Engine：告訴你的 AI 要做什麼。以 TypeScript 搭配 Solid 與 Three.js 製作影片、動態圖形、3D 與遊戲，在你自己的 GPU 上渲染。支援 macOS、Linux 與 Windows。"
   },
   "thom-heinrich/piratecontextprotocol": {
     "source": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
@@ -2046,5 +2018,41 @@
   "zhinea/tinydroid": {
     "source": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "zh": "一個完整的 Android 模擬器，只需 50 MB 記憶體。無需虛擬機器，以單一程序在 Windows、Linux 與瀏覽器中執行 Android 11 應用程式。"
+  },
+  "DeadInternetStudios/wet-pixels": {
+    "source": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "zh": "像素美術，搞定了。具備動態光照。一套適用於任何遊戲引擎的 AI 代理技能與 Python 工具包，在 Godot 中提供即時 3D 光照與天氣。"
+  },
+  "MiG-NJU/MiniSkydive": {
+    "source": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "zh": "✨✨MiniSkydive：探索用於即時電腦操作與互動的開源全雙工代理"
+  },
+  "NarYuki/Droidmony": {
+    "source": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "zh": "在 arm64 Android 手機上以一般應用程式執行 HarmonyOS：不需虛擬機、不需 root"
+  },
+  "OpenBMB/VoxCPM": {
+    "source": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "zh": "VoxCPM2：無分詞器的文字轉語音，適用於多語言語音生成、創意語音設計與逼真語音複製"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "source": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+    "zh": "開源 AI 角色參考工作台與 ComfyUI 外掛 — 四合一圖庫，包含 1,000 張原創角色設定表（三視圖 + 服裝拆解）、姿勢（深度）、服裝與肖像 + GPT Image、Gemini、Qwen、Doubao、PixAI 與 ComfyUI Studio (中文 / EN / ไทย)"
+  },
+  "brocketdesign/cat-cursor": {
+    "source": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+    "zh": "將你 Mac 的游標換成會動的貓（或狐狸、兔子）。打造你自己的風格。"
+  },
+  "coreyhaines31/marketingskills": {
+    "source": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+    "zh": "適用於 Claude Code 與 AI 代理的行銷技能。CRO、文案撰寫、SEO、數據分析與成長工程。"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "source": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "zh": "適用於 Windows、Linux、Hackintosh 及所有可 EFI 開機系統的 UEFI 預驅動 NVIDIA GPU 解鎖工具（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清除器 -> FWSEC/WPR2 -> 已簽章 Booter -> 通用任意 PLM 攻擊 falcgen 載荷。已在多數 RTX 20、30、40 系列與 GTX 16 系列上驗證。"
+  },
+  "togg53192-cmd/jailbreaks": {
+    "source": "LIST OF ALL MY JAILBREAKS",
+    "zh": "所有越獄的清單"
   }
 }
