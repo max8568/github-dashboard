@@ -2572,56 +2572,56 @@
   "artemnovitckii/claude-animation-skills": {
     "lastSeen": "2027-01-02",
     "priority": 0,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "t8y2/motty": {
     "lastSeen": "2027-01-02",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "google/osv-scanner": {
     "lastSeen": "2027-01-02",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "huggingface/speech-to-speech": {
     "lastSeen": "2027-01-02",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "NVIDIA/SkillEvaluator": {
     "lastSeen": "2027-01-02",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "DavidHDev/react-bits": {
     "lastSeen": "2027-01-02",
     "priority": 2,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "mino-minomushi/NatuPy": {
     "lastSeen": "2027-01-02",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "colombo-77/Trapman": {
     "lastSeen": "2027-01-02",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "anomalyco/bleed": {
     "lastSeen": "2027-01-02",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "AgentlyLabs/OpenFactory": {
     "lastSeen": "2027-01-02",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   },
   "LocalMaxxer/LocalMaxxer": {
     "lastSeen": "2027-01-02",
     "priority": 3,
-    "backfill": "pending"
+    "backfill": "done"
   }
 }
