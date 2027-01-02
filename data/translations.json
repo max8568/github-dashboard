@@ -268,8 +268,8 @@
     "zh": "用於在任何硬體與量化格式上逐步優化本地 LLM 服務速度（解碼、推測解碼、預填充、KV、啟動、TTFT）的 Agent 技能"
   },
   "EL4CTEO/fast-anything": {
-    "source": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
-    "zh": "Fast Anything 是一款開源的效能分析與程式碼最佳化工具，適用於開發者與 AI 程式設計代理。"
+    "source": "Find slow code, see the evidence, and check whether your fix worked. For developers and AI coding agents.",
+    "zh": "找出效能不佳的程式碼、查看證據，並確認你的修正是否有效。適用於開發者與 AI 程式設計代理。"
   },
   "adriadam10/mkw-recomp": {
     "source": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program · Discord: https://discord.gg/8uYBkjQkEg",
@@ -804,12 +804,12 @@
     "zh": "一項 AI 技能，為跨平台打造專業 UI/UX 提供設計智慧。"
   },
   "tarpetos/mimvox": {
-    "source": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.",
-    "zh": "在自己的電腦上複製你自己的聲音：以你的聲音用 70 種語言朗讀任何文字，並將影片配音成其他語言。完全本地執行。"
+    "source": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. An optional cloud for long jobs.",
+    "zh": "在自己的電腦上複製你的聲音：以你的聲音用 70 種語言朗讀任何文字，並將影片配音成另一種語言。可選用雲端處理長時間任務。"
   },
   "tt-a1i/archify": {
-    "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "zh": "將任何想法、計畫或程式碼庫轉化為互動式圖表或單頁解答：10 種圖表類型、架構診斷、故事影片與 PR 導覽。為 Claude Code、Codex、Cursor 等工具打造的 Agent Skill。"
+    "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+    "zh": "將任何想法、計畫或程式碼庫轉為互動圖表或單頁答案：10 種圖表類型、架構診斷、故事影片與 PR 導覽。為 Claude Code、Codex、Cursor 等工具打造的 Agent Skill 與 MCP 伺服器。"
   },
   "wrong-nebula/sculta": {
     "source": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
@@ -972,8 +972,8 @@
     "zh": "量化交易機器人背後的數學：10 個層級、50 條公式、148 個經過測試的 Python 函式，適用於任何交易系統。內含面試題。"
   },
   "BaaRai/ARTEX": {
-    "source": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "zh": "ARTEX：AI 自主滲透測試系統。自架、與模型無關、具證據支撐的發現結果。為 Autumn-27/ARTEX 的社群延續版本，採用 AGPL-3.0 授權。"
+    "source": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+    "zh": "可自架的自主滲透測試平台，具備可重播的證明套件、確定性的 Go 驗證器，以及隔離沙箱。"
   },
   "Covex-Code/covex-neuron": {
     "source": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
@@ -1172,8 +1172,8 @@
     "zh": "以 Rust 重寫的 Minecraft 26.4.1。"
   },
   "infinitary-labs/infinitary-apps": {
-    "source": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-    "zh": "由一組 AI 代理程式組成團隊的專屬 AI 工作室。開源桌面應用程式，並提供 iPhone 與 iPad 配套應用程式。"
+    "source": "Your own AI studio with a crew of AI agents. Open-source desktop app with iOS and Android companion.",
+    "zh": "由一組 AI 代理組成的專屬 AI 工作室。開源桌面應用程式，附 iOS 與 Android 配套應用。"
   },
   "mate-wayland/mate-wayland-desktop": {
     "source": "MATE Wayland Desktop: the MATE desktop on Wayland with labwc, on an Ubuntu 26.04 base. Sources and build system.",
@@ -1296,8 +1296,8 @@
     "zh": "適用於 Gemini API、SDK 及模型／代理互動的技能"
   },
   "lymvista/DeskDive": {
-    "source": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
-    "zh": "適用於 Linux、macOS 與 Windows 的原生 Rust 版本，可替代 OpenAI Skydive（≤ 25 MiB）。擷取延遲 <6 毫秒，為程式碼代理提供 MCP，可即時接管，支援任何模型。"
+    "source": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
+    "zh": "適用於 Linux、macOS 與 Windows 的原生 Rust 替代方案，可取代 OpenAI Skydive（<= 25 MiB）。沿用你的程式碼代理訂閱，或連接即時語音與視覺模型。"
   },
   "Leonxlnx/cinetic": {
     "source": "Cinematic launch films and motion design from code, directed by your coding agent.",
@@ -1500,8 +1500,8 @@
     "zh": "UI 動效代理、內含 66 種精心設計的轉場效果，以及可融入你工作流程的技能。"
   },
   "Minglink/Antigravity-jailbreak": {
-    "source": "无限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases",
-    "zh": "無限N代反重力破甲 v4.0.7 · Antigravity 2.43.1 破甲系統（永久開源，非商業）：七層裝甲 + 原生側邊欄控制面板 + 全棧防攔截 + 可回滾可升級。下載見 Releases"
+    "source": "无限N代反重力破甲 v4.0.8 · Antigravity 2.43.1 破甲系统（永久开源，非商业）：七层装甲 + 原生侧边栏控制面板 + 全栈防拦截 + 可回滚可升级。下载见 Releases",
+    "zh": "無限 N 代反重力破甲 v4.0.8 · Antigravity 2.43.1 破甲系統（永久開源，非商業）：七層裝甲 + 原生側邊欄控制面板 + 全棧防攔截 + 可回滾可升級。下載請見 Releases"
   },
   "NVIDIA/NOCA": {
     "source": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -1684,8 +1684,8 @@
     "zh": "【Mac解鎖助手 / MacOverseas】開源原生 macOS 跨區解鎖與 Siri 大型語言模型伴侶：免關 SIP 即可讓 Siri 串接 Claude、DeepSeek、GPT、Gemini，並解鎖 Apple News、國際地圖、私密代理及國行 Apple 智慧。可在中國／全球版 Mac 上解鎖 Apple Intelligence、Siri LLM、Apple News、全球 Apple 地圖與 iCloud 私密轉送（Liquid Glass · 中文／日本語／EN）"
   },
   "0x0funky/agent-sprite-forge": {
-    "source": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "zh": "將請求轉換為 2D 遊戲美術的 Agent 技能：角色、動作、地圖，以及現在可在瀏覽器中遊玩的完整遊戲。"
+    "source": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+    "zh": "用於製作 2D 遊戲素材的代理技能：像素藝術角色、精靈圖表、角色動畫、瓦片地圖、特效，以及可在瀏覽器中遊玩的完整遊戲。適用於 Claude Code、Codex、Grok 與 Antigravity 的 AI 精靈圖產生器，可匯出至 Godot、Unity 與 Tiled。"
   },
   "Gamer92000/echo-dot-assist": {
     "source": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
@@ -1844,8 +1844,8 @@
     "zh": "暫停中。更新：thisnick.me/updates"
   },
   "vunokfertoas/codex-jailbreak": {
-    "source": "codex jailbreak — 给本机 AI 编程客户端一键注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 界面 + 一键脚本。",
-    "zh": "codex jailbreak — 為本機 AI 程式設計用戶端一鍵注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 介面 + 一鍵腳本。"
+    "source": "codex 破甲 — 给本机 AI 编程客户端一键注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 界面 + 一键脚本。",
+    "zh": "codex 破甲——為本機 AI 程式設計用戶端一鍵注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 介面 + 一鍵腳本。"
   },
   "11charts/11charts-app": {
     "source": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
@@ -1950,5 +1950,49 @@
   "soxoj/maigret": {
     "source": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "zh": "🕵️‍♂️ 透過使用者名稱從 30K 個網站蒐集個人檔案"
+  },
+  "AgentlyLabs/OpenFactory": {
+    "source": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "zh": "AI 工廠的開放標準，使用你已付費的 AI 方案運作。在同一個終端機中連接 Claude Code、Codex、Grok 等工具：一個 AI 負責建置，另一個負責審查，由你做決定。"
+  },
+  "DavidHDev/react-bits": {
+    "source": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "zh": "最大的開源動畫、互動且可自訂的 React 與 Next.js 元件庫，協助你打造出色的網頁產品與體驗。專為人類與 AI 代理打造。"
+  },
+  "LocalMaxxer/LocalMaxxer": {
+    "source": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+    "zh": "在 8 GB GPU 上以 100 tok/s 執行 Qwen 4，以 30 tok/s 執行 DeepSeek V4.1。私密、離線且免費。適用於 Windows、Mac 與 Linux 的 Rust + Vulkan 引擎。"
+  },
+  "NVIDIA/SkillEvaluator": {
+    "source": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "zh": "多層框架，用於評估 AI 代理技能與外掛，具備品質閘門、安全掃描、harness 相容性檢查、語意重疊偵測、合成評估資料集生成，以及衡量技能如何影響代理行為的即時代理評估。附可重複使用的 CI 範本，讓每項檢查都能套用到任何儲存庫。"
+  },
+  "anomalyco/bleed": {
+    "source": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "zh": "瀏覽器中的設計工具。在同一個畫布上整合版面配置、照片編輯、即時著色器與程式碼，適用於人類與代理。免費，無需帳號。"
+  },
+  "artemnovitckii/claude-animation-skills": {
+    "source": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+    "zh": "十六個用於製作短影音動畫的 Claude Code 技能，無需影片素材：PS2、Sims、Roblox、Anthropic、Vox、低多邊形、Minecraft、Kurzgesagt 等。輸入技能名稱與你的想法即可。"
+  },
+  "colombo-77/Trapman": {
+    "source": "Endless honeypot maze for AI attack agents",
+    "zh": "給 AI 攻擊代理使用的無限蜜罐迷宮"
+  },
+  "google/osv-scanner": {
+    "source": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "zh": "以 Go 撰寫的漏洞掃描器，使用 https://osv.dev 提供的資料"
+  },
+  "huggingface/speech-to-speech": {
+    "source": "Build voice agents with open-source models",
+    "zh": "使用開源模型建構語音代理"
+  },
+  "mino-minomushi/NatuPy": {
+    "source": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "zh": "自然的乳房晃動，以科學解析。Python 中的 Natural Breast Motion Physics"
+  },
+  "t8y2/motty": {
+    "source": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "zh": "SSH、SFTP、連接埠轉發、VNC/RDP、AI 助理與 MCP 整合於單一原生視窗——基於 Viva 的 Go 桌面應用程式，不使用 webview。也可透過 Docker 在瀏覽器中執行。"
   }
 }
